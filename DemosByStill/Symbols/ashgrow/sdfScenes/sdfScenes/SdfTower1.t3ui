@@ -1,0 +1,248 @@
+{
+  "FormatVersion": 3,
+  "Id": "9f2a4317-7624-4d62-8887-9ee8797a9e8f"/*SdfTower1*/,
+  "Description": "",
+  "InputUis": [],
+  "SymbolChildUis": [
+    {
+      "ChildId": "0b85560d-073f-4be4-85fe-130e2e6e7f11",
+      "SymbolName": "Lib.field.render.RaymarchField",
+      "Position": {
+        "X": 312.9658,
+        "Y": 490.0
+      }
+    },
+    {
+      "ChildId": "159a2659-2c5f-4cd5-8cd4-0e62cbf25ae7",
+      "SymbolName": "Lib.field.adjust.InvertSDF",
+      "Position": {
+        "X": 172.96579,
+        "Y": 245.0
+      }
+    },
+    {
+      "ChildId": "1f735345-8f91-47ba-9bb0-327bf050d3d3",
+      "SymbolName": "Lib.render.camera.OrbitCamera",
+      "Position": {
+        "X": 935.8917,
+        "Y": 657.9873
+      }
+    },
+    {
+      "ChildId": "20db5d8e-5aa1-460f-a8b0-94c5692df1e8",
+      "SymbolName": "Lib.field.combine.CombineSDF",
+      "Position": {
+        "X": 312.9658,
+        "Y": 280.0
+      }
+    },
+    {
+      "ChildId": "34864cc4-7a47-4c80-ad6f-6bcb9b83f729",
+      "SymbolName": "Lib.field.space.TransformField",
+      "Position": {
+        "X": 312.9658,
+        "Y": 70.0
+      }
+    },
+    {
+      "ChildId": "4111021a-3e54-456f-8ff6-45257a45742c",
+      "SymbolName": "Lib.particle.ParticleSystem",
+      "Position": {
+        "X": 666.7677,
+        "Y": 866.97656
+      }
+    },
+    {
+      "ChildId": "42d650e0-b99d-4ff6-80fd-d36690c7483d",
+      "SymbolName": "Lib.point.generate.RadialPoints",
+      "Position": {
+        "X": 666.7677,
+        "Y": 831.97656
+      }
+    },
+    {
+      "ChildId": "4840409e-5ef8-4176-8fc8-bd08eb4f5367",
+      "SymbolName": "Lib.field.space.Translate",
+      "Position": {
+        "X": 312.9658,
+        "Y": 35.0
+      }
+    },
+    {
+      "ChildId": "61a1d6b1-2405-4207-bd02-2c8ba930d014",
+      "SymbolName": "Lib.field.generate.texture.Raster3dField",
+      "Position": {
+        "X": 172.96591,
+        "Y": 455.0
+      }
+    },
+    {
+      "ChildId": "62442458-ee9d-4916-9212-5ef4cfc52ab8",
+      "SymbolName": "Lib.point.modify.MoveToSDF",
+      "Position": {
+        "X": 666.7677,
+        "Y": 709.04834
+      }
+    },
+    {
+      "ChildId": "7b957086-c8a5-49da-b135-b741414d7295",
+      "SymbolName": "Lib.particle.force.FieldVolumeForce",
+      "Position": {
+        "X": 526.7677,
+        "Y": 901.97656
+      }
+    },
+    {
+      "ChildId": "845e58e7-8c1c-4cae-8d0c-2f4b520e77c5",
+      "SymbolName": "Lib.point.draw.DrawPoints",
+      "Position": {
+        "X": 666.7677,
+        "Y": 936.97656
+      }
+    },
+    {
+      "ChildId": "864c9b2e-6de9-403e-936f-8671b75f6866",
+      "SymbolName": "Lib.field.generate.sdf.SphereSDF",
+      "Position": {
+        "X": 32.96579,
+        "Y": 245.0
+      }
+    },
+    {
+      "ChildId": "a66cf5f0-0c4e-480d-ad9e-632003fbe445",
+      "SymbolName": "Lib.render.transform.Group",
+      "Position": {
+        "X": 935.8917,
+        "Y": 517.9873
+      }
+    },
+    {
+      "ChildId": "a7717cdb-d670-4275-9b11-838239eccceb",
+      "SymbolName": "Lib.field.generate.sdf.TorusSDF",
+      "Position": {
+        "X": 172.96591,
+        "Y": 210.0
+      }
+    },
+    {
+      "ChildId": "aad38342-e75e-4d68-81e9-1c681672ce97",
+      "SymbolName": "Lib.field.adjust.SetSDFMaterial",
+      "Position": {
+        "X": 312.9658,
+        "Y": 420.00003
+      }
+    },
+    {
+      "ChildId": "aff7b6d0-4acc-455e-b146-32f9bb6b8672",
+      "SymbolName": "Lib.field.generate.sdf.CustomSDF",
+      "Position": {
+        "X": 312.9658,
+        "Y": 0.0
+      }
+    },
+    {
+      "ChildId": "b4cc5fcd-7bf6-41ec-b87f-4194dee5edff",
+      "SymbolName": "Lib.field.render.RaymarchField",
+      "Position": {
+        "X": 452.9658,
+        "Y": 384.99997
+      }
+    },
+    {
+      "ChildId": "b5c903d9-7793-4461-8412-eaefb5d640c0",
+      "SymbolName": "Lib.field.generate.sdf.TorusSDF",
+      "Position": {
+        "X": -190.4877,
+        "Y": 147.30817
+      }
+    },
+    {
+      "ChildId": "b75f2f7f-4bfb-477f-8dae-578eb5855374",
+      "SymbolName": "Lib.field.combine.CombineSDF",
+      "Position": {
+        "X": 312.9658,
+        "Y": 105.0
+      }
+    },
+    {
+      "ChildId": "bfc989a1-072a-4c4b-acb1-a9f406b51245",
+      "SymbolName": "Lib.field.space.TransformField",
+      "Position": {
+        "X": 312.9658,
+        "Y": 349.99997
+      }
+    },
+    {
+      "ChildId": "c6079af7-f53b-4c2d-83f2-08fe503b9bc3",
+      "SymbolName": "Lib.field.generate.sdf.TorusSDF",
+      "Position": {
+        "X": 172.96579,
+        "Y": 175.0
+      }
+    },
+    {
+      "ChildId": "d22ee0a8-f998-45fb-95aa-cb860b83e60a",
+      "SymbolName": "Lib.field.generate.sdf.PlaneSDF",
+      "Position": {
+        "X": 172.96579,
+        "Y": 314.99997
+      }
+    },
+    {
+      "ChildId": "d6caa702-0a2c-4927-bb98-02996712eb96",
+      "SymbolName": "Lib.point.draw.DrawPoints",
+      "Position": {
+        "X": 666.7677,
+        "Y": 779.04834
+      }
+    },
+    {
+      "ChildId": "ddf6bb01-0340-40fa-bc4d-e1a57c29a89e",
+      "SymbolName": "Lib.point.generate.GridPoints",
+      "Position": {
+        "X": 666.7677,
+        "Y": 674.04834
+      }
+    },
+    {
+      "ChildId": "e621c32a-9449-491a-a8d8-b7482cca4552",
+      "SymbolName": "Lib.field.analyze.VisualizeFieldDistance",
+      "Position": {
+        "X": 666.7677,
+        "Y": 609.8135
+      }
+    },
+    {
+      "ChildId": "ebc04d8f-f3fa-4ef5-892f-478ee215925a",
+      "SymbolName": "Lib.field.generate.sdf.PlaneSDF",
+      "Position": {
+        "X": 172.96579,
+        "Y": 140.0
+      }
+    },
+    {
+      "ChildId": "f36e7f4e-3d37-4d78-9a9f-c36b834fe983",
+      "SymbolName": "Lib.field.adjust.PushPullSDF",
+      "Position": {
+        "X": 312.9658,
+        "Y": 384.99997
+      }
+    }
+  ],
+  "OutputUis": [
+    {
+      "OutputId": "f8f908be-3bd6-4763-9b11-fed6a16eccdb"/*Result*/,
+      "Position": {
+        "X": 1345.8917,
+        "Y": 402.02417
+      }
+    },
+    {
+      "OutputId": "e60eda24-e8a8-4212-88ca-2c217bbc6855"/*Output*/,
+      "Position": {
+        "X": 1345.8917,
+        "Y": 502.02417
+      }
+    }
+  ]
+}

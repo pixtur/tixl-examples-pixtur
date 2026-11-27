@@ -1,0 +1,4782 @@
+{
+  "FormatVersion": 3,
+  "Id": "c9fd7362-dd14-428b-b8d2-11b0dd0fe6f9"/*Demo_Ashgrow*/,
+  "Description": "",
+  "SymbolTags": "6",
+  "InputUis": [],
+  "SymbolChildUis": [
+    {
+      "ChildId": "00195606-51a9-449e-9ad7-ec3a653fa2dd",
+      "SymbolName": "Lib.field.generate.sdf.SphereSDF",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3953.9172,
+        "Y": 8262.818
+      }
+    },
+    {
+      "ChildId": "00a809d9-9c4f-46ff-b36b-5f2e7d2e9c21",
+      "SymbolName": "Lib.render.gizmo.VisibleGizmos",
+      "SectionId": "fde27493-ac54-4ed4-b44c-badec58e9554",
+      "Position": {
+        "X": 3236.9158,
+        "Y": 2843.2612
+      }
+    },
+    {
+      "ChildId": "0157b4a1-cb4c-4d4e-aa12-08b59e646ae9",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "f520c6a4-96fc-42b8-a685-ff1a39e86c8c",
+      "Position": {
+        "X": 6308.763,
+        "Y": 2670.3555
+      }
+    },
+    {
+      "ChildId": "015d0947-e92c-4b88-86e7-a00532beb743",
+      "SymbolName": "Lib.render.shading.SetMaterial",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5585.97,
+        "Y": 5987.281
+      }
+    },
+    {
+      "ChildId": "019dbc57-2548-4108-b1ff-17df00c6f992",
+      "SymbolName": "Lib.point.generate._GridPoints_Old",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 1958.2639,
+        "Y": 5527.4375
+      }
+    },
+    {
+      "ChildId": "026ff625-fe5b-46b3-9536-eb6f49eb2e4d",
+      "SymbolName": "Lib.mesh.generate.LoadObj",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5317.6157,
+        "Y": 5562.4478
+      }
+    },
+    {
+      "ChildId": "030a339a-1f95-43ef-98f0-7f840b71c42c",
+      "SymbolName": "Lib.mesh.draw.DrawMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2763.4077,
+        "Y": -4241.6074
+      }
+    },
+    {
+      "ChildId": "03ccea6d-c748-47b5-af7d-c7e952b2b697",
+      "SymbolName": "Lib.field.space.Translate",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5585.97,
+        "Y": 5847.281
+      }
+    },
+    {
+      "ChildId": "043bdbcc-42de-4f1b-8e21-a1df8c0e890a",
+      "SymbolName": "Lib.field.space.TransformField",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3092.533,
+        "Y": 5032.2114
+      }
+    },
+    {
+      "ChildId": "045a86e9-0178-43fe-8f02-3413ab2e5f1d",
+      "SymbolName": "Lib.image.generate.basic.RadialGradient",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 1812.5912,
+        "Y": 5448.718
+      }
+    },
+    {
+      "ChildId": "0474bf61-4806-420f-9471-b1a6ecc260c4",
+      "SymbolName": "Lib.point.modify.RandomizePoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2494.297,
+        "Y": 3922.9722
+      }
+    },
+    {
+      "ChildId": "0556d7e4-8e39-4f70-a9fa-90a1d0495ce4",
+      "SymbolName": "Lib.mesh.draw.DrawMeshAtPoints",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 1952.5891,
+        "Y": 5343.718
+      }
+    },
+    {
+      "ChildId": "0571c407-1744-4563-85c1-b83f44e5ff4d",
+      "SymbolName": "Lib.flow.context.GetFloatVar",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -6097.4556,
+        "Y": 5031.612
+      }
+    },
+    {
+      "ChildId": "070a419b-1d45-437c-8fa5-38c50cc15ac5",
+      "SymbolName": "Types.Values.Value",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2568.576,
+        "Y": 4537.5923
+      }
+    },
+    {
+      "ChildId": "071d3d19-165b-46c3-8f5e-edc7c9545404",
+      "SymbolName": "Lib.field.generate.sdf.PlaneSDF",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3813.917,
+        "Y": 8157.819
+      }
+    },
+    {
+      "ChildId": "0772e3f8-0640-4956-96db-5d90d06512d2",
+      "SymbolName": "Lib.particle.force.ReconstructiveForce",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 3041.4731,
+        "Y": 4139.8633
+      }
+    },
+    {
+      "ChildId": "07b60d1c-5330-4bad-b1a2-93fd5bdfd3b9",
+      "SymbolName": "Lib.point.modify.SelectPoints",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 1958.2639,
+        "Y": 5597.4375
+      }
+    },
+    {
+      "ChildId": "08124e61-f245-4626-a9e7-6fbe7c4b1bf0",
+      "SymbolName": "Lib.render.camera.Camera",
+      "Position": {
+        "X": 6889.902,
+        "Y": 1900.9651
+      }
+    },
+    {
+      "ChildId": "0818522a-d7fe-4a6c-8f83-5cd7dd45b282",
+      "SymbolName": "Lib.field.adjust._._SDFToColor_Old",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5725.97,
+        "Y": 5917.281
+      }
+    },
+    {
+      "ChildId": "09bfe0af-27cb-4864-a160-e0307b94cb9b",
+      "SymbolName": "Lib.field.generate.sdf.SphereSDF",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2662.0596,
+        "Y": 924.51526
+      }
+    },
+    {
+      "ChildId": "09c68ce0-2e18-4c2f-880d-db6c59e97bbd",
+      "SymbolName": "Lib.point.generate.GridPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2494.297,
+        "Y": 4057.1929
+      }
+    },
+    {
+      "ChildId": "09d1f247-2eec-46c4-8a24-a2d449084678",
+      "SymbolName": "Lib.flow.context.GetFloatVar",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2242.0596,
+        "Y": 1182.6486
+      }
+    },
+    {
+      "ChildId": "0a09bb47-9cdc-4e10-8399-daf14c93b84f",
+      "SymbolName": "Lib.flow.TimeClip",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3731.1797,
+        "Y": -3665.0247
+      }
+    },
+    {
+      "ChildId": "0b38946f-ee2b-4b2c-bcd8-068920cc8312",
+      "SymbolName": "Lib.particle.force.ReconstructiveForce",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5317.6157,
+        "Y": 5667.4487
+      }
+    },
+    {
+      "ChildId": "0c9bfe42-7a4f-4b49-ae46-86e31e3869e6",
+      "SymbolName": "Lib.render.camera.Camera",
+      "Position": {
+        "X": 6280.561,
+        "Y": 2143.3516
+      }
+    },
+    {
+      "ChildId": "0cdc3ea3-dda8-4804-a163-4e4c35f937fb",
+      "SymbolName": "Lib.numbers.color.SampleGradient",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5135.849,
+        "Y": 4909.829
+      }
+    },
+    {
+      "ChildId": "0d538953-6e02-44bd-857d-2b917f03257f",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -4556.903,
+        "Y": 4852.3774
+      }
+    },
+    {
+      "ChildId": "0de9eb9c-4519-4583-b666-926a6b4e498c",
+      "SymbolName": "Lib.point.draw.DrawPoints",
+      "Position": {
+        "X": 4208.907,
+        "Y": 2589.733
+      }
+    },
+    {
+      "ChildId": "0f370e10-24de-4acc-9ab2-7277730f0bb2",
+      "SymbolName": "Lib.point.sim.PointSimulation",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 2599.5266,
+        "Y": 2919.4622
+      }
+    },
+    {
+      "ChildId": "0fa6decf-df45-4fde-8f43-2079ee004038",
+      "SymbolName": "Lib.point.modify.RandomizePoints",
+      "SectionId": "b78cbc6a-a80c-441a-9900-c11e81798a02",
+      "Position": {
+        "X": 3830.861,
+        "Y": 368.3291
+      }
+    },
+    {
+      "ChildId": "0fc5cbaa-6af4-47ad-b6d8-496fda6469fc",
+      "SymbolName": "Lib.point.generate.PointTrail",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 3084.3108,
+        "Y": 1306.7765
+      }
+    },
+    {
+      "ChildId": "101a6258-31f5-47d8-951e-0402b8b8982e",
+      "SymbolName": "Lib.flow.context.GetFloatVar",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -6097.4556,
+        "Y": 4978.78
+      }
+    },
+    {
+      "ChildId": "102ef935-e14b-4fdf-8211-3ed4e5d01110",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 3084.3108,
+        "Y": 1446.7765
+      }
+    },
+    {
+      "ChildId": "105d5cfa-fa82-4b07-8973-eed9c0e6e426",
+      "SymbolName": "Lib.field.generate.sdf.SphereSDF",
+      "Position": {
+        "X": 3928.907,
+        "Y": 2449.733
+      }
+    },
+    {
+      "ChildId": "1118fbe3-026f-4484-a0c3-3077450265cd",
+      "SymbolName": "Lib.numbers.int.process.FloatToInt",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5275.849,
+        "Y": 4979.8296
+      }
+    },
+    {
+      "ChildId": "116eb3b5-bb5a-4307-8e31-6b40027ee8c3",
+      "SymbolName": "Lib.field.generate.sdf.BoxSDF",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -6144.3706,
+        "Y": 5697.8794
+      }
+    },
+    {
+      "ChildId": "116ed02e-1276-4cfa-8058-f951637ac40e",
+      "SymbolName": "Lib.point.modify.RandomizePoints",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3461.6277,
+        "Y": 8632.099
+      }
+    },
+    {
+      "ChildId": "11b648ac-0002-4e35-85be-6be265d091df",
+      "SymbolName": "Lib.mesh.draw.DrawMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2747.815,
+        "Y": -4672.036
+      }
+    },
+    {
+      "ChildId": "12c3b921-f84f-4518-8f40-084cc6845990",
+      "SymbolName": "Lib.io.audio.AudioClip",
+      "Position": {
+        "X": 0.0,
+        "Y": 200.0
+      }
+    },
+    {
+      "ChildId": "130390f0-27c7-41b7-b27f-e3cda3fef0c8",
+      "SymbolName": "pixtur.DemosByStill.ashgrow.sdfScenes.sdfScenes.SdfTower1",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 2096.93,
+        "Y": 3177.0374
+      }
+    },
+    {
+      "ChildId": "135124c5-ede8-4af3-96e6-29c155fbfb50",
+      "SymbolName": "Lib.field.space.RepeatPolar",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2782.3323,
+        "Y": 5039.5244
+      }
+    },
+    {
+      "ChildId": "1491a43c-feba-4f26-9e3d-ffd5389ac2f3",
+      "SymbolName": "Lib.image.generate.basic.Blob",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 4313.618,
+        "Y": 1475.9117
+      }
+    },
+    {
+      "ChildId": "15190051-b02e-4cfd-a14d-3511056a8f37",
+      "SymbolName": "Lib.mesh.generate.QuadMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2695.0356,
+        "Y": -4565.081
+      }
+    },
+    {
+      "ChildId": "15b662a9-f41c-4a5e-920c-33ab6f521f48",
+      "SymbolName": "Lib.point.draw.DrawLines",
+      "SectionId": "fde27493-ac54-4ed4-b44c-badec58e9554",
+      "Position": {
+        "X": 3096.9158,
+        "Y": 2703.2612
+      }
+    },
+    {
+      "ChildId": "15f1443a-b484-430d-9b85-bb694d5a8882",
+      "SymbolName": "Lib.numbers.float.process.Damp",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -5258.493,
+        "Y": 6559.053
+      }
+    },
+    {
+      "ChildId": "15fdd1f0-5a47-44a1-a14b-3bf3b55b9935",
+      "SymbolName": "Lib.point.generate.RepeatAtPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2494.297,
+        "Y": 3957.9722
+      }
+    },
+    {
+      "ChildId": "16632ed9-d210-4182-ba6d-7b20ad22a357",
+      "SymbolName": "Lib.point.combine.PairPointsForLines",
+      "SectionId": "fde27493-ac54-4ed4-b44c-badec58e9554",
+      "Position": {
+        "X": 2956.9158,
+        "Y": 2703.2612
+      }
+    },
+    {
+      "ChildId": "16e340fb-a85f-46af-9486-ab19fe77a357",
+      "SymbolName": "Lib.render.gizmo.DrawLineGrid",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3830.3213,
+        "Y": -4979.1763
+      }
+    },
+    {
+      "ChildId": "17b1510b-4102-4f83-be78-a8c55e70796f",
+      "SymbolName": "Lib.mesh.modify.TransformMeshUVs",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 4453.618,
+        "Y": 1335.9117
+      }
+    },
+    {
+      "ChildId": "183e8476-c4d8-49b7-8276-49251b8912b0",
+      "SymbolName": "Lib.numbers.anim.time.HasTimeChanged",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2944.3108,
+        "Y": 1096.7765
+      }
+    },
+    {
+      "ChildId": "1a2fdce0-ea8d-4a34-b55c-94a9381827cc",
+      "SymbolName": "Lib.render.shading.SetFog",
+      "Position": {
+        "X": 4208.907,
+        "Y": 2694.733
+      }
+    },
+    {
+      "ChildId": "1c002773-92e6-43f7-bf3f-1cd040f69a48",
+      "SymbolName": "Lib.point.generate.RadialPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2214.297,
+        "Y": 3827.3127
+      }
+    },
+    {
+      "ChildId": "1c1f05b1-e191-4104-8a60-e6b51fddd3e1",
+      "SymbolName": "Lib.point.modify.MapPointAttributes",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 3084.3108,
+        "Y": 1376.7765
+      }
+    },
+    {
+      "ChildId": "1c273a31-77ea-4b46-b2eb-6a472970d445",
+      "SymbolName": "Lib.point.modify.MoveToSDF",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3461.6277,
+        "Y": 8562.099
+      }
+    },
+    {
+      "ChildId": "1cf602f5-abea-409a-82c4-d6b43f1bd7c8",
+      "SymbolName": "Lib.image.generate.noise.FractalNoise",
+      "Position": {
+        "X": 4910.9824,
+        "Y": 1995.9203
+      }
+    },
+    {
+      "ChildId": "1d138013-63e8-4e39-9bbc-913d661647c3",
+      "SymbolName": "Lib.point.generate.RepeatAtPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2354.297,
+        "Y": 4232.1924
+      }
+    },
+    {
+      "ChildId": "1dd0fbf6-aedd-445f-8be7-9ecdd7799190",
+      "SymbolName": "Lib.render.basic.Text",
+      "SectionId": "f520c6a4-96fc-42b8-a685-ff1a39e86c8c",
+      "Position": {
+        "X": 6168.7646,
+        "Y": 2581.3647
+      }
+    },
+    {
+      "ChildId": "1ed32e34-28a8-4fee-b9bf-699779cd144e",
+      "SymbolName": "Lib.field.space.RotateAxis",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2975.6638,
+        "Y": 5091.679
+      }
+    },
+    {
+      "ChildId": "1fa72f4c-835a-4bcb-ab91-665d3b555237",
+      "SymbolName": "Types.Values.Value",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 4933.991,
+        "Y": -1217.6703
+      }
+    },
+    {
+      "ChildId": "202dc44b-9fc5-49c2-9eca-11d00582b23a",
+      "SymbolName": "Lib.mesh.draw.DrawMeshUnlit",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 3995.4844,
+        "Y": 1600.6583
+      }
+    },
+    {
+      "ChildId": "21538828-3bd2-4a7e-8d43-7dc4dd8da8c8",
+      "SymbolName": "Lib.numbers.color.BuildGradient",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2848.576,
+        "Y": 4502.5923
+      }
+    },
+    {
+      "ChildId": "23d40d9f-8ce5-4464-bf15-9e109205cd2b",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3037.6528,
+        "Y": -4268.172
+      }
+    },
+    {
+      "ChildId": "2420c748-2b76-4c81-aac4-9e5e658b04fd",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 2631.0063,
+        "Y": 5332.9854
+      }
+    },
+    {
+      "ChildId": "24dc11df-8cb5-4a88-92bb-fb7a5b211623",
+      "SymbolName": "Lib.numbers.floats.basic.FloatsToList",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2708.576,
+        "Y": 4537.5923
+      }
+    },
+    {
+      "ChildId": "25b0890c-4544-4c80-80d8-7c3ffe91d0ee",
+      "SymbolName": "Lib.point.generate.LinePoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2354.297,
+        "Y": 3687.3118
+      }
+    },
+    {
+      "ChildId": "268f3a10-2f45-480b-9522-b291626b822b",
+      "SymbolName": "Types.Values.Value",
+      "Position": {
+        "X": 5190.9834,
+        "Y": 1925.9203
+      }
+    },
+    {
+      "ChildId": "270e5dc3-4497-45d7-be81-27568d7ab3a7",
+      "SymbolName": "Lib.flow.Execute",
+      "Position": {
+        "X": 7264.897,
+        "Y": 1783.5079
+      }
+    },
+    {
+      "ChildId": "272c6283-3635-4e1f-84de-0717c04dcce2",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2880.529,
+        "Y": 6694.8403
+      }
+    },
+    {
+      "ChildId": "27589ebe-7d7e-4cc4-876d-f8c769907025",
+      "SymbolName": "Lib.numbers.anim.time.HasTimeChanged",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5135.849,
+        "Y": 5084.8286
+      }
+    },
+    {
+      "ChildId": "27dd070e-d422-41a9-8359-596aebf18d76",
+      "SymbolName": "Lib.flow.context.SetFloatVar",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 5617.2847,
+        "Y": -1149.65
+      }
+    },
+    {
+      "ChildId": "287f6d47-1542-4592-b1f6-5147a2b1f66b",
+      "SymbolName": "Lib.mesh.draw.DrawMeshAtPoints",
+      "SectionId": "639787b6-4128-46f8-9f13-33b61274a5d4",
+      "Position": {
+        "X": 3222.9211,
+        "Y": -118.55838
+      }
+    },
+    {
+      "ChildId": "29432973-0a5c-481b-840a-a7c0965032f6",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 2190.87,
+        "Y": 5474.7
+      }
+    },
+    {
+      "ChildId": "294f5606-cf32-43c2-9bcf-a010c759486e",
+      "SymbolName": "Lib.particle.force.DirectionalForce",
+      "SectionId": "b78cbc6a-a80c-441a-9900-c11e81798a02",
+      "Position": {
+        "X": 3830.861,
+        "Y": 543.3291
+      }
+    },
+    {
+      "ChildId": "29702be4-e1f7-4030-936f-64ed68939865",
+      "SymbolName": "Lib.field.space.TransformField",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3789.444,
+        "Y": 5386.1714
+      }
+    },
+    {
+      "ChildId": "29b261f3-a7f0-4326-b507-99c2dbf05f6b",
+      "SymbolName": "Lib.numbers.bool.combine.Any",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2522.0596,
+        "Y": 758.3291
+      }
+    },
+    {
+      "ChildId": "2ab5a2f8-c53f-4d60-b342-66698f0d9aba",
+      "SymbolName": "Lib.render.camera.Camera",
+      "Position": {
+        "X": 6692.248,
+        "Y": 2003.1392
+      }
+    },
+    {
+      "ChildId": "2b33356c-a979-43ec-b606-6ebf037772ca",
+      "SymbolName": "Lib.particle.force.TurbulenceForce",
+      "SectionId": "b78cbc6a-a80c-441a-9900-c11e81798a02",
+      "Position": {
+        "X": 3830.861,
+        "Y": 508.3291
+      }
+    },
+    {
+      "ChildId": "2c0f5a5f-702d-4285-b882-f08145481bb4",
+      "SymbolName": "Lib.flow.context.GetBoolVar",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2524.3108,
+        "Y": 1516.7765
+      }
+    },
+    {
+      "ChildId": "2c2b6538-9b7a-4eec-8dd5-d97095702fa6",
+      "SymbolName": "Lib.numbers.bool.process.KeepBoolean",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2847.7683,
+        "Y": 5766.632
+      }
+    },
+    {
+      "ChildId": "2c4fad78-d703-4f67-9c91-4f2145e78a54",
+      "SymbolName": "Lib.numbers.anim.time.HasTimeChanged",
+      "SectionId": "b78cbc6a-a80c-441a-9900-c11e81798a02",
+      "Position": {
+        "X": 3830.8608,
+        "Y": 473.3291
+      }
+    },
+    {
+      "ChildId": "2c5f6d57-8d6b-4b37-98ca-97e3c558f7b7",
+      "SymbolName": "Lib.mesh.generate.SphereMesh",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 1818.2655,
+        "Y": 5702.4375
+      }
+    },
+    {
+      "ChildId": "2c8b7a65-720f-4307-94bf-4322e3919469",
+      "SymbolName": "Lib.render.shading.SetMaterial",
+      "SectionId": "f2f074d9-b426-4cda-ae9a-1fb31e6c1a5f",
+      "Position": {
+        "X": -4838.4927,
+        "Y": 7017.5117
+      }
+    },
+    {
+      "ChildId": "2cff1d7b-31b5-410c-a00c-9c44f75f74e8",
+      "SymbolName": "Lib.numbers.bool.process.DelayBoolean",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2272.38,
+        "Y": 5503.5225
+      }
+    },
+    {
+      "ChildId": "2d5fe8f7-74cb-4c90-9e77-b3101a62474c",
+      "SymbolName": "Lib.field.adjust.NoiseDisplaceSDF",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3766.4683,
+        "Y": 5332.977
+      }
+    },
+    {
+      "ChildId": "2e884501-69ba-494d-8582-22db0c209e23",
+      "SymbolName": "Lib.point.draw.DrawPoints",
+      "SectionId": "b78cbc6a-a80c-441a-9900-c11e81798a02",
+      "Position": {
+        "X": 3970.8608,
+        "Y": 613.3291
+      }
+    },
+    {
+      "ChildId": "2eed9ff5-4c35-4b39-a46c-17fae292640d",
+      "SymbolName": "Lib.field.generate.sdf.BoxSDF",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4978.493,
+        "Y": 6384.053
+      }
+    },
+    {
+      "ChildId": "2f57a646-67ce-4a9f-b70f-da054ed596ba",
+      "SymbolName": "Lib.point.generate.LinePoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2354.297,
+        "Y": 3617.312
+      }
+    },
+    {
+      "ChildId": "2f8cd296-65c3-4001-9fb6-9053b9edf289",
+      "SymbolName": "Lib.field.render.RaymarchField",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5585.97,
+        "Y": 5542.697
+      }
+    },
+    {
+      "ChildId": "2ff2a185-62c2-498f-b8a8-b3a6f14d813a",
+      "SymbolName": "Lib.numbers.anim.animators.AnimValue",
+      "SectionId": "75f806e8-4489-4a09-8f7f-5c1e80ede329",
+      "Position": {
+        "X": -4097.7964,
+        "Y": 4358.0728
+      }
+    },
+    {
+      "ChildId": "3015de3f-1d57-403d-af38-355f63376c7e",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "639787b6-4128-46f8-9f13-33b61274a5d4",
+      "Position": {
+        "X": 3362.9224,
+        "Y": -153.55838
+      }
+    },
+    {
+      "ChildId": "30418e0d-544a-4dd9-9152-e3b10565c517",
+      "SymbolName": "Lib.field.generate.sdf.PlaneSDF",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5865.97,
+        "Y": 5917.281
+      }
+    },
+    {
+      "ChildId": "30e4c84b-b572-4003-8cd8-fcded0226bdf",
+      "SymbolName": "Lib.field.generate.sdf.TorusSDF",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3813.917,
+        "Y": 8192.818
+      }
+    },
+    {
+      "ChildId": "314bf4a5-294e-44c5-9d22-f4a96d778f97",
+      "SymbolName": "Lib.point.helper.ReadPointsFromGpu",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2744.9536,
+        "Y": 5185.267
+      }
+    },
+    {
+      "ChildId": "3265ac1a-afec-46c6-b5c2-3a734459bd95",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3731.1797,
+        "Y": -3735.0247
+      }
+    },
+    {
+      "ChildId": "3333ce91-baff-4540-97f8-48963cffa298",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "639787b6-4128-46f8-9f13-33b61274a5d4",
+      "Position": {
+        "X": 3502.9224,
+        "Y": -153.55838
+      }
+    },
+    {
+      "ChildId": "3370fb50-5219-4197-9110-b70e3a880fc8",
+      "SymbolName": "Lib.particle.force.TurbulenceForce",
+      "Position": {
+        "X": 4068.9072,
+        "Y": 2414.733
+      }
+    },
+    {
+      "ChildId": "33ea53e3-ab0f-43de-b2da-596acfb58fd3",
+      "SymbolName": "Lib.point.draw.DrawPoints",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2880.529,
+        "Y": 6659.8403
+      }
+    },
+    {
+      "ChildId": "346d1991-34d2-4809-9113-80e7ed1716cf",
+      "SymbolName": "Lib.numbers.color.SampleGradient",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 1952.5891,
+        "Y": 5149.24
+      }
+    },
+    {
+      "ChildId": "350a7a1a-ba48-4899-95da-edfd4239243f",
+      "SymbolName": "Lib.field.adjust.SetSDFMaterial",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3673.917,
+        "Y": 8367.819
+      }
+    },
+    {
+      "ChildId": "355af1aa-d95c-43b8-be2f-4b4c8e38f1a0",
+      "SymbolName": "Lib.numbers.int.basic.MultiplyInt",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5135.849,
+        "Y": 4979.8296
+      }
+    },
+    {
+      "ChildId": "35ecb949-b9f8-481d-9164-d78158796ab1",
+      "SymbolName": "Lib.mesh.draw.DrawMeshUnlit",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 2447.829,
+        "Y": 5100.9473
+      }
+    },
+    {
+      "ChildId": "35ef3659-19d4-4083-832e-fa8bad4d2369",
+      "SymbolName": "Lib.mesh.generate.QuadMesh",
+      "SectionId": "f2f074d9-b426-4cda-ae9a-1fb31e6c1a5f",
+      "Position": {
+        "X": -4838.4927,
+        "Y": 6947.5117
+      }
+    },
+    {
+      "ChildId": "36cd476d-2461-4ffc-988b-d97ffd0aea4e",
+      "SymbolName": "Lib.numbers.anim.time.Time",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2901.4731,
+        "Y": 4069.864
+      }
+    },
+    {
+      "ChildId": "37be6b6b-6565-41fa-a807-f3b2132dc35e",
+      "SymbolName": "Lib.mesh.generate.QuadMesh",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 4453.618,
+        "Y": 1300.9117
+      }
+    },
+    {
+      "ChildId": "37bf12fe-b7fc-444c-85ca-ea74465ada17",
+      "SymbolName": "Lib.point.transform.TransformPoints",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2814.733,
+        "Y": -3831.8381
+      }
+    },
+    {
+      "ChildId": "37e9b964-dfce-4a02-8b2e-2f3d46635c8d",
+      "SymbolName": "Lib.particle.force.FieldDistanceForce",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5445.969,
+        "Y": 5847.281
+      }
+    },
+    {
+      "ChildId": "37f58c05-f517-4357-ad3b-6c87ef7ae17e",
+      "SymbolName": "Lib.field.space.RepeatPolar",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3572.8574,
+        "Y": 5216.4136
+      }
+    },
+    {
+      "ChildId": "385295d7-0b18-441d-a3e8-c1eb450179e6",
+      "SymbolName": "Lib.point.transform.TransformPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 3041.4731,
+        "Y": 3754.864
+      }
+    },
+    {
+      "ChildId": "388d801a-67a9-415b-9978-07c5b2a578cf",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "f2f074d9-b426-4cda-ae9a-1fb31e6c1a5f",
+      "Position": {
+        "X": -4838.4927,
+        "Y": 7157.512
+      }
+    },
+    {
+      "ChildId": "38d37f51-f40b-4054-8fd7-e21740520faa",
+      "SymbolName": "Lib.numbers.float.logic.HasValueChanged",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 4933.991,
+        "Y": -1182.6703
+      }
+    },
+    {
+      "ChildId": "399ce5d7-cfbb-4cb5-9a6e-f61e0ebf0d93",
+      "SymbolName": "Lib.field.generate.sdf.CustomSDF",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5585.97,
+        "Y": 5602.28
+      }
+    },
+    {
+      "ChildId": "3a56c749-b397-4b73-b0d0-230f1d001de9",
+      "SymbolName": "Lib.point.modify.FilterPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2494.297,
+        "Y": 3722.3127
+      }
+    },
+    {
+      "ChildId": "3aeb8954-b150-4af2-a862-b8cbdbb733f5",
+      "SymbolName": "Lib.particle.force.FieldVolumeForce",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 2331.5022,
+        "Y": 3194.0173
+      }
+    },
+    {
+      "ChildId": "3af95036-94b1-4f9b-9200-12f7d6c321e2",
+      "SymbolName": "Lib.point.transform.TransformPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 3041.4731,
+        "Y": 3544.8643
+      }
+    },
+    {
+      "ChildId": "3b5843ef-4806-40b0-b22a-e367f4f2e4fa",
+      "SymbolName": "Lib.numbers.bool.process.DelayBoolean",
+      "SectionId": "83726f45-3168-471b-8a8b-607c0b8a2f54",
+      "Comment": "Delay set trigger even to account for damping.",
+      "Position": {
+        "X": 4997.5547,
+        "Y": -838.7435
+      }
+    },
+    {
+      "ChildId": "3b686377-7c7e-4f2e-8d5d-84953e11d76f",
+      "SymbolName": "Lib.field.generate.sdf.PlaneSDF",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2382.0598,
+        "Y": 1082.4482
+      }
+    },
+    {
+      "ChildId": "3be16187-b43f-4091-8256-d56c5a718b42",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "fde27493-ac54-4ed4-b44c-badec58e9554",
+      "Position": {
+        "X": 3236.9158,
+        "Y": 2738.2612
+      }
+    },
+    {
+      "ChildId": "3be3bce5-d00e-4667-a670-2be5ada63f81",
+      "SymbolName": "Lib.image.fx.blur.DirectionalBlur",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4773.1655,
+        "Y": 6472.227
+      }
+    },
+    {
+      "ChildId": "3be9cc15-33dc-4d51-a178-3062feaa4b57",
+      "SymbolName": "Lib.particle.force.VelocityForce",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2522.0596,
+        "Y": 1354.4579
+      }
+    },
+    {
+      "ChildId": "3c915f1f-44e0-4891-8c70-ba044957869e",
+      "SymbolName": "Lib.render.basic.Text",
+      "SectionId": "f520c6a4-96fc-42b8-a685-ff1a39e86c8c",
+      "Position": {
+        "X": 5986.887,
+        "Y": 2551.3237
+      }
+    },
+    {
+      "ChildId": "3eb40864-ac4d-45f0-9f33-e3b60cbf0617",
+      "SymbolName": "Lib.numbers.anim.time.Time",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5473.8696,
+        "Y": 5211.1724
+      }
+    },
+    {
+      "ChildId": "3eb51cb2-bba2-4877-a0e1-86f159e06415",
+      "SymbolName": "Lib.render.shading.PointLight",
+      "Position": {
+        "X": 5330.9834,
+        "Y": 1855.9203
+      }
+    },
+    {
+      "ChildId": "3fa88c09-32c9-4ed7-b93b-721f54005d6e",
+      "SymbolName": "Lib.point.generate.RadialPoints",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 3084.3108,
+        "Y": 956.77637
+      }
+    },
+    {
+      "ChildId": "409f1159-7e53-491e-ad86-1062db6752e6",
+      "SymbolName": "Lib.field.generate.sdf.TorusSDF",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3813.917,
+        "Y": 8227.818
+      }
+    },
+    {
+      "ChildId": "40c476b1-dc72-44b9-af5f-f901c2fd74ca",
+      "SymbolName": "Lib.mesh.draw.DrawMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2814.733,
+        "Y": -3656.8381
+      }
+    },
+    {
+      "ChildId": "425b112d-5053-43a9-99c6-a73ef6bb0a9e",
+      "SymbolName": "Lib.mesh.generate.SphereMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2747.815,
+        "Y": -4742.036
+      }
+    },
+    {
+      "ChildId": "43b0db2c-bbf9-47ac-bf3e-4bc5594a8247",
+      "SymbolName": "Lib.point.modify.RandomizePoints",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 1958.2639,
+        "Y": 5562.4375
+      }
+    },
+    {
+      "ChildId": "43bf831c-4027-49cf-ae49-0aad148493e7",
+      "SymbolName": "Lib.image.generate.basic.RenderTarget",
+      "Position": {
+        "X": 6832.248,
+        "Y": 2353.1392
+      }
+    },
+    {
+      "ChildId": "43dae2ce-d547-4cb8-81a0-8bacd7b8da6b",
+      "SymbolName": "Lib.numbers.vec3.AddVec3",
+      "Position": {
+        "X": 5190.9834,
+        "Y": 1890.9203
+      }
+    },
+    {
+      "ChildId": "44422abd-cd7a-4060-b974-de5b6d5363b7",
+      "SymbolName": "Lib.numbers.bool.convert.BoolToFloat",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2485.1033,
+        "Y": 5827.34
+      }
+    },
+    {
+      "ChildId": "45120d22-8c80-4c41-934b-dc033ae55971",
+      "SymbolName": "Lib.field.space.TransformField",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2476.0884,
+        "Y": 5455.547
+      }
+    },
+    {
+      "ChildId": "46293a10-59a6-42b3-865e-e85b7676ff57",
+      "SymbolName": "Lib.point.generate._GridPoints_Old",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2880.529,
+        "Y": 6449.8403
+      }
+    },
+    {
+      "ChildId": "46ab88fd-329b-43e4-aea5-e8d737a257e0",
+      "SymbolName": "Lib.particle.ParticleSystem",
+      "SectionId": "75f806e8-4489-4a09-8f7f-5c1e80ede329",
+      "Position": {
+        "X": -3817.7964,
+        "Y": 4358.0728
+      }
+    },
+    {
+      "ChildId": "4742013f-6250-4d35-a7a0-dabf940db361",
+      "SymbolName": "Lib.numbers.float.adjust.Remap",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 5508.7715,
+        "Y": -1566.8147
+      }
+    },
+    {
+      "ChildId": "495c33a2-6afd-4d23-9793-d0779837bcae",
+      "SymbolName": "Lib.mesh.modify.TransformMesh",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5317.6157,
+        "Y": 5597.4487
+      }
+    },
+    {
+      "ChildId": "4a052e33-d68e-44db-887a-1bc41e4c2d5b",
+      "SymbolName": "Lib.render.gizmo.DrawLineGrid",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3020.529,
+        "Y": 6729.8403
+      }
+    },
+    {
+      "ChildId": "4afdd285-84ec-432b-a6bc-c71cfe971495",
+      "SymbolName": "Lib.point.modify.MapPointAttributes",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4633.165,
+        "Y": 6402.227
+      }
+    },
+    {
+      "ChildId": "4b1175a5-4e14-4694-893d-0aa9e2ee6e50",
+      "SymbolName": "Lib.image.generate.noise.FractalNoise",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 4033.6162,
+        "Y": 1510.9117
+      }
+    },
+    {
+      "ChildId": "4b7a4e4c-a3d5-4190-9016-3a57006f865b",
+      "SymbolName": "Lib.flow.context.SetVec3Var",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 5213.991,
+        "Y": -1401.6361
+      }
+    },
+    {
+      "ChildId": "4bf9ecc1-d936-414b-b889-b66add6e3aac",
+      "SymbolName": "Lib.image.use.NormalMap",
+      "SectionId": "f2f074d9-b426-4cda-ae9a-1fb31e6c1a5f",
+      "Position": {
+        "X": -5008.821,
+        "Y": 7041.485
+      }
+    },
+    {
+      "ChildId": "4c8383bb-636e-426c-9ec1-0c1b59d20dd4",
+      "SymbolName": "Lib.point.modify.MapPointAttributes",
+      "SectionId": "b78cbc6a-a80c-441a-9900-c11e81798a02",
+      "Position": {
+        "X": 3970.8608,
+        "Y": 578.3291
+      }
+    },
+    {
+      "ChildId": "4d927536-2634-429d-b135-82801835423a",
+      "SymbolName": "Lib.field.generate.sdf.SphereSDF",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2734.9553,
+        "Y": 5955.712
+      }
+    },
+    {
+      "ChildId": "4e245299-bf75-4a91-bd76-48f8631348d7",
+      "SymbolName": "Lib.point.modify.MapPointAttributes",
+      "Position": {
+        "X": 4208.907,
+        "Y": 2554.733
+      }
+    },
+    {
+      "ChildId": "4e534c44-46fb-41d5-ae58-0c891152178a",
+      "SymbolName": "Lib.mesh.generate.TorusMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2763.4077,
+        "Y": -4311.6074
+      }
+    },
+    {
+      "ChildId": "4f37c88f-09bc-4dba-b7c2-6ad46027d355",
+      "SymbolName": "Lib.flow.Execute",
+      "Position": {
+        "X": 5330.9834,
+        "Y": 2030.9204
+      }
+    },
+    {
+      "ChildId": "4fa1560c-955a-400e-b04e-d390560e0b6a",
+      "SymbolName": "Lib.particle.force.DirectionalForce",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2515.77,
+        "Y": 5932.056
+      }
+    },
+    {
+      "ChildId": "502cd717-f471-4338-a899-06340b3d0f4a",
+      "SymbolName": "Lib.point.modify.RandomizePoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2494.297,
+        "Y": 4356.3555
+      }
+    },
+    {
+      "ChildId": "529571d4-76d7-4bda-929e-389e7bb3e104",
+      "SymbolName": "Lib.render.camera.Camera",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3682.2988,
+        "Y": -5040.422
+      }
+    },
+    {
+      "ChildId": "52c8309c-b5cd-4d1d-9002-98b8458397a8",
+      "SymbolName": "Types.Values.Boolean",
+      "SectionId": "83726f45-3168-471b-8a8b-607c0b8a2f54",
+      "Position": {
+        "X": 4605.8755,
+        "Y": -880.60974
+      }
+    },
+    {
+      "ChildId": "531475bf-fa9b-4012-9224-9732bb8fc9cc",
+      "SymbolName": "Lib.point.generate.RepeatAtPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2494.297,
+        "Y": 3582.3127
+      }
+    },
+    {
+      "ChildId": "5452c8e4-00d2-4958-8868-f321f7420af4",
+      "SymbolName": "Lib.image.generate.basic.RadialGradient",
+      "SectionId": "639787b6-4128-46f8-9f13-33b61274a5d4",
+      "Position": {
+        "X": 3222.9211,
+        "Y": -188.55838
+      }
+    },
+    {
+      "ChildId": "5484ed22-67a1-469c-8f91-4b02db79163e",
+      "SymbolName": "Lib.image.generate.misc.Sketch",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3682.2988,
+        "Y": -5110.422
+      }
+    },
+    {
+      "ChildId": "54866b69-5dc1-492c-8860-9a7cf050a467",
+      "SymbolName": "Lib.field.space.RepeatPolar",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5585.97,
+        "Y": 5672.281
+      }
+    },
+    {
+      "ChildId": "549d6519-1dfb-4ce2-b523-f1b852e3731b",
+      "SymbolName": "Lib.render.camera.Camera",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4633.165,
+        "Y": 6612.227
+      }
+    },
+    {
+      "ChildId": "54cf1ad3-5ddd-4b30-b46c-1f146697c560",
+      "SymbolName": "Lib.point.modify.RandomizePoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2494.297,
+        "Y": 4162.1924
+      }
+    },
+    {
+      "ChildId": "55048809-1cf1-4d26-b07c-8b2888ab1d13",
+      "SymbolName": "Lib.field.space.RepeatPolar",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3572.8574,
+        "Y": 5286.4136
+      }
+    },
+    {
+      "ChildId": "5592a252-04de-4a5f-83c1-9ea782ba3166",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3171.8965,
+        "Y": 8364.388
+      }
+    },
+    {
+      "ChildId": "55f238b2-7533-484f-ac10-a07cca5e8c9b",
+      "SymbolName": "Lib.field.render.RaymarchField",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5585.97,
+        "Y": 5952.281
+      }
+    },
+    {
+      "ChildId": "567b9a2a-8e6c-4f38-934b-f89a894eee4d",
+      "SymbolName": "Lib.numbers.anim.time.Time",
+      "Position": {
+        "X": 5576.4146,
+        "Y": 1526.7518
+      }
+    },
+    {
+      "ChildId": "56e922aa-cc59-49cc-bc38-27860010ba1a",
+      "SymbolName": "Lib.numbers.vec3.PerlinNoise3",
+      "Position": {
+        "X": 7193.6196,
+        "Y": 2287.5288
+      }
+    },
+    {
+      "ChildId": "57b00867-0ada-42e5-8293-61a0b1154089",
+      "SymbolName": "Lib.point.generate.GridPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2494.297,
+        "Y": 4321.3555
+      }
+    },
+    {
+      "ChildId": "57b0165b-7e3e-4e90-b184-64538ecff361",
+      "SymbolName": "Lib.field.combine.CombineSDF",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5585.97,
+        "Y": 5707.281
+      }
+    },
+    {
+      "ChildId": "586d8413-1545-4dc1-9b67-7445e948c74e",
+      "SymbolName": "Lib.field.adjust.SetSDFMaterial",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5585.97,
+        "Y": 5882.281
+      }
+    },
+    {
+      "ChildId": "594f5010-612e-4760-99ba-aefa0a38fa2f",
+      "SymbolName": "Lib.field.use.SdfToVector",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3346.7048,
+        "Y": 5255.8335
+      }
+    },
+    {
+      "ChildId": "5979c3f0-6586-4372-b070-6dd316873ee8",
+      "SymbolName": "Lib.flow.context.GetVec3Var",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2382.0596,
+        "Y": 924.51526
+      }
+    },
+    {
+      "ChildId": "59a6ce72-cc5d-47dd-9974-626b941040b3",
+      "SymbolName": "Lib.field.use.ApplyVectorField",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2884.9536,
+        "Y": 5185.267
+      }
+    },
+    {
+      "ChildId": "59d2ff7a-10d6-4132-82b9-e0c8d94e45a2",
+      "SymbolName": "Lib.numbers.bool.combine.Or",
+      "Position": {
+        "X": 3862.5078,
+        "Y": 2308.2773
+      }
+    },
+    {
+      "ChildId": "5a29fc40-4799-47e6-86a7-f0fc3e5e2e57",
+      "SymbolName": "Lib.image.generate.basic.RenderTarget",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2880.529,
+        "Y": 6799.8403
+      }
+    },
+    {
+      "ChildId": "5a408017-2ee3-4e56-a25b-1dcc2e66532b",
+      "SymbolName": "Lib.mesh.draw.DrawMesh",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 4453.618,
+        "Y": 1370.9117
+      }
+    },
+    {
+      "ChildId": "5aec56c4-9017-46d5-9279-015494e4670a",
+      "SymbolName": "Lib.field.generate.sdf.SphereSDF",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -4097.797,
+        "Y": 5421.701
+      }
+    },
+    {
+      "ChildId": "5aff12a0-ac68-49fa-9fe9-459de39e7c8b",
+      "SymbolName": "Types.Values.Value",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 1952.5891,
+        "Y": 5264.8906
+      }
+    },
+    {
+      "ChildId": "5bd39b6d-3895-4ef7-aae8-edf5ca238c25",
+      "SymbolName": "Lib.flow.context.GetBoolVar",
+      "SectionId": "b78cbc6a-a80c-441a-9900-c11e81798a02",
+      "Position": {
+        "X": 3830.8608,
+        "Y": 438.3291
+      }
+    },
+    {
+      "ChildId": "5c476595-4119-413d-aa6b-9f0bfbef03cc",
+      "SymbolName": "Lib.numbers.vec3.PerlinNoise3",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2523.632,
+        "Y": 5758.9824
+      }
+    },
+    {
+      "ChildId": "5c9480fe-c9b2-47bf-8009-eda755c72420",
+      "SymbolName": "Lib.numbers.float.basic.Multiply",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5560.3853,
+        "Y": 5365.316
+      }
+    },
+    {
+      "ChildId": "5cd01ff4-ab15-4746-a312-ae03eeb9fff4",
+      "SymbolName": "Lib.render.shading.SetEnvironment",
+      "Position": {
+        "X": 5330.9834,
+        "Y": 1960.9203
+      }
+    },
+    {
+      "ChildId": "5dc2c058-e661-42d4-aa7f-6abc4192fc3b",
+      "SymbolName": "Lib.flow.context.GetVec3Var",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 3893.6162,
+        "Y": 1405.9117
+      }
+    },
+    {
+      "ChildId": "5e2c94a3-d719-4b69-bc13-d59d5bb05138",
+      "SymbolName": "Lib.numbers.float.basic.Add",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2382.0596,
+        "Y": 1252.6486
+      }
+    },
+    {
+      "ChildId": "5e3e4f50-7ae2-4b60-8355-dd64e14fea22",
+      "SymbolName": "Lib.field.generate.sdf.SphereSDF",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5560.3853,
+        "Y": 5330.316
+      }
+    },
+    {
+      "ChildId": "5e45d3c2-3f8c-4426-9dc7-87fefd4b5b0a",
+      "SymbolName": "Lib.mesh.generate.RepeatMeshAtPoints",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2814.733,
+        "Y": -3726.8381
+      }
+    },
+    {
+      "ChildId": "5fa7fd64-a52f-4527-b1b5-58d9c6befcda",
+      "SymbolName": "Lib.point.modify.RandomizePoints",
+      "SectionId": "b78cbc6a-a80c-441a-9900-c11e81798a02",
+      "Position": {
+        "X": 3970.8608,
+        "Y": 298.3291
+      }
+    },
+    {
+      "ChildId": "5feb1d5e-7e20-416c-8bd2-87a912efcdc3",
+      "SymbolName": "Types.Values.Value",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2568.576,
+        "Y": 4572.5933
+      }
+    },
+    {
+      "ChildId": "60a374f7-34ea-4fb7-b57d-aa6d26c97586",
+      "SymbolName": "Lib.numbers.float.basic.Add",
+      "Position": {
+        "X": 1945.8596,
+        "Y": 1208.7001
+      }
+    },
+    {
+      "ChildId": "60ee5436-6bab-4dbf-bb98-41c4cfc66c59",
+      "SymbolName": "Lib.point.modify.SelectPointsWithSDF",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Comment": "Select Center",
+      "Position": {
+        "X": 3041.4731,
+        "Y": 3684.864
+      }
+    },
+    {
+      "ChildId": "617eb001-531b-4378-bf0a-2137297a9ba4",
+      "SymbolName": "Lib.field.generate.sdf.BoxSDF",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -6144.3706,
+        "Y": 5732.8794
+      }
+    },
+    {
+      "ChildId": "624f7fc3-d613-47f1-9be1-4c871ac19136",
+      "SymbolName": "Lib.field.combine.CombineSDF",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3673.917,
+        "Y": 8297.818
+      }
+    },
+    {
+      "ChildId": "62728076-c874-4416-8f3f-f0f2fdb01052",
+      "SymbolName": "Lib.point.modify.MapPointAttributes",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4633.165,
+        "Y": 6297.227
+      }
+    },
+    {
+      "ChildId": "62892e2d-70d7-4620-9afc-3f18a328ecd8",
+      "SymbolName": "Lib.field.generate.sdf.PlaneSDF",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5725.97,
+        "Y": 5472.696
+      }
+    },
+    {
+      "ChildId": "62b54a95-29f5-40d7-bd89-633c679d8560",
+      "SymbolName": "Lib.particle.ParticleSystem",
+      "SectionId": "b78cbc6a-a80c-441a-9900-c11e81798a02",
+      "Position": {
+        "X": 3970.8608,
+        "Y": 403.3291
+      }
+    },
+    {
+      "ChildId": "6342d0d3-23d1-4da2-a3de-6b6cb927c7df",
+      "SymbolName": "Lib.field.generate.sdf.TorusSDF",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -4029.3228,
+        "Y": 5249.6406
+      }
+    },
+    {
+      "ChildId": "6345c85e-1498-439d-ba4c-9b6c2b10be9f",
+      "SymbolName": "Lib.flow.context.GetBoolVar",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2382.0596,
+        "Y": 1147.6486
+      }
+    },
+    {
+      "ChildId": "63e24e71-c20d-4512-8ad0-f5f4331fa017",
+      "SymbolName": "Lib.numbers.bool.combine.And",
+      "Position": {
+        "X": 3722.5078,
+        "Y": 2308.2773
+      }
+    },
+    {
+      "ChildId": "63ecbb93-dd8b-4fca-aa73-f12bca22697a",
+      "SymbolName": "Lib.numbers.anim.animators.AnimBoolean",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2625.1033,
+        "Y": 5827.34
+      }
+    },
+    {
+      "ChildId": "6426c0f6-f104-4cfa-9da3-02ec2d957f93",
+      "SymbolName": "Lib.numbers.vec3.PerlinNoise3",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 4933.991,
+        "Y": -1366.6361
+      }
+    },
+    {
+      "ChildId": "647c1570-b8c7-43f5-aadb-8f038d76ecd3",
+      "SymbolName": "Lib.render.camera.OrthographicCamera",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 3715.4844,
+        "Y": 1565.6583
+      }
+    },
+    {
+      "ChildId": "648a3e17-9085-49bd-8b01-b4298631f723",
+      "SymbolName": "Lib.field.adjust._._SDFToColor_Old",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 4313.618,
+        "Y": 1405.9117
+      }
+    },
+    {
+      "ChildId": "64b0cb42-c840-4ba9-a9e3-76d4aebcf151",
+      "SymbolName": "Lib.point.modify.RandomizePoints",
+      "Position": {
+        "X": 4068.9072,
+        "Y": 2239.733
+      }
+    },
+    {
+      "ChildId": "64ec98fe-bbc5-4255-9089-73eebfeb93b4",
+      "SymbolName": "Lib.particle.force.VectorFieldForce",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3020.529,
+        "Y": 6554.8403
+      }
+    },
+    {
+      "ChildId": "65e913f8-7f4b-4729-983e-95b7c7587518",
+      "SymbolName": "Lib.image.generate.basic.CheckerBoard",
+      "SectionId": "f2f074d9-b426-4cda-ae9a-1fb31e6c1a5f",
+      "Position": {
+        "X": -5288.821,
+        "Y": 7041.485
+      }
+    },
+    {
+      "ChildId": "65f03889-d83b-4cb2-998e-1e488cfa8e94",
+      "SymbolName": "Lib.point.draw.DrawPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 3181.4731,
+        "Y": 4034.864
+      }
+    },
+    {
+      "ChildId": "662da473-62d7-4d3d-a5b9-7dc90df9a3fa",
+      "SymbolName": "Lib.flow.context.GetBoolVar",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -6097.4556,
+        "Y": 4917.1543
+      }
+    },
+    {
+      "ChildId": "66b50042-80de-44cb-86b7-4cf77af97067",
+      "SymbolName": "Lib.field.generate.sdf.CylinderSDF",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5725.97,
+        "Y": 5812.281
+      }
+    },
+    {
+      "ChildId": "67e3a731-dd80-4a1d-9577-5065cc89c4ce",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 4118.1406,
+        "Y": -4858.8223
+      }
+    },
+    {
+      "ChildId": "69682ec7-3544-4043-8a7f-688e9fa6ed29",
+      "SymbolName": "Lib.point.draw.DrawPoints",
+      "SectionId": "fde27493-ac54-4ed4-b44c-badec58e9554",
+      "Position": {
+        "X": 3096.9158,
+        "Y": 2668.2612
+      }
+    },
+    {
+      "ChildId": "69b8aeb3-574d-4056-af0a-7218354003fa",
+      "SymbolName": "Lib.field.generate.sdf.SphereSDF",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 4173.617,
+        "Y": 1405.9117
+      }
+    },
+    {
+      "ChildId": "6bb5d925-d26b-400b-bffd-f5635760c0c7",
+      "SymbolName": "Lib.point.generate.PointsOnMesh",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5317.6157,
+        "Y": 5632.4487
+      }
+    },
+    {
+      "ChildId": "6c0eb9e0-224a-4acb-bfe8-4eaabe88c4de",
+      "SymbolName": "Lib.field.space.TransformField",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3730.3535,
+        "Y": 5506.218
+      }
+    },
+    {
+      "ChildId": "6d14b67b-45fe-4e93-b20f-63af1fd2ce35",
+      "SymbolName": "Lib.flow.Execute",
+      "Position": {
+        "X": 6692.248,
+        "Y": 1933.1392
+      }
+    },
+    {
+      "ChildId": "6edfba4e-8533-4d1a-9e5b-aa0bb97dcffd",
+      "SymbolName": "Lib.image.generate.basic.RenderTarget",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4633.165,
+        "Y": 6647.227
+      }
+    },
+    {
+      "ChildId": "6fb199fc-5718-4a57-ada1-47f0b54619f9",
+      "SymbolName": "Lib.render.shading.PointLight",
+      "SectionId": "f2f074d9-b426-4cda-ae9a-1fb31e6c1a5f",
+      "Position": {
+        "X": -4838.4927,
+        "Y": 7087.512
+      }
+    },
+    {
+      "ChildId": "6fb77dba-4bd3-4b35-b72d-d29182b0d2ba",
+      "SymbolName": "Lib.numbers.vec3.AddVec3",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 5073.991,
+        "Y": -1401.6361
+      }
+    },
+    {
+      "ChildId": "6fb79a26-4bc1-4453-bdaa-7251b35e6096",
+      "SymbolName": "Lib.numbers.int.logic.HasIntChanged",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5275.849,
+        "Y": 5049.8286
+      }
+    },
+    {
+      "ChildId": "70a894f3-608b-4166-8bd9-58dd765885b2",
+      "SymbolName": "Lib.numbers.bool.process.DelayTriggerChange",
+      "SectionId": "75f806e8-4489-4a09-8f7f-5c1e80ede329",
+      "Position": {
+        "X": -3957.7961,
+        "Y": 4393.0728
+      }
+    },
+    {
+      "ChildId": "70c9970a-393c-4d30-b610-2def37c35127",
+      "SymbolName": "Types.Values.IntValue",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 2104.8608,
+        "Y": 2823.5962
+      }
+    },
+    {
+      "ChildId": "712d267f-2e1e-48b1-927a-1f51e64686fb",
+      "SymbolName": "Lib.field.generate.sdf.CylinderSDF",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -4068.1582,
+        "Y": 5059.0073
+      }
+    },
+    {
+      "ChildId": "716ba6f2-2cc8-47a2-8400-58c6621c5c65",
+      "SymbolName": "Lib.point.combine.CombineBuffers",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 3041.4731,
+        "Y": 3894.863
+      }
+    },
+    {
+      "ChildId": "719aedbf-8193-4276-abe2-e291603a1a69",
+      "SymbolName": "Lib.numbers.bool.process.DelayTriggerChange",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3020.529,
+        "Y": 6519.8403
+      }
+    },
+    {
+      "ChildId": "71a79f39-e8dc-4e19-b1e0-3e82a79e8668",
+      "SymbolName": "Lib.field.adjust.InvertSDF",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5725.97,
+        "Y": 5507.696
+      }
+    },
+    {
+      "ChildId": "71b1664a-01eb-4a45-a4ad-b87fb9058ca9",
+      "SymbolName": "Lib.flow.TimeClip",
+      "SectionId": "f520c6a4-96fc-42b8-a685-ff1a39e86c8c",
+      "Position": {
+        "X": 6448.7646,
+        "Y": 2546.3647
+      }
+    },
+    {
+      "ChildId": "71cdba4e-9c0e-45bb-bc7d-8a04549672c8",
+      "SymbolName": "Lib.render.shading.SetMaterial",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 4453.618,
+        "Y": 1440.9117
+      }
+    },
+    {
+      "ChildId": "71e9f1c7-f723-4862-8b42-8182717912b3",
+      "SymbolName": "Lib.field.analyze.VisualizeFieldDistance",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3110.1047,
+        "Y": 5745.7593
+      }
+    },
+    {
+      "ChildId": "73075ed1-c267-48e9-bc65-f312362bd383",
+      "SymbolName": "Lib.point.generate.GridPoints",
+      "SectionId": "639787b6-4128-46f8-9f13-33b61274a5d4",
+      "Position": {
+        "X": 2984.77,
+        "Y": -192.3489
+      }
+    },
+    {
+      "ChildId": "739f0a5a-cce7-4c61-a6b7-015bbb3ecfb5",
+      "SymbolName": "Lib.field.adjust.InvertSDF",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2662.0596,
+        "Y": 959.51526
+      }
+    },
+    {
+      "ChildId": "73c7d640-2f75-4459-be4b-b651f828c286",
+      "SymbolName": "Lib.render.postfx.SSAO",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2740.529,
+        "Y": 6799.8403
+      }
+    },
+    {
+      "ChildId": "7491b8fb-a1c1-4498-9a69-543c6705ba98",
+      "SymbolName": "Lib.point.generate.LinePoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2354.2969,
+        "Y": 3992.974
+      }
+    },
+    {
+      "ChildId": "74f7bf43-7b9b-4991-8e60-2e1417d36446",
+      "SymbolName": "Lib.mesh.generate.SphereMesh",
+      "SectionId": "b78cbc6a-a80c-441a-9900-c11e81798a02",
+      "Position": {
+        "X": 3690.861,
+        "Y": 263.3291
+      }
+    },
+    {
+      "ChildId": "75d0b9c0-e4d0-4ee1-934a-ef3327b4591b",
+      "SymbolName": "Lib.numbers.vec3.Vector3Gizmo",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 4933.991,
+        "Y": -1401.6361
+      }
+    },
+    {
+      "ChildId": "75ffacf8-46b4-47b3-86b1-8e9018734dc7",
+      "SymbolName": "Lib.field.generate.sdf.PlaneSDF",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3813.917,
+        "Y": 8332.819
+      }
+    },
+    {
+      "ChildId": "7629c2f9-965f-4760-8220-950390164674",
+      "SymbolName": "Lib.field.combine.CombineSDF",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5585.97,
+        "Y": 5777.281
+      }
+    },
+    {
+      "ChildId": "7707b7b4-4055-45cb-aa38-17df59e0a488",
+      "SymbolName": "Lib.mesh.draw.DrawMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3258.9946,
+        "Y": -4933.6284
+      }
+    },
+    {
+      "ChildId": "77ad0efe-e6a8-4881-9eba-904c3bf612cc",
+      "SymbolName": "Lib.point.generate._GridPoints_Old",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3024.9536,
+        "Y": 5185.267
+      }
+    },
+    {
+      "ChildId": "77fc2340-68e9-43f8-81bc-6de993c3b6c3",
+      "SymbolName": "Lib.field.generate.sdf.CylinderSDF",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3037.66,
+        "Y": 5928.1035
+      }
+    },
+    {
+      "ChildId": "78328825-7764-4943-b1ec-41e63895f51c",
+      "SymbolName": "Lib.point.draw.DrawPoints",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3461.6277,
+        "Y": 8737.099
+      }
+    },
+    {
+      "ChildId": "798415fc-95c0-4018-a647-24c76951db73",
+      "SymbolName": "Lib.particle.force.TurbulenceForce",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5333.8696,
+        "Y": 5176.1724
+      }
+    },
+    {
+      "ChildId": "79ab6654-847a-4748-97f0-4035870ecfd6",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3743.2646,
+        "Y": -4135.8984
+      }
+    },
+    {
+      "ChildId": "7a55ea86-78bc-4167-b585-17cd5b3c660c",
+      "SymbolName": "Lib.field.generate.sdf.SphereSDF",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2901.4731,
+        "Y": 3719.864
+      }
+    },
+    {
+      "ChildId": "7a717455-d5ee-4de7-ab90-a171a043c44c",
+      "SymbolName": "Lib.numbers.float.adjust.Remap",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5700.3853,
+        "Y": 5400.316
+      }
+    },
+    {
+      "ChildId": "7b791544-2cc5-47f5-91a5-f8ddf2528143",
+      "SymbolName": "Lib.field.adjust.NoiseDisplaceSDF",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4978.493,
+        "Y": 6489.053
+      }
+    },
+    {
+      "ChildId": "7c2ff046-3c0e-4a8c-ab0f-52a14de84133",
+      "SymbolName": "Lib.mesh.generate.SphereMesh",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 2447.829,
+        "Y": 5065.9473
+      }
+    },
+    {
+      "ChildId": "7cbb0520-adba-44bf-a4a8-4feda116f2fe",
+      "SymbolName": "Lib.numbers.anim.animators.TriggerAnim",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 5368.7705,
+        "Y": -1566.8147
+      }
+    },
+    {
+      "ChildId": "7ce9b233-46eb-43d5-a491-bb8b20418354",
+      "SymbolName": "Lib.point.modify.SelectPointsWithSDF",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3460.7166,
+        "Y": 5015.9814
+      }
+    },
+    {
+      "ChildId": "7d9e0e95-b72e-49ea-97cc-5d233d5556d3",
+      "SymbolName": "Lib.image.fx.blur.Blur",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 3855.4844,
+        "Y": 1635.6583
+      }
+    },
+    {
+      "ChildId": "7e4207a1-831d-4fb7-bccf-060fb20eeb15",
+      "SymbolName": "Lib.point.generate.RepeatAtPoints",
+      "Position": {
+        "X": 4208.907,
+        "Y": 2204.733
+      }
+    },
+    {
+      "ChildId": "7ea4406b-3c48-46e0-87ea-2e604279175e",
+      "SymbolName": "Lib.numbers.anim.animators.TriggerAnim",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2382.0596,
+        "Y": 1389.4579
+      }
+    },
+    {
+      "ChildId": "7fb152b4-4f9c-4f7e-b73d-70d8c7c64547",
+      "SymbolName": "Lib.mesh.draw.DrawMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2695.0356,
+        "Y": -4460.081
+      }
+    },
+    {
+      "ChildId": "7fced07d-0f5d-4b5d-85c1-150eb04a0071",
+      "SymbolName": "Lib.point.modify.MapPointAttributes",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 3041.4731,
+        "Y": 4034.864
+      }
+    },
+    {
+      "ChildId": "80003dff-af01-4ad1-8bc0-e7f211e829bb",
+      "SymbolName": "Lib.point.generate.RepeatAtPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Comment": "Potential Window Positions",
+      "Position": {
+        "X": 2494.297,
+        "Y": 3652.3118
+      }
+    },
+    {
+      "ChildId": "80383d14-1c15-4994-a662-e5c49c6aa9b3",
+      "SymbolName": "Lib.particle.force.TurbulenceForce",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2522.0596,
+        "Y": 1217.6486
+      }
+    },
+    {
+      "ChildId": "805fd91f-1664-4ab6-a628-8d19f6ee96cc",
+      "SymbolName": "Lib.mesh.generate.SphereMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3258.9946,
+        "Y": -5003.6284
+      }
+    },
+    {
+      "ChildId": "80732683-0b29-4e03-8b30-a332f46ccb7e",
+      "SymbolName": "Lib.field.render.RaymarchField",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3245.4744,
+        "Y": 5475.8545
+      }
+    },
+    {
+      "ChildId": "80ea1677-b61a-412f-8598-1184592bab0c",
+      "SymbolName": "Lib.image.use.NormalMap",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 4313.618,
+        "Y": 1510.9117
+      }
+    },
+    {
+      "ChildId": "81ea7139-95d6-49f5-8e38-a70d22cd6e8a",
+      "SymbolName": "Lib.point.modify.MoveToSDF",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 2334.825,
+        "Y": 2970.5251
+      }
+    },
+    {
+      "ChildId": "821b2f64-8031-4d0f-9e83-171cd2b9abe5",
+      "SymbolName": "Lib.mesh.generate.QuadMesh",
+      "SectionId": "639787b6-4128-46f8-9f13-33b61274a5d4",
+      "Position": {
+        "X": 3222.9211,
+        "Y": -258.55844
+      }
+    },
+    {
+      "ChildId": "821f8e2f-045c-48ac-8493-9109d252de5d",
+      "SymbolName": "Lib.point.generate.GridPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2494.297,
+        "Y": 3887.973
+      }
+    },
+    {
+      "ChildId": "82261ed9-8577-4c25-a9c5-f48555378950",
+      "SymbolName": "Lib.mesh.generate.TorusMesh",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3705.9285,
+        "Y": 4935.411
+      }
+    },
+    {
+      "ChildId": "823b2d05-e410-40cc-9800-d4e067a11662",
+      "SymbolName": "Lib.field.space.Translate",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3572.8574,
+        "Y": 5251.4136
+      }
+    },
+    {
+      "ChildId": "825617b9-0806-43e6-8b16-264f7bb7508b",
+      "SymbolName": "Lib.field.adjust.SetSDFMaterial",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4978.493,
+        "Y": 6419.053
+      }
+    },
+    {
+      "ChildId": "826d58a4-0db3-4c63-9cad-21c410718994",
+      "SymbolName": "Lib.point.modify.FilterPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 3041.4731,
+        "Y": 3579.864
+      }
+    },
+    {
+      "ChildId": "82ba9e64-851d-4704-8d23-5c35bd008d80",
+      "SymbolName": "Lib.numbers.anim.utils.SetKeyframes",
+      "SectionId": "83726f45-3168-471b-8a8b-607c0b8a2f54",
+      "Position": {
+        "X": 5137.5547,
+        "Y": -803.744
+      }
+    },
+    {
+      "ChildId": "8379f7e5-ed07-4b82-bab8-1d0ad7e96791",
+      "SymbolName": "Lib.numbers.vec3.PerlinNoise3",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2280.5752,
+        "Y": 5637.295
+      }
+    },
+    {
+      "ChildId": "84434655-5f24-4c1b-87e3-c9d7952ded88",
+      "SymbolName": "Lib.point.generate.RadialPoints",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -4995.848,
+        "Y": 4804.829
+      }
+    },
+    {
+      "ChildId": "84e1db38-691a-4482-9d5a-b6abbe22f3b8",
+      "SymbolName": "Lib.numbers.vec3.PerlinNoise3",
+      "Position": {
+        "X": 6552.248,
+        "Y": 2038.1392
+      }
+    },
+    {
+      "ChildId": "867dd8a8-97d0-45e2-a9d3-df20db92d2fb",
+      "SymbolName": "Types.Values.Value",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2568.576,
+        "Y": 4607.5933
+      }
+    },
+    {
+      "ChildId": "86c59afa-0f99-42fc-92c6-18dd373e5522",
+      "SymbolName": "Lib.flow.TimeClip",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3743.2646,
+        "Y": -4065.8984
+      }
+    },
+    {
+      "ChildId": "87a315c2-ffea-4507-a6e5-4eb181638821",
+      "SymbolName": "Lib.numbers.anim.animators.TriggerAnim",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5275.849,
+        "Y": 4909.829
+      }
+    },
+    {
+      "ChildId": "8821c55f-d80a-48cc-8bd0-1b30077c5d9a",
+      "SymbolName": "Lib.point.generate.RadialPoints",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3294.651,
+        "Y": 5000.285
+      }
+    },
+    {
+      "ChildId": "88402878-5e7b-4405-948e-b645906ce16c",
+      "SymbolName": "Lib.particle.force.ReconstructiveForce",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 2599.5266,
+        "Y": 2954.4622
+      }
+    },
+    {
+      "ChildId": "884c3537-a628-49d5-8acd-b19622c3d17c",
+      "SymbolName": "Lib.field.generate.sdf.CylinderSDF",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5865.969,
+        "Y": 5507.696
+      }
+    },
+    {
+      "ChildId": "88cf9dac-2807-4426-9a99-495dd96ee354",
+      "SymbolName": "Lib.image.generate.basic.RenderTarget",
+      "Position": {
+        "X": 6692.248,
+        "Y": 2073.1392
+      }
+    },
+    {
+      "ChildId": "88fe9874-5bca-439a-bcac-9b7e0c1ff514",
+      "SymbolName": "Lib.point.draw.DrawLines",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -4696.903,
+        "Y": 4957.3774
+      }
+    },
+    {
+      "ChildId": "890e09ac-bf13-444d-9d1b-84142bf6fd95",
+      "SymbolName": "Lib.numbers.anim.animators.TriggerAnim",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2664.3108,
+        "Y": 1516.7765
+      }
+    },
+    {
+      "ChildId": "89424dfe-5392-4cc6-b2e2-247b88dbe676",
+      "SymbolName": "Lib.mesh.draw.DrawMesh",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2628.3901,
+        "Y": 5376.4834
+      }
+    },
+    {
+      "ChildId": "897a908f-77bf-4818-882c-c550ba50be03",
+      "SymbolName": "Lib.image.generate.basic.LinearGradient",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 3078.0022,
+        "Y": 4447.829
+      }
+    },
+    {
+      "ChildId": "89d312be-14a0-427f-aff0-ee02a022f020",
+      "SymbolName": "Lib.numbers.vec3.PerlinNoise3",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -5118.4937,
+        "Y": 6559.053
+      }
+    },
+    {
+      "ChildId": "89f08467-bdb0-4f3f-8039-d8c17e0be611",
+      "SymbolName": "Lib.render.shading.SetFog",
+      "SectionId": "fde27493-ac54-4ed4-b44c-badec58e9554",
+      "Position": {
+        "X": 3236.9158,
+        "Y": 2808.2612
+      }
+    },
+    {
+      "ChildId": "8b7371d5-8136-4bca-8f70-6816cd8861ed",
+      "SymbolName": "Lib.render.transform.Transform",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 2447.829,
+        "Y": 5205.9473
+      }
+    },
+    {
+      "ChildId": "8ca96a1b-637a-45e8-92dd-d908ea3d3b0f",
+      "SymbolName": "Lib.point.generate.PointsOnMesh",
+      "SectionId": "b78cbc6a-a80c-441a-9900-c11e81798a02",
+      "Position": {
+        "X": 3690.861,
+        "Y": 298.3291
+      }
+    },
+    {
+      "ChildId": "8d51491f-8a4e-4228-abc5-c56b1a8e49ba",
+      "SymbolName": "Lib.numbers.anim.time.Time",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2242.0596,
+        "Y": 1287.6486
+      }
+    },
+    {
+      "ChildId": "8e1d1518-814a-478c-9f67-ee672ca02123",
+      "SymbolName": "Lib.numbers.bool.process.DelayTriggerChange",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5135.849,
+        "Y": 5049.8286
+      }
+    },
+    {
+      "ChildId": "8e70e299-718f-4ff5-97d6-78cbcee49a82",
+      "SymbolName": "Lib.render.basic.Text",
+      "SectionId": "f520c6a4-96fc-42b8-a685-ff1a39e86c8c",
+      "Position": {
+        "X": 5986.887,
+        "Y": 2459.1821
+      }
+    },
+    {
+      "ChildId": "8e913a65-689f-4f20-8fde-1f11e3c645c6",
+      "SymbolName": "Lib.point.modify.MapPointAttributes",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -4995.848,
+        "Y": 4839.829
+      }
+    },
+    {
+      "ChildId": "8ebe193c-7553-40e4-b8fa-e4745b714757",
+      "SymbolName": "Lib.field.combine.CombineSDF",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3673.917,
+        "Y": 8122.8184
+      }
+    },
+    {
+      "ChildId": "8f3d0b04-6482-44b3-bfd5-32752ba10876",
+      "SymbolName": "Lib.flow.context.SetBoolVar",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 5617.2847,
+        "Y": -1184.6501
+      }
+    },
+    {
+      "ChildId": "8f9c420d-f36c-4153-a3f1-552ff85d6dfe",
+      "SymbolName": "Lib.point.draw.DrawPoints",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -4696.903,
+        "Y": 4852.3774
+      }
+    },
+    {
+      "ChildId": "90932c77-b3ea-4fb2-9107-ec85cb19c99f",
+      "SymbolName": "Lib.flow.context.GetFloatVar",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2242.0596,
+        "Y": 1252.6486
+      }
+    },
+    {
+      "ChildId": "90c06891-a64f-423d-adfe-bb6aab034d69",
+      "SymbolName": "Lib.flow.TimeClip",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3743.2646,
+        "Y": -4232.025
+      }
+    },
+    {
+      "ChildId": "90c6eabf-e946-4a41-84a2-047bca9fa838",
+      "SymbolName": "Lib.render.camera.OrbitCamera",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2880.529,
+        "Y": 6764.8403
+      }
+    },
+    {
+      "ChildId": "910ab9ef-f9da-4d51-b6b6-adae80ea1829",
+      "SymbolName": "Lib.particle.ParticleSystem",
+      "Position": {
+        "X": 4208.907,
+        "Y": 2274.733
+      }
+    },
+    {
+      "ChildId": "91b6348e-7786-43e3-95e3-9a2a10f7f0ae",
+      "SymbolName": "Lib.field.space.RotateAxis",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3572.8574,
+        "Y": 5181.4136
+      }
+    },
+    {
+      "ChildId": "92b59726-2da5-4b6f-bbea-63656f6b906b",
+      "SymbolName": "Lib.point.modify.SetPointAttributes",
+      "SectionId": "b78cbc6a-a80c-441a-9900-c11e81798a02",
+      "Position": {
+        "X": 3690.861,
+        "Y": 368.3291
+      }
+    },
+    {
+      "ChildId": "92db8900-3882-4d3f-84ff-d6c21936c8ef",
+      "SymbolName": "Lib.numbers.anim.time.Time",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3160.529,
+        "Y": 6659.8403
+      }
+    },
+    {
+      "ChildId": "93376de7-753c-4153-859d-268b26f7d561",
+      "SymbolName": "Lib.field.generate.sdf.BoxSDF",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3954.2522,
+        "Y": 5466.0986
+      }
+    },
+    {
+      "ChildId": "93378148-a500-44f4-8193-48ec8cc3e152",
+      "SymbolName": "Lib.image.fx.blur.Bloom",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4493.165,
+        "Y": 6717.227
+      }
+    },
+    {
+      "ChildId": "93ff91be-c710-439e-8054-bc8904e2e236",
+      "SymbolName": "Lib.numbers.bool.combine.All",
+      "SectionId": "83726f45-3168-471b-8a8b-607c0b8a2f54",
+      "Position": {
+        "X": 5137.5547,
+        "Y": -873.7445
+      }
+    },
+    {
+      "ChildId": "94a36afe-c873-4464-bdab-9c86d87b5aca",
+      "SymbolName": "Lib.particle.force.SwitchParticleForce",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 2599.5266,
+        "Y": 3118.6206
+      }
+    },
+    {
+      "ChildId": "94e362e3-0b8e-4607-b8b9-668f32335e8d",
+      "SymbolName": "Lib.image.generate.noise.FractalNoise",
+      "SectionId": "f2f074d9-b426-4cda-ae9a-1fb31e6c1a5f",
+      "Position": {
+        "X": -5235.6284,
+        "Y": 7101.438
+      }
+    },
+    {
+      "ChildId": "975b949d-f2bc-42e5-8181-321f6659511d",
+      "SymbolName": "Lib.numbers.anim.animators.AnimValue",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3160.5293,
+        "Y": 6484.8403
+      }
+    },
+    {
+      "ChildId": "978789b9-7f3b-4eaa-98a9-849685d5c56e",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "fde27493-ac54-4ed4-b44c-badec58e9554",
+      "Position": {
+        "X": 3236.9158,
+        "Y": 2668.2612
+      }
+    },
+    {
+      "ChildId": "97f2f317-bace-4327-9cae-1911be555027",
+      "SymbolName": "Lib.image.generate.basic.LinearGradient",
+      "Position": {
+        "X": 5050.9824,
+        "Y": 1995.9203
+      }
+    },
+    {
+      "ChildId": "98b3ebc4-32ab-4d4d-9e19-a49665fe33ac",
+      "SymbolName": "Lib.render.shading.SetEnvironment",
+      "SectionId": "f2f074d9-b426-4cda-ae9a-1fb31e6c1a5f",
+      "Position": {
+        "X": -4838.4927,
+        "Y": 7227.512
+      }
+    },
+    {
+      "ChildId": "992a32c5-27ef-4d2f-ac08-ff137145cd1d",
+      "SymbolName": "Lib.point.modify.RandomizePoints",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2814.733,
+        "Y": -3866.838
+      }
+    },
+    {
+      "ChildId": "994c7103-e47e-4448-934b-aeae3cb09695",
+      "SymbolName": "Lib.flow.Execute",
+      "Position": {
+        "X": 4918.071,
+        "Y": 2070.9373
+      }
+    },
+    {
+      "ChildId": "99d0db28-bfad-4f75-b361-fb0626b91c93",
+      "SymbolName": "Lib.point.generate.RepeatAtPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2494.297,
+        "Y": 3792.3127
+      }
+    },
+    {
+      "ChildId": "9ab467c9-2a85-449a-a134-718957da391f",
+      "SymbolName": "Lib.field.render.RaymarchField",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4773.1655,
+        "Y": 6542.227
+      }
+    },
+    {
+      "ChildId": "9b837c15-2f74-4ebe-9916-5ee1ed6ae3a4",
+      "SymbolName": "Lib.point.draw.DrawPoints",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4633.165,
+        "Y": 6437.227
+      }
+    },
+    {
+      "ChildId": "9c5439cc-e69c-4027-ba05-1e3226481cfb",
+      "SymbolName": "Lib.point.generate._GridPoints_Old",
+      "SectionId": "639787b6-4128-46f8-9f13-33b61274a5d4",
+      "Position": {
+        "X": 2965.539,
+        "Y": -275.12564
+      }
+    },
+    {
+      "ChildId": "9d37bc8d-64ea-445d-9a94-f7ace679e40a",
+      "SymbolName": "Lib.point.generate.RepeatAtPoints",
+      "SectionId": "b78cbc6a-a80c-441a-9900-c11e81798a02",
+      "Position": {
+        "X": 3970.8608,
+        "Y": 333.3291
+      }
+    },
+    {
+      "ChildId": "9e62f8f5-03eb-4963-b2a5-f76dc859cf42",
+      "SymbolName": "Lib.numbers.float.basic.Multiply",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5135.849,
+        "Y": 5119.8286
+      }
+    },
+    {
+      "ChildId": "9fc1ef29-5be6-4c12-89ce-365f254a645d",
+      "SymbolName": "Lib.numbers.anim.time.HasTimeChanged",
+      "Position": {
+        "X": 4068.9075,
+        "Y": 2344.733
+      }
+    },
+    {
+      "ChildId": "a01496f9-ad6a-4a82-ba47-3ae4238387c3",
+      "SymbolName": "Lib.point.draw.DrawPoints",
+      "SectionId": "75f806e8-4489-4a09-8f7f-5c1e80ede329",
+      "Position": {
+        "X": -3817.7964,
+        "Y": 4498.0728
+      }
+    },
+    {
+      "ChildId": "a058f58e-52d8-401e-9db8-97735c7963d6",
+      "SymbolName": "Lib.flow.context.GetVec3Var",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 2147.291,
+        "Y": 5152.9365
+      }
+    },
+    {
+      "ChildId": "a119f4f6-641c-4d22-b664-227450d24594",
+      "SymbolName": "Lib.render.shading.SetMaterial",
+      "SectionId": "639787b6-4128-46f8-9f13-33b61274a5d4",
+      "Position": {
+        "X": 3362.9224,
+        "Y": -223.55844
+      }
+    },
+    {
+      "ChildId": "a1735f9d-b085-456b-80ea-019de1dd8232",
+      "SymbolName": "Lib.point.generate.RepeatAtPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 3041.4731,
+        "Y": 3789.863
+      }
+    },
+    {
+      "ChildId": "a196b7ba-a01d-4854-89c6-d426623e37b4",
+      "SymbolName": "Types.Values.Value",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 1964.8605,
+        "Y": 2687.5981
+      }
+    },
+    {
+      "ChildId": "a29615b1-470a-479d-b2e2-f7c5d1a5a712",
+      "SymbolName": "Lib.particle.force.FieldVolumeForce",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4978.493,
+        "Y": 6594.053
+      }
+    },
+    {
+      "ChildId": "a2d80861-7b83-46d0-9078-21fd33d85c64",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "b78cbc6a-a80c-441a-9900-c11e81798a02",
+      "Position": {
+        "X": 3970.8608,
+        "Y": 648.3291
+      }
+    },
+    {
+      "ChildId": "a305a730-fc34-44b7-aea2-0d6f7293d9fd",
+      "SymbolName": "Lib.particle.force.FieldDistanceForce",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Comment": "Repell from ground",
+      "Position": {
+        "X": 2522.0596,
+        "Y": 1082.4482
+      }
+    },
+    {
+      "ChildId": "a3714068-6878-4ef1-b729-16a44be36228",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2814.181,
+        "Y": 5460.448
+      }
+    },
+    {
+      "ChildId": "a372b0f0-77cc-4094-9c13-a8563eb6babc",
+      "SymbolName": "Lib.render.transform.Group",
+      "Position": {
+        "X": 4471.9473,
+        "Y": 846.9763
+      }
+    },
+    {
+      "ChildId": "a59b07a5-e401-4f06-9331-3d52340bc19e",
+      "SymbolName": "Lib.image.generate.basic.RenderTarget",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 3715.4844,
+        "Y": 1635.6583
+      }
+    },
+    {
+      "ChildId": "a648bc8d-6cfe-4b06-846e-5189c65f03f7",
+      "SymbolName": "Lib.render.gizmo.DrawCamGizmos",
+      "Position": {
+        "X": 7124.897,
+        "Y": 1818.5079
+      }
+    },
+    {
+      "ChildId": "a6a77d91-8c7b-4581-93f6-708406a07962",
+      "SymbolName": "Lib.point.draw.DrawLines",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 3084.3108,
+        "Y": 1411.7765
+      }
+    },
+    {
+      "ChildId": "a6af1462-94f5-4582-9a43-290b97f94852",
+      "SymbolName": "Lib.field.space.RepeatPolar",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2933.4006,
+        "Y": 4804.829
+      }
+    },
+    {
+      "ChildId": "a6b35aa0-c44c-48e4-9f12-af930f82a816",
+      "SymbolName": "Lib.io.audio.AudioReaction",
+      "SectionId": "83726f45-3168-471b-8a8b-607c0b8a2f54",
+      "Position": {
+        "X": 4997.5547,
+        "Y": -733.7445
+      }
+    },
+    {
+      "ChildId": "a6d3e0bc-82f2-4b60-a429-9f10484f9302",
+      "SymbolName": "Lib.point.draw.DrawPoints",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -4995.848,
+        "Y": 5329.8286
+      }
+    },
+    {
+      "ChildId": "a8b20113-303c-4b1f-94ba-01d61f16ad32",
+      "SymbolName": "Types.Values.Boolean",
+      "Position": {
+        "X": 3582.5078,
+        "Y": 2343.2773
+      }
+    },
+    {
+      "ChildId": "a9cd0e24-6471-46a6-b4ef-f487040c27ef",
+      "SymbolName": "Lib.image.fx.blur.Blur",
+      "SectionId": "f2f074d9-b426-4cda-ae9a-1fb31e6c1a5f",
+      "Position": {
+        "X": -5148.821,
+        "Y": 7041.485
+      }
+    },
+    {
+      "ChildId": "aa113fec-599f-47b0-b786-94d368c216ba",
+      "SymbolName": "Types.Values.IntValue",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2832.2412,
+        "Y": 978.2366
+      }
+    },
+    {
+      "ChildId": "aa82bb8c-1ede-430a-8caf-37c7134fdea1",
+      "SymbolName": "Lib.particle.force.FieldDistanceForce",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5445.969,
+        "Y": 5472.696
+      }
+    },
+    {
+      "ChildId": "aacfc20e-fa11-489f-b4e0-87121c4d256a",
+      "SymbolName": "Lib.numbers.bool.combine.And",
+      "SectionId": "83726f45-3168-471b-8a8b-607c0b8a2f54",
+      "Position": {
+        "X": 4745.876,
+        "Y": -789.39343
+      }
+    },
+    {
+      "ChildId": "aaf29a77-23e9-41cb-a72a-0efc3f6c8f3d",
+      "SymbolName": "Lib.point.generate.RadialPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2354.297,
+        "Y": 3582.3127
+      }
+    },
+    {
+      "ChildId": "ab7ff33c-4094-428e-9ccf-a21067c82149",
+      "SymbolName": "Lib.render.postfx.SSAO",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4493.165,
+        "Y": 6647.227
+      }
+    },
+    {
+      "ChildId": "abe4198a-919c-4eb9-b615-ef265591fb9e",
+      "SymbolName": "Types.Values.Value",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 1964.8605,
+        "Y": 2722.5981
+      }
+    },
+    {
+      "ChildId": "ac433a73-511a-42ed-b62b-4473dd62b3f9",
+      "SymbolName": "Lib.mesh.draw.DrawMeshAtPoints",
+      "SectionId": "639787b6-4128-46f8-9f13-33b61274a5d4",
+      "Position": {
+        "X": 3362.9224,
+        "Y": -293.55844
+      }
+    },
+    {
+      "ChildId": "ad5727dc-ddc6-4952-b04b-e046f85470d9",
+      "SymbolName": "Lib.field.combine.CombineSDF",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -6004.3696,
+        "Y": 5697.8794
+      }
+    },
+    {
+      "ChildId": "ad8d849c-2dcd-459e-b7e7-e6a8a0ec0542",
+      "SymbolName": "Lib.particle.force.FieldVolumeForce",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2897.66,
+        "Y": 5928.1035
+      }
+    },
+    {
+      "ChildId": "aed92a8f-c7b4-40c3-9dd4-2c6af055487f",
+      "SymbolName": "Lib.point.modify.RandomizePoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2494.297,
+        "Y": 4267.1924
+      }
+    },
+    {
+      "ChildId": "af5c3c67-88a9-42e0-8370-daad981dd39b",
+      "SymbolName": "Lib.point.modify.MapPointAttributes",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 3084.3108,
+        "Y": 991.77637
+      }
+    },
+    {
+      "ChildId": "af7860a3-0025-4842-9514-54425b96c046",
+      "SymbolName": "Lib.mesh.generate.QuadMesh",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 3855.4844,
+        "Y": 1600.6583
+      }
+    },
+    {
+      "ChildId": "af879a41-1a28-4145-a13b-988cdb498559",
+      "SymbolName": "Lib.point.generate.RadialPoints",
+      "Position": {
+        "X": 3928.9072,
+        "Y": 2239.733
+      }
+    },
+    {
+      "ChildId": "af917f7b-9adf-4f2e-8347-3d5620e4a3dc",
+      "SymbolName": "Lib.field.space.Translate",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5585.97,
+        "Y": 5637.281
+      }
+    },
+    {
+      "ChildId": "afd27a39-791a-48ef-b9ad-5010af9496ea",
+      "SymbolName": "Lib.numbers.float.process.Damp",
+      "SectionId": "83726f45-3168-471b-8a8b-607c0b8a2f54",
+      "Position": {
+        "X": 4738.2314,
+        "Y": -664.9496
+      }
+    },
+    {
+      "ChildId": "b033dfc3-17ad-467d-88a9-0af5fdd53fe5",
+      "SymbolName": "Lib.mesh.generate.SphereMesh",
+      "SectionId": "639787b6-4128-46f8-9f13-33b61274a5d4",
+      "Position": {
+        "X": 3082.9204,
+        "Y": -83.55838
+      }
+    },
+    {
+      "ChildId": "b05e5a14-a08d-4247-b6ea-9dda2df845b2",
+      "SymbolName": "Types.Values.Boolean",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2382.0596,
+        "Y": 758.3291
+      }
+    },
+    {
+      "ChildId": "b0656fbf-2a24-4d5f-837a-94192a1e6800",
+      "SymbolName": "Lib.particle.force.VectorFieldForce",
+      "Position": {
+        "X": 4068.9072,
+        "Y": 2379.733
+      }
+    },
+    {
+      "ChildId": "b078e1d5-0891-40ac-84da-49f69d74a320",
+      "SymbolName": "Lib.point.modify.RandomizePoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 3041.4731,
+        "Y": 3649.864
+      }
+    },
+    {
+      "ChildId": "b0b336a0-8bef-4f41-8edb-d4299f76297e",
+      "SymbolName": "Lib.render.basic.Text",
+      "SectionId": "f520c6a4-96fc-42b8-a685-ff1a39e86c8c",
+      "Position": {
+        "X": 6308.763,
+        "Y": 2635.3555
+      }
+    },
+    {
+      "ChildId": "b0b34cc6-52a7-4090-8982-c812f64f40f9",
+      "SymbolName": "Lib.flow.TimeClip",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3743.2646,
+        "Y": -3938.0137
+      }
+    },
+    {
+      "ChildId": "b0b4f7ca-f5f3-4799-b4bb-0e47c4c5513c",
+      "SymbolName": "Lib.point.generate._GridPoints_Old",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2814.733,
+        "Y": -3901.838
+      }
+    },
+    {
+      "ChildId": "b0bb79da-c111-4f3c-93fb-ae8fc673794d",
+      "SymbolName": "Lib.field.generate.vec3.ToroidalVortexField",
+      "Position": {
+        "X": 3928.9072,
+        "Y": 2379.733
+      }
+    },
+    {
+      "ChildId": "b20de28e-df26-435e-a6a7-15fe15588881",
+      "SymbolName": "Lib.field.render.RaymarchField",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2802.0596,
+        "Y": 924.51526
+      }
+    },
+    {
+      "ChildId": "b3518063-3edf-44de-ac36-f3c4772e066e",
+      "SymbolName": "Lib.particle.force.TurbulenceForce",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3020.529,
+        "Y": 6624.8403
+      }
+    },
+    {
+      "ChildId": "b3c12723-6529-4854-8403-d5c2ffb87f18",
+      "SymbolName": "Lib.particle.ParticleSystem",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4633.165,
+        "Y": 6332.227
+      }
+    },
+    {
+      "ChildId": "b3cfe221-b400-4ea7-b8f7-adaa4b95f89f",
+      "SymbolName": "Lib.render.gizmo.DrawLineGrid",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3830.3213,
+        "Y": -5014.1763
+      }
+    },
+    {
+      "ChildId": "b4eaf490-2321-46fc-976a-1e7171feca91",
+      "SymbolName": "Lib.flow.TimeClip",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3731.1797,
+        "Y": -3594.3713
+      }
+    },
+    {
+      "ChildId": "b4eb2d31-81fd-4169-a4a7-45168b87098f",
+      "SymbolName": "Lib.point.modify.SetPointAttributes",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -4995.848,
+        "Y": 4874.829
+      }
+    },
+    {
+      "ChildId": "b52ef34a-3daa-491e-84f0-ae74dd73f6c3",
+      "SymbolName": "Lib.numbers.vec3.Vector3Gizmo",
+      "SectionId": "f2f074d9-b426-4cda-ae9a-1fb31e6c1a5f",
+      "Position": {
+        "X": -5229.279,
+        "Y": 7171.3345
+      }
+    },
+    {
+      "ChildId": "b577213c-7e30-4514-b4c1-43a9e0370aa3",
+      "SymbolName": "Lib.mesh.modify.TransformMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2747.815,
+        "Y": -4707.036
+      }
+    },
+    {
+      "ChildId": "b5d46b04-7dc4-4645-b32e-edbaa2692d2a",
+      "SymbolName": "Lib.particle.force.FieldVolumeForce",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5420.3843,
+        "Y": 5330.316
+      }
+    },
+    {
+      "ChildId": "b7f2a4d7-233d-4826-86f1-d3e81c9affcc",
+      "SymbolName": "Types.Values.Value",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2568.576,
+        "Y": 4677.5933
+      }
+    },
+    {
+      "ChildId": "b9a2da89-e01e-47aa-b627-67e8c9e32335",
+      "SymbolName": "Lib.flow.context.GetBoolVar",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2242.0596,
+        "Y": 1389.4579
+      }
+    },
+    {
+      "ChildId": "ba333050-8c42-4919-8920-200213f7aee8",
+      "SymbolName": "Lib.flow.context.SetFloatVar",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 5617.2847,
+        "Y": -1219.6501
+      }
+    },
+    {
+      "ChildId": "bc0657ff-e048-4d9a-8ed4-127cf33bb3e4",
+      "SymbolName": "Lib.image.analyze.ImageLevels",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 3078.0022,
+        "Y": 4517.83
+      }
+    },
+    {
+      "ChildId": "bcadc14f-4641-4beb-bc14-ee3da278efdd",
+      "SymbolName": "Lib.numbers.vec3.ScaleVector3",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 4033.6162,
+        "Y": 1405.9117
+      }
+    },
+    {
+      "ChildId": "bcc3e148-c790-4650-a2d7-48aab4f555f3",
+      "SymbolName": "Lib.image.generate.noise.Grain",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 4173.617,
+        "Y": 1510.9117
+      }
+    },
+    {
+      "ChildId": "bccfd0e9-3c89-4211-83ef-5d63f974af34",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "f520c6a4-96fc-42b8-a685-ff1a39e86c8c",
+      "Position": {
+        "X": 6308.7646,
+        "Y": 2546.3647
+      }
+    },
+    {
+      "ChildId": "bd8a11d5-5920-4559-a6ef-70e0c0117b53",
+      "SymbolName": "Lib.particle.force.VectorFieldForce",
+      "SectionId": "75f806e8-4489-4a09-8f7f-5c1e80ede329",
+      "Position": {
+        "X": -3957.7961,
+        "Y": 4428.0728
+      }
+    },
+    {
+      "ChildId": "bf061fc2-935a-4086-a858-64826a34904e",
+      "SymbolName": "Lib.render.shading.SetMaterial",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4633.165,
+        "Y": 6577.227
+      }
+    },
+    {
+      "ChildId": "c0aad001-b900-40f4-87c8-91b5331957a1",
+      "SymbolName": "Lib.field.generate.texture.SubDivPattern3d",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -5118.4927,
+        "Y": 6454.053
+      }
+    },
+    {
+      "ChildId": "c0b83e4d-6440-434d-ad15-86055d9513db",
+      "SymbolName": "Lib.field.adjust.PushPullSDF",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3073.6409,
+        "Y": 8637.44
+      }
+    },
+    {
+      "ChildId": "c15a1aa2-318c-4c38-8d83-b6b61759926f",
+      "SymbolName": "Lib.point.generate.RepeatAtPoints",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2939.0735,
+        "Y": 5332.188
+      }
+    },
+    {
+      "ChildId": "c1a38ba1-f9c4-4d07-b730-bfa7d778ac89",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3970.3223,
+        "Y": -5014.1763
+      }
+    },
+    {
+      "ChildId": "c382610f-db9b-42e5-bf43-941f2e858a76",
+      "SymbolName": "Lib.point.modify.MapPointAttributes",
+      "SectionId": "b78cbc6a-a80c-441a-9900-c11e81798a02",
+      "Position": {
+        "X": 3690.861,
+        "Y": 333.3291
+      }
+    },
+    {
+      "ChildId": "c398a35e-3dc7-4eec-b990-ff8d65092627",
+      "SymbolName": "Lib.flow.TimeClip",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3739.4062,
+        "Y": -4770.275
+      }
+    },
+    {
+      "ChildId": "c3a803ad-63f1-4ac8-ae9d-5461871d0130",
+      "SymbolName": "Lib.particle.ParticleSystem",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2880.529,
+        "Y": 6484.8403
+      }
+    },
+    {
+      "ChildId": "c50dc8b4-6e7c-4fe9-a3e5-9fa6d37f8108",
+      "SymbolName": "Lib.numbers.anim.animators.TriggerAnim",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 1952.5891,
+        "Y": 5114.24
+      }
+    },
+    {
+      "ChildId": "c56613fd-18d7-4787-8315-a12c91ac1f9c",
+      "SymbolName": "Lib.mesh.generate.SphereMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2821.0552,
+        "Y": -4115.4834
+      }
+    },
+    {
+      "ChildId": "c57182d9-b21d-4519-84b2-305f7963b55f",
+      "SymbolName": "Lib.image.generate.basic.RadialGradient",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2555.0356,
+        "Y": -4390.081
+      }
+    },
+    {
+      "ChildId": "c5d3c0b4-1b35-4a48-9877-fa6dd3d14a63",
+      "SymbolName": "Lib.numbers.vec3.AddVec3",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2522.0596,
+        "Y": 924.51526
+      }
+    },
+    {
+      "ChildId": "c6075ea2-b294-4cd9-9434-01e5d13427cb",
+      "SymbolName": "Lib.particle.force.FieldVolumeForce",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 2331.5022,
+        "Y": 3126.5986
+      }
+    },
+    {
+      "ChildId": "c617a4ce-7691-4871-a9bb-8ae76c917463",
+      "SymbolName": "Lib.flow.context.GetBoolVar",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 1952.5891,
+        "Y": 5079.24
+      }
+    },
+    {
+      "ChildId": "c617c5a5-c459-4a1f-a657-8077ff7e5125",
+      "SymbolName": "Types.Values.Value",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 1964.8605,
+        "Y": 2617.5981
+      }
+    },
+    {
+      "ChildId": "c6444e43-f050-4dcc-adb0-a864403606db",
+      "SymbolName": "Lib.field.generate.sdf.PlaneSDF",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3572.8574,
+        "Y": 5146.4136
+      }
+    },
+    {
+      "ChildId": "c7823c0f-ee27-4933-8414-9f9da1fc5661",
+      "SymbolName": "Types.Values.Value",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 5161.459,
+        "Y": -1142.7095
+      }
+    },
+    {
+      "ChildId": "c7881200-95fb-40ba-84db-85b3e1140bc5",
+      "SymbolName": "Lib.particle.ParticleSystem",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 3084.3108,
+        "Y": 1026.7764
+      }
+    },
+    {
+      "ChildId": "c7fe08c5-5478-49ef-9832-4bb7a11f3ed0",
+      "SymbolName": "Lib.numbers.anim.animators.TriggerAnim",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5700.3853,
+        "Y": 5365.316
+      }
+    },
+    {
+      "ChildId": "c821196e-d0b5-46ae-be24-fcd0dc1427ad",
+      "SymbolName": "Lib.point.generate.RadialPoints",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 2104.8608,
+        "Y": 2582.5981
+      }
+    },
+    {
+      "ChildId": "c82c16a7-78dd-4b76-8292-62893cef6811",
+      "SymbolName": "Lib.mesh.modify.DisplaceMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2695.0356,
+        "Y": -4530.081
+      }
+    },
+    {
+      "ChildId": "c85b0e5b-ef3f-420c-b437-05837bea9f7f",
+      "SymbolName": "Lib.point.modify.MoveToSDF",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3461.6277,
+        "Y": 8667.099
+      }
+    },
+    {
+      "ChildId": "c90ba1da-6dd2-43d7-85d6-5977f42cfafa",
+      "SymbolName": "Types.Values.Value",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2568.576,
+        "Y": 4642.5923
+      }
+    },
+    {
+      "ChildId": "ca0e1819-0c0a-4e08-99df-e9aa79dde3a0",
+      "SymbolName": "Lib.point.generate.LinePoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2214.297,
+        "Y": 4267.1924
+      }
+    },
+    {
+      "ChildId": "cbfa28f7-0f08-437f-adf0-b6c46db2448e",
+      "SymbolName": "Lib.field.generate.texture.SubDivPattern3d",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3167.2769,
+        "Y": 8049.5117
+      }
+    },
+    {
+      "ChildId": "cccf714b-f5d8-4d30-b980-44eb0100fd89",
+      "SymbolName": "Lib.image.generate.noise.Grain",
+      "Position": {
+        "X": 6832.248,
+        "Y": 2178.1392
+      }
+    },
+    {
+      "ChildId": "ccd66a45-1dea-461d-8d29-7cbb4cfc14ad",
+      "SymbolName": "Lib.flow.TimeClip",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3739.4062,
+        "Y": -4735.275
+      }
+    },
+    {
+      "ChildId": "cd4949cb-7bef-4c26-9014-f62c69a844da",
+      "SymbolName": "Types.Values.Value",
+      "SectionId": "f520c6a4-96fc-42b8-a685-ff1a39e86c8c",
+      "Position": {
+        "X": 5846.013,
+        "Y": 2457.9932
+      }
+    },
+    {
+      "ChildId": "ce4bec01-587e-4059-b552-ced0f46d94f3",
+      "SymbolName": "Lib.point.draw.DrawPoints",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2944.3108,
+        "Y": 1481.7765
+      }
+    },
+    {
+      "ChildId": "cf0822fe-38c7-487f-8a9a-15f78732d300",
+      "SymbolName": "Lib.flow.TimeClip",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3731.1797,
+        "Y": -3559.3713
+      }
+    },
+    {
+      "ChildId": "cf6d99ab-c979-4520-b219-b641a81da166",
+      "SymbolName": "Lib.particle.ParticleSystem",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -4995.848,
+        "Y": 5014.8286
+      }
+    },
+    {
+      "ChildId": "d078bf34-855b-4e9c-a93a-db0f125d2fe3",
+      "SymbolName": "Lib.render.transform.Group",
+      "Position": {
+        "X": 6832.248,
+        "Y": 2248.1392
+      }
+    },
+    {
+      "ChildId": "d0dd23b2-b76b-4e72-a388-3b3aeac6afa3",
+      "SymbolName": "Lib.point.generate.GridPoints",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3461.6277,
+        "Y": 8527.099
+      }
+    },
+    {
+      "ChildId": "d16bd067-6f22-46ee-8b6d-a9dff73e0edf",
+      "SymbolName": "Lib.point.modify.FilterPoints",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -4995.848,
+        "Y": 4944.8296
+      }
+    },
+    {
+      "ChildId": "d1c7a57c-9a9f-4073-a6e6-786ffda4f511",
+      "SymbolName": "Lib.point.generate.RadialPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2214.297,
+        "Y": 4232.1924
+      }
+    },
+    {
+      "ChildId": "d2910243-3353-4b6f-a87e-1de530a7baa0",
+      "SymbolName": "Lib.point.modify.RandomizePoints",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2814.733,
+        "Y": -3761.8381
+      }
+    },
+    {
+      "ChildId": "d2b208ed-e489-4f7e-a1d4-4e8a0f43d3a6",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 5757.2847,
+        "Y": -1254.6501
+      }
+    },
+    {
+      "ChildId": "d2d4a098-2362-4541-a0fd-a101a5b91a9f",
+      "SymbolName": "Lib.render.basic.Layer2d",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3682.2988,
+        "Y": -5075.422
+      }
+    },
+    {
+      "ChildId": "d3b22009-30c3-458e-a52e-f1ced12e581a",
+      "SymbolName": "Lib.image.generate.basic.Blob",
+      "Position": {
+        "X": 5190.9834,
+        "Y": 1995.9203
+      }
+    },
+    {
+      "ChildId": "d6bc04ca-e3fa-47bf-bfe7-189cb561cc30",
+      "SymbolName": "Lib.point.modify.RandomizePoints",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 2104.8608,
+        "Y": 2652.5981
+      }
+    },
+    {
+      "ChildId": "d8b353a8-c347-495a-a52a-b47c5b1532bb",
+      "SymbolName": "Lib.mesh.modify.TransformMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2821.0552,
+        "Y": -4080.4834
+      }
+    },
+    {
+      "ChildId": "d8f6aa03-339f-4cea-8ff2-d12de9cec535",
+      "SymbolName": "Lib.point.generate.RepeatAtPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2494.297,
+        "Y": 4197.1924
+      }
+    },
+    {
+      "ChildId": "d8f976ba-bcc2-4dc2-bc57-6c3a383d9583",
+      "SymbolName": "Lib.render.transform.Group",
+      "Position": {
+        "X": 4208.907,
+        "Y": 2624.733
+      }
+    },
+    {
+      "ChildId": "d920c9bf-ca41-497d-8d97-1bf96ba5395f",
+      "SymbolName": "Lib.particle.force.FieldDistanceForce",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2662.0596,
+        "Y": 994.51526
+      }
+    },
+    {
+      "ChildId": "d9bbe8ce-e29a-45a3-8359-4be66601de65",
+      "SymbolName": "Lib.numbers.vec3.PerlinNoise3",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5700.3853,
+        "Y": 5330.316
+      }
+    },
+    {
+      "ChildId": "d9cada20-6823-4e10-b1f2-2a3b020bfbd0",
+      "SymbolName": "Lib.render.shading.SetFog",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 3715.4844,
+        "Y": 1600.6583
+      }
+    },
+    {
+      "ChildId": "da2a3e4d-9dd0-4aa8-bad4-7509fc867066",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3743.2646,
+        "Y": -4008.0137
+      }
+    },
+    {
+      "ChildId": "da448064-c0aa-4d5b-adbd-c3d97dbd12f8",
+      "SymbolName": "Lib.field.space.Translate",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3928.1582,
+        "Y": 5059.0073
+      }
+    },
+    {
+      "ChildId": "da608846-bde8-4410-8b5e-4ef8832cc17e",
+      "SymbolName": "Lib.mesh.draw.DrawMesh",
+      "SectionId": "f2f074d9-b426-4cda-ae9a-1fb31e6c1a5f",
+      "Position": {
+        "X": -4838.4927,
+        "Y": 6982.5117
+      }
+    },
+    {
+      "ChildId": "daaf409b-eb87-4351-bea7-ba2bde116f26",
+      "SymbolName": "Lib.render.postfx.SSAO",
+      "Position": {
+        "X": 6832.248,
+        "Y": 2073.1392
+      }
+    },
+    {
+      "ChildId": "dad347b9-123a-4a63-8bda-4157558ccf86",
+      "SymbolName": "Lib.numbers.float.adjust.Remap",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2428.5754,
+        "Y": 4677.5933
+      }
+    },
+    {
+      "ChildId": "dad67347-be1e-4906-9a46-bc158bd3d801",
+      "SymbolName": "Lib.field.generate.vec3.ToroidalVortexField",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3024.9536,
+        "Y": 5220.267
+      }
+    },
+    {
+      "ChildId": "dae5b5aa-9e8b-4d8b-8d89-57b9985a6f13",
+      "SymbolName": "Types.Values.Value",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 4706.04,
+        "Y": -1288.104
+      }
+    },
+    {
+      "ChildId": "db43e56d-2caf-4381-bbee-5d95e7fd5e96",
+      "SymbolName": "Lib.flow.context.GetBoolVar",
+      "Position": {
+        "X": 3582.5078,
+        "Y": 2308.2773
+      }
+    },
+    {
+      "ChildId": "dbd434dd-ab0b-4229-892a-6632f52f9cb0",
+      "SymbolName": "Lib.point.generate.RadialPoints",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4633.165,
+        "Y": 6262.227
+      }
+    },
+    {
+      "ChildId": "dbda9f96-f24e-445c-a223-4afccebe6b8a",
+      "SymbolName": "Lib.point.transform.TransformPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2354.297,
+        "Y": 3827.3127
+      }
+    },
+    {
+      "ChildId": "dd345ad6-782e-4e07-b9e7-43e2755d5c45",
+      "SymbolName": "Lib.numbers.float.basic.Sum",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 5648.7715,
+        "Y": -1566.8147
+      }
+    },
+    {
+      "ChildId": "ddfdbf2b-86c9-4eef-8fac-42a946524ab7",
+      "SymbolName": "Lib.numbers.color.SampleGradient",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2804.3108,
+        "Y": 1516.7765
+      }
+    },
+    {
+      "ChildId": "df00bbf6-8642-4fe1-ba2e-fc1fae57b14a",
+      "SymbolName": "Lib.point.draw.DrawLines",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2939.0735,
+        "Y": 5402.188
+      }
+    },
+    {
+      "ChildId": "df238786-e54b-4312-8ac2-c245434d3b4c",
+      "SymbolName": "Lib.numbers.float.basic.Sum",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 5301.459,
+        "Y": -1142.7095
+      }
+    },
+    {
+      "ChildId": "dfa271ca-46b1-4aba-918c-59772f8e2e4b",
+      "SymbolName": "Lib.render.gizmo._.DrawSphere",
+      "SectionId": "f2f074d9-b426-4cda-ae9a-1fb31e6c1a5f",
+      "Position": {
+        "X": -4978.4927,
+        "Y": 7192.512
+      }
+    },
+    {
+      "ChildId": "dfb18a32-5bf4-4482-b2f0-204cf6385406",
+      "SymbolName": "Lib.flow.TimeClip",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3258.9946,
+        "Y": -4898.6284
+      }
+    },
+    {
+      "ChildId": "e0b61d9a-a770-424f-98f7-f83359f6b0d8",
+      "SymbolName": "Lib.field.generate.vec3.ToroidalVortexField",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3160.5293,
+        "Y": 6554.8403
+      }
+    },
+    {
+      "ChildId": "e0ca054f-24f7-42b7-b9b2-f75d4c8905a5",
+      "SymbolName": "Lib.flow.Execute",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 4484.757,
+        "Y": -4744.311
+      }
+    },
+    {
+      "ChildId": "e126e77e-8d10-49e5-a5cb-6f719b987c0e",
+      "SymbolName": "Lib.flow.context.GetVec3Var",
+      "Position": {
+        "X": 5050.9834,
+        "Y": 1890.9203
+      }
+    },
+    {
+      "ChildId": "e14a824b-e04f-4217-a60b-d54448a2afc9",
+      "SymbolName": "Lib.numbers.float.adjust.Remap",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5275.849,
+        "Y": 5119.8286
+      }
+    },
+    {
+      "ChildId": "e15e98b6-966e-4d7b-935e-631b7d10718d",
+      "SymbolName": "Lib.numbers.anim.time.HasTimeChanged",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2382.0596,
+        "Y": 828.3291
+      }
+    },
+    {
+      "ChildId": "e1a1db25-a0ca-43f9-b941-2313da6ce105",
+      "SymbolName": "Lib.mesh.draw.DrawMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2821.0552,
+        "Y": -4045.4834
+      }
+    },
+    {
+      "ChildId": "e1fa4398-c8bb-412f-8f5b-959adeb3aaaa",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Position": {
+        "X": 4453.618,
+        "Y": 1545.9117
+      }
+    },
+    {
+      "ChildId": "e32ee961-0f20-41c8-a4c3-0c8d99ce288d",
+      "SymbolName": "Lib.field.render.RaymarchField",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3673.917,
+        "Y": 8402.819
+      }
+    },
+    {
+      "ChildId": "e4567be2-04ca-4912-ac35-92dd042b2c48",
+      "SymbolName": "Lib.mesh.draw.DrawMeshAtPoints",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 1958.2639,
+        "Y": 5667.4375
+      }
+    },
+    {
+      "ChildId": "e504d071-c2b5-4969-8973-783c558309a7",
+      "SymbolName": "Lib.point.generate.GridPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Comment": "City Grid",
+      "Position": {
+        "X": 3041.4731,
+        "Y": 3509.864
+      }
+    },
+    {
+      "ChildId": "e53031bb-233d-458d-81c2-1a29981925d6",
+      "SymbolName": "Lib.particle.force.TurbulenceForce",
+      "SectionId": "75f806e8-4489-4a09-8f7f-5c1e80ede329",
+      "Position": {
+        "X": -3957.7961,
+        "Y": 4463.0728
+      }
+    },
+    {
+      "ChildId": "e539772d-2122-45df-84c1-28d0d163668d",
+      "SymbolName": "Lib.field.combine.CombineSDF",
+      "SectionId": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Position": {
+        "X": -5585.97,
+        "Y": 5472.696
+      }
+    },
+    {
+      "ChildId": "e542c7a9-d683-4045-b6a9-814a96f4d81c",
+      "SymbolName": "Lib.numbers.color.BlendColors",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 1952.5891,
+        "Y": 5184.24
+      }
+    },
+    {
+      "ChildId": "e550bd9b-0dd7-4f64-b817-d0b44ecd4fbe",
+      "SymbolName": "Lib.io.audio.AudioReaction",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -5258.493,
+        "Y": 6524.053
+      }
+    },
+    {
+      "ChildId": "e563722a-f25b-4e38-b0f7-4c41ee50ae49",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3743.2646,
+        "Y": -4302.025
+      }
+    },
+    {
+      "ChildId": "e6fa919d-8f8f-42da-8953-8d9628da3a85",
+      "SymbolName": "Lib.flow.TimeClip",
+      "SectionId": "639787b6-4128-46f8-9f13-33b61274a5d4",
+      "Position": {
+        "X": 3642.9224,
+        "Y": -153.55838
+      }
+    },
+    {
+      "ChildId": "e72e8a63-8c62-4f25-832e-f861932e09be",
+      "SymbolName": "Lib.particle.force.FieldVolumeForce",
+      "Comment": "Explosion",
+      "Position": {
+        "X": 4068.9072,
+        "Y": 2449.733
+      }
+    },
+    {
+      "ChildId": "e76fa909-a61b-40fe-ba19-7e08d5ec1e16",
+      "SymbolName": "Lib.point.generate._GridPoints_Old",
+      "SectionId": "75f806e8-4489-4a09-8f7f-5c1e80ede329",
+      "Position": {
+        "X": -3817.7964,
+        "Y": 4323.0728
+      }
+    },
+    {
+      "ChildId": "e86cfa9a-4817-4215-8d2a-7ba2d84623f0",
+      "SymbolName": "Lib.point.modify.MoveToSDF",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 2334.825,
+        "Y": 2869.474
+      }
+    },
+    {
+      "ChildId": "e89b5657-1740-49ef-8310-766e3e38c5cd",
+      "SymbolName": "Lib.image.generate.noise.FractalNoise",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2408.7065,
+        "Y": -4529.77
+      }
+    },
+    {
+      "ChildId": "e92e7bff-fe3c-4bf0-9c76-e99ddf352a7a",
+      "SymbolName": "Lib.image.generate.basic.Blob",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4773.1655,
+        "Y": 6437.227
+      }
+    },
+    {
+      "ChildId": "ea58850f-c73e-45d2-907b-6d0133d7ab45",
+      "SymbolName": "Lib.numbers.anim.time.HasTimeChanged",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2944.3108,
+        "Y": 1341.7765
+      }
+    },
+    {
+      "ChildId": "ea5afe9d-bdc7-4658-8ead-064763f899b9",
+      "SymbolName": "Types.Values.Value",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2288.5754,
+        "Y": 4677.5933
+      }
+    },
+    {
+      "ChildId": "ea5bfbf1-7b9d-4ced-93b6-65a1ecf5212f",
+      "SymbolName": "Lib.field.generate.sdf.CustomSDF",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3673.917,
+        "Y": 8087.8193
+      }
+    },
+    {
+      "ChildId": "ea8d5bd5-554a-4ca5-a51b-d7b42b5acd93",
+      "SymbolName": "Lib.render.shading.SetMaterial",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2695.0356,
+        "Y": -4425.081
+      }
+    },
+    {
+      "ChildId": "eaecd839-2f7b-400d-8660-944b17098eb1",
+      "SymbolName": "Lib.mesh.generate.QuadMesh",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 1812.5912,
+        "Y": 5378.718
+      }
+    },
+    {
+      "ChildId": "eaffc512-a60b-493f-9337-fdbec31edbb2",
+      "SymbolName": "Lib.field.generate.vec3.ToroidalVortexField",
+      "SectionId": "75f806e8-4489-4a09-8f7f-5c1e80ede329",
+      "Position": {
+        "X": -4097.7964,
+        "Y": 4428.0728
+      }
+    },
+    {
+      "ChildId": "eb5e2934-3777-42fa-ba11-38a1607c75a6",
+      "SymbolName": "Lib.numbers.float.basic.Multiply",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2382.0596,
+        "Y": 1182.6486
+      }
+    },
+    {
+      "ChildId": "ebf25f88-cfab-4933-a1f2-b8ca8d54b297",
+      "SymbolName": "Lib.point.transform.TransformPoints",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 1958.2639,
+        "Y": 5632.4375
+      }
+    },
+    {
+      "ChildId": "ec116c30-16b7-4125-b4a0-82b8970d36ed",
+      "SymbolName": "Lib.mesh.modify.TransformMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 3258.9946,
+        "Y": -4968.6284
+      }
+    },
+    {
+      "ChildId": "ec35d292-c73e-4655-9048-684e585eb4a0",
+      "SymbolName": "Lib.flow.Once",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2382.0596,
+        "Y": 793.3291
+      }
+    },
+    {
+      "ChildId": "ecfb7953-bff9-40ff-a593-f0c303bd2d76",
+      "SymbolName": "Lib.mesh.generate.CubeMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2674.733,
+        "Y": -3691.8381
+      }
+    },
+    {
+      "ChildId": "ed637130-42ef-4505-87e2-0f03da807be3",
+      "SymbolName": "Lib.render.transform.SpreadLayout",
+      "SectionId": "f520c6a4-96fc-42b8-a685-ff1a39e86c8c",
+      "Position": {
+        "X": 6308.7646,
+        "Y": 2476.3647
+      }
+    },
+    {
+      "ChildId": "edad1665-b4ed-4af3-93dc-5db97828e3ba",
+      "SymbolName": "Lib.numbers.anim.time.HasTimeChanged",
+      "SectionId": "83726f45-3168-471b-8a8b-607c0b8a2f54",
+      "Position": {
+        "X": 4605.8755,
+        "Y": -789.39343
+      }
+    },
+    {
+      "ChildId": "edf3096d-178f-4448-8359-de1234f6822f",
+      "SymbolName": "Types.Values.Value",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 4706.04,
+        "Y": -1234.589
+      }
+    },
+    {
+      "ChildId": "ee2b64cb-46de-491c-90f5-0917d7f7e62a",
+      "SymbolName": "Lib.field.analyze.VisualizeFieldDistance",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3416.1423,
+        "Y": 8361.065
+      }
+    },
+    {
+      "ChildId": "ee866055-a03a-4193-a27e-2047d30a75ee",
+      "SymbolName": "Lib.field.space.TransformField",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3073.6409,
+        "Y": 8602.44
+      }
+    },
+    {
+      "ChildId": "eefe40fa-654e-467a-9505-ed886fe1494d",
+      "SymbolName": "Lib.image.generate.basic.Blob",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2408.7065,
+        "Y": -4459.77
+      }
+    },
+    {
+      "ChildId": "ef1ab3a2-e71e-4a33-b46e-84ce69d41a0c",
+      "SymbolName": "Lib.image.generate.basic.Blob",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 5788.7705,
+        "Y": -1601.8147
+      }
+    },
+    {
+      "ChildId": "ef78c753-f70f-4f54-83b6-2e497c3fbc3e",
+      "SymbolName": "Lib.image.generate.basic.Blob",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2408.7065,
+        "Y": -4494.77
+      }
+    },
+    {
+      "ChildId": "f01501f8-4c25-4e50-88b1-0cb8eda5341f",
+      "SymbolName": "Lib.render.transform.Group",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4633.165,
+        "Y": 6507.227
+      }
+    },
+    {
+      "ChildId": "f112e084-9f29-46b0-8fce-1a8fb9808687",
+      "SymbolName": "Lib.numbers.vec3.PerlinNoise3",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2219.2078,
+        "Y": 1000.5669
+      }
+    },
+    {
+      "ChildId": "f1abf352-585a-411e-9788-aae084c63040",
+      "SymbolName": "Lib.render.shading.SetFog",
+      "Position": {
+        "X": 5330.9834,
+        "Y": 1820.9203
+      }
+    },
+    {
+      "ChildId": "f1b189ed-abd7-4abe-bbc9-d7f0ec97bef7",
+      "SymbolName": "Lib.render.transform.Group",
+      "Position": {
+        "X": 5330.9834,
+        "Y": 1645.9203
+      }
+    },
+    {
+      "ChildId": "f1d5689f-db4a-4624-970d-0a37cfd30469",
+      "SymbolName": "Lib.render.basic.Layer2d",
+      "Position": {
+        "X": 6832.248,
+        "Y": 2213.1392
+      }
+    },
+    {
+      "ChildId": "f46a9425-a738-4398-898d-d656d899e0a6",
+      "SymbolName": "Lib.point.modify.FilterPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2494.297,
+        "Y": 4092.1934
+      }
+    },
+    {
+      "ChildId": "f48ba798-a699-4906-bfc6-c9f3f33343f4",
+      "SymbolName": "Lib.numbers.vec3.PerlinNoise3",
+      "Position": {
+        "X": 5472.181,
+        "Y": 2307.398
+      }
+    },
+    {
+      "ChildId": "f48e8442-df6d-4ce7-a939-a6581df36216",
+      "SymbolName": "Lib.image.fx.blur.Bloom",
+      "Position": {
+        "X": 6832.248,
+        "Y": 2143.1392
+      }
+    },
+    {
+      "ChildId": "f50dc2e0-60a7-4102-afce-bc3ee5277b9a",
+      "SymbolName": "Lib.numbers.vec3.Vector3Gizmo",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 2099.989,
+        "Y": 3658.7224
+      }
+    },
+    {
+      "ChildId": "f55d5b00-2128-4779-8408-c96857b48e1b",
+      "SymbolName": "Lib.point.modify.RandomizePoints",
+      "SectionId": "639787b6-4128-46f8-9f13-33b61274a5d4",
+      "Position": {
+        "X": 2984.77,
+        "Y": -157.3489
+      }
+    },
+    {
+      "ChildId": "f594b65a-4e20-4b8c-a231-ce3637da0b3b",
+      "SymbolName": "Lib.particle.force.FieldVolumeForce",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -2582.35,
+        "Y": 5152.5635
+      }
+    },
+    {
+      "ChildId": "f5adaad6-989f-44ae-b2d9-7e9344f1ca95",
+      "SymbolName": "Lib.field.space.TransformField",
+      "SectionId": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Position": {
+        "X": -4978.493,
+        "Y": 6524.053
+      }
+    },
+    {
+      "ChildId": "f5fca557-8329-4822-bf01-0cdbeb08fff1",
+      "SymbolName": "Lib.point.modify.SelectPoints",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2814.733,
+        "Y": -3796.8381
+      }
+    },
+    {
+      "ChildId": "fae89a96-ca04-44d9-86b5-e239fa2361d2",
+      "SymbolName": "Lib.render.camera.Camera",
+      "Position": {
+        "X": 6889.902,
+        "Y": 1812.5192
+      }
+    },
+    {
+      "ChildId": "fc5aa0c6-e097-44a8-8818-864551610fd9",
+      "SymbolName": "Lib.field.adjust.InvertSDF",
+      "SectionId": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Position": {
+        "X": -3813.917,
+        "Y": 8262.818
+      }
+    },
+    {
+      "ChildId": "fcfdc230-7363-4ea2-ada2-e4d3dba972aa",
+      "SymbolName": "Types.Values.Value",
+      "SectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Position": {
+        "X": 5161.459,
+        "Y": -1107.7095
+      }
+    },
+    {
+      "ChildId": "fd450f0e-d63c-4f80-ba1a-2b149f73d1f2",
+      "SymbolName": "Lib.render.shading.SetMaterial",
+      "SectionId": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Position": {
+        "X": 1952.5891,
+        "Y": 5413.718
+      }
+    },
+    {
+      "ChildId": "fd8f06d7-c47e-4aed-b13e-956e81d5fb60",
+      "SymbolName": "Lib.point.generate.CommonPointSets",
+      "SectionId": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Position": {
+        "X": -3279.7966,
+        "Y": 5369.405
+      }
+    },
+    {
+      "ChildId": "fdb6eb8c-8b0c-4423-a2ed-b0d9c4163675",
+      "SymbolName": "pixtur.DemosByStill.ashgrow.sdfScenes.sdfScenes.ab_Mountains1",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 2096.93,
+        "Y": 3054.8206
+      }
+    },
+    {
+      "ChildId": "fe38406c-fbdc-447a-b482-90a9550ce8ac",
+      "SymbolName": "Lib.numbers.anim.animators.TriggerAnim",
+      "SectionId": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Position": {
+        "X": 2522.0596,
+        "Y": 1147.6486
+      }
+    },
+    {
+      "ChildId": "fe8e9da9-4f08-4386-9e52-5f38c0ad828a",
+      "SymbolName": "Lib.mesh.modify.TransformMesh",
+      "SectionId": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Position": {
+        "X": 2763.4077,
+        "Y": -4276.6074
+      }
+    },
+    {
+      "ChildId": "feeb4a5a-734b-4ad8-b73d-415d82b3e4d8",
+      "SymbolName": "Lib.flow.Switch",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 2599.5266,
+        "Y": 3254.344
+      }
+    },
+    {
+      "ChildId": "fefd9196-c0a7-474d-a681-dc0fb29bf46f",
+      "SymbolName": "Lib.point.combine.PickPointList",
+      "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Position": {
+        "X": 2599.5266,
+        "Y": 2814.4622
+      }
+    },
+    {
+      "ChildId": "ff1964f8-814d-4b9a-9823-b064a2cef31f",
+      "SymbolName": "Lib.point.transform.TransformPoints",
+      "SectionId": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Position": {
+        "X": 3041.4731,
+        "Y": 3859.863
+      }
+    }
+  ],
+  "OutputUis": [
+    {
+      "OutputId": "ab049cff-2eed-4a57-b618-cb1260877f13"/*ColorBuffer*/,
+      "Position": {
+        "X": 6832.248,
+        "Y": 2388.1392
+      }
+    }
+  ],
+  "Sections": [
+    {
+      "Id": "0186e0b6-7ed1-47a3-a857-4f3967657735",
+      "Label": "Animatic Content",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": 2348.7065,
+        "Y": -5170.422
+      },
+      "Size": {
+        "X": 2314.8425,
+        "Y": 1737.4165
+      }
+    },
+    {
+      "Id": "1bf48c05-e0b5-4549-b41a-d6ad3e07eae9",
+      "Label": "Geometry Build Up Test",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": -6204.3706,
+        "Y": 4744.829
+      },
+      "Size": {
+        "X": 1881.2056,
+        "Y": 1374.4736
+      }
+    },
+    {
+      "Id": "4c2338bc-cc89-4b92-aab3-d1ca20ea9cac",
+      "Title": "\n- Particles guidance through reconstrection force\n- \"The Expanse\" buildings\n- Velocity Force\n- Factories\n- Highways\n\nTweaking\n- Hide floor in the middle\n- ColorGrade animation\n\nBeginning:\n- Glow tweak reduce glow\n- More black spheres\n-\n\n\n\n\n\n\n\n\n\n",
+      "Label": "TODO",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": -1527.0354,
+        "Y": 3668.4944
+      },
+      "Size": {
+        "X": 259.92947,
+        "Y": 332.8059
+      }
+    },
+    {
+      "Id": "58c043fe-48fd-4650-a252-bb7774747b47",
+      "Label": "Insta particle reflection colorize test",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": -5318.493,
+        "Y": 6202.227
+      },
+      "Size": {
+        "X": 995.3281,
+        "Y": 600.0
+      }
+    },
+    {
+      "Id": "5be9d8a2-269f-4164-b30e-ad547a4ef771",
+      "Label": "Main Ribbons",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": 2173.8362,
+        "Y": 621.93396
+      },
+      "Size": {
+        "X": 1098.7808,
+        "Y": 1085.1432
+      }
+    },
+    {
+      "Id": "5ffa8c1d-1c18-4dd8-a0ff-966593f363e4",
+      "Label": "Babel!",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": -4013.917,
+        "Y": 7989.5117
+      },
+      "Size": {
+        "X": 1110.2761,
+        "Y": 832.5874
+      }
+    },
+    {
+      "Id": "639787b6-4128-46f8-9f13-33b61274a5d4",
+      "Label": "Beginning",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": 2924.77,
+        "Y": -353.55844
+      },
+      "Size": {
+        "X": 966.9988,
+        "Y": 362.15353
+      }
+    },
+    {
+      "Id": "75f806e8-4489-4a09-8f7f-5c1e80ede329",
+      "Label": "Boom Test1",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": -4157.797,
+        "Y": 4263.0728
+      },
+      "Size": {
+        "X": 510.0,
+        "Y": 320.0
+      }
+    },
+    {
+      "Id": "83726f45-3168-471b-8a8b-607c0b8a2f54",
+      "Label": "Record Volume Level",
+      "ParentSectionId": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": 4545.8755,
+        "Y": -1000.60974
+      },
+      "Size": {
+        "X": 761.6792,
+        "Y": 480.66016
+      }
+    },
+    {
+      "Id": "a5fffce3-a6d9-4d5f-b890-bcd3caaf50fe",
+      "Label": "Ending",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": 1639.228,
+        "Y": 4929.8545
+      },
+      "Size": {
+        "X": 1247.7583,
+        "Y": 925.23584
+      }
+    },
+    {
+      "Id": "afb941ad-92a0-42de-b04e-17dc01ca378a",
+      "Label": "Floor",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": 3630.861,
+        "Y": 1249.4884
+      },
+      "Size": {
+        "X": 1099.6943,
+        "Y": 485.1388
+      }
+    },
+    {
+      "Id": "b78cbc6a-a80c-441a-9900-c11e81798a02",
+      "Label": "Dust at beginning",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": 3630.861,
+        "Y": 203.3269
+      },
+      "Size": {
+        "X": 509.99988,
+        "Y": 495.0022
+      }
+    },
+    {
+      "Id": "c0fdba2f-97ee-47a4-be5d-90e582f0562b",
+      "Label": "Set Variables",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": 4545.8755,
+        "Y": -1674.7045
+      },
+      "Size": {
+        "X": 1585.4722,
+        "Y": 1154.7549
+      }
+    },
+    {
+      "Id": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Label": "Field forces",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": 1639.228,
+        "Y": 2515.3896
+      },
+      "Size": {
+        "X": 1841.544,
+        "Y": 876.9241
+      }
+    },
+    {
+      "Id": "db022ec2-95c9-4063-b1c8-e5924e441a58",
+      "Label": "Point City",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": 1639.228,
+        "Y": 3449.864
+      },
+      "Size": {
+        "X": 1841.544,
+        "Y": 1373.4172
+      }
+    },
+    {
+      "Id": "f2f074d9-b426-4cda-ae9a-1fb31e6c1a5f",
+      "Label": "Floor Reflection",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": -5318.493,
+        "Y": 6852.511
+      },
+      "Size": {
+        "X": 650.0001,
+        "Y": 425.0
+      }
+    },
+    {
+      "Id": "f520c6a4-96fc-42b8-a685-ff1a39e86c8c",
+      "Label": "Credits",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": 5786.013,
+        "Y": 2397.9932
+      },
+      "Size": {
+        "X": 952.3076,
+        "Y": 465.64355
+      }
+    },
+    {
+      "Id": "f9853333-0841-4484-9492-bfd3e74e0a71",
+      "Label": "Mushrooms Tests",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": -4157.797,
+        "Y": 4744.829
+      },
+      "Size": {
+        "X": 2298.6562,
+        "Y": 2107.6821
+      }
+    },
+    {
+      "Id": "fde27493-ac54-4ed4-b44c-badec58e9554",
+      "Label": "Debug Helpers",
+      "ParentSectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
+      "Color": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6,
+        "W": 1.0
+      },
+      "Position": {
+        "X": 2886.9863,
+        "Y": 2562.0232
+      },
+      "Size": {
+        "X": 567.40625,
+        "Y": 392.10498
+      }
+    }
+  ],
+  "Settings": {
+    "RenderExport": {
+  "TimeReference": "Bars",
+  "StartInBars": 0.0,
+  "EndInBars": 8.0,
+  "FrameRate": 60.0,
+  "OverrideMotionBlurSamples": -1,
+  "RenderMode": "Video",
+  "VideoCodec": "H264",
+  "Bitrate": 25000000,
+  "AutoIncrementVersionNumber": true,
+  "CreateSubFolder": true,
+  "AutoIncrementSubFolder": true,
+  "ExportAudio": true,
+  "FileFormat": "Png",
+  "TimeRange": "Custom",
+  "ContinuousClock": "Realtime",
+  "ContinuousFrameRate": "FixedFps",
+  "ResolutionFactor": 1.0,
+  "VideoFilePath": "./Render/render-v01.mp4",
+  "SequenceFilePath": "./ImageSequence/",
+  "SequenceFileName": "v01",
+  "SequencePrefix": "render"
+},
+    "Timeline": {
+  "ScaleX": 80.0,
+  "ScrollX": -3.0,
+  "Mode": "DopeView",
+  "TimelineHeight": -1,
+  "InlineDataClipEditEnabled": false,
+  "DetailsAreaHeight": 200.0,
+  "InlineDataClipStripHeight": null
+}
+  }
+}

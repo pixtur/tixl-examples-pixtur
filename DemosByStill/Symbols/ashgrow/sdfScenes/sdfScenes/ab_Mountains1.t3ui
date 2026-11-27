@@ -1,0 +1,160 @@
+{
+  "FormatVersion": 3,
+  "Id": "034f6054-4b70-4d6f-afb2-f24bd9b3f0dc"/*ab_Mountains1*/,
+  "Description": "",
+  "InputUis": [],
+  "SymbolChildUis": [
+    {
+      "ChildId": "21bc9d89-3d0c-404e-a000-2240de695a53",
+      "SymbolName": "Lib.field.generate.sdf.PlaneSDF",
+      "Position": {
+        "X": 187.21167,
+        "Y": 315.0
+      }
+    },
+    {
+      "ChildId": "27e28ad4-3fee-4062-838b-92ec6ebbf750",
+      "SymbolName": "Lib.field.adjust.SetSDFMaterial",
+      "Position": {
+        "X": 327.2119,
+        "Y": 315.0
+      }
+    },
+    {
+      "ChildId": "280135fb-ec34-4ef0-8d46-d2954926a82d",
+      "SymbolName": "Lib.field.adjust.SetSDFMaterial",
+      "Position": {
+        "X": 467.2119,
+        "Y": 210.0
+      }
+    },
+    {
+      "ChildId": "40bc476c-44ef-4414-9b5d-36559507c42b",
+      "SymbolName": "Lib.field.space.Translate",
+      "Position": {
+        "X": 467.2119,
+        "Y": 175.0
+      }
+    },
+    {
+      "ChildId": "44cffeb1-955e-4607-8f7a-e7143c559d43",
+      "SymbolName": "Lib.field.generate.sdf.HeightMapSdf",
+      "Position": {
+        "X": 467.2119,
+        "Y": 140.0
+      }
+    },
+    {
+      "ChildId": "53a7a813-c283-4eca-9809-8e4dabcf50f4",
+      "SymbolName": "Lib.field.combine.CombineSDF",
+      "Position": {
+        "X": 467.2119,
+        "Y": 280.0
+      }
+    },
+    {
+      "ChildId": "5614dafd-606a-45fe-85b9-beac0dbab4b0",
+      "SymbolName": "Lib.image.generate.noise.FractalNoise",
+      "Position": {
+        "X": 467.2119,
+        "Y": 0.0
+      }
+    },
+    {
+      "ChildId": "69efc444-4b83-4ede-8b1d-06bbb5a93b78",
+      "SymbolName": "Lib.numbers.color.SampleGradient",
+      "Position": {
+        "X": 0.0,
+        "Y": 37.18579
+      }
+    },
+    {
+      "ChildId": "7df2e1be-81ec-45bd-bda0-6932daafb625",
+      "SymbolName": "Lib.field.generate.sdf.PlaneSDF",
+      "Position": {
+        "X": 47.21167,
+        "Y": 245.0
+      }
+    },
+    {
+      "ChildId": "9e1fbdce-c940-412f-956a-03d162567489",
+      "SymbolName": "Lib.field.adjust.NoiseDisplaceSDF",
+      "Position": {
+        "X": 187.21167,
+        "Y": 245.0
+      }
+    },
+    {
+      "ChildId": "a5b58dc7-365d-4f6a-81e0-ef98bdacb905",
+      "SymbolName": "Lib.render.shading.SetFog",
+      "Position": {
+        "X": 467.2119,
+        "Y": 420.0
+      }
+    },
+    {
+      "ChildId": "ae33aa0f-7c9f-4edc-b1a1-4561914280cc",
+      "SymbolName": "Lib.field.adjust._._SDFToColor_Old",
+      "Position": {
+        "X": 327.2119,
+        "Y": 245.0
+      }
+    },
+    {
+      "ChildId": "b48401ab-0595-4933-b242-2ed51e5e2663",
+      "SymbolName": "Lib.field.space.Translate",
+      "Position": {
+        "X": 467.2119,
+        "Y": 350.0
+      }
+    },
+    {
+      "ChildId": "d18759bc-ab22-425f-bf70-d4bff8ea83a2",
+      "SymbolName": "Lib.image.generate.pattern.SinForm",
+      "Position": {
+        "X": 467.2119,
+        "Y": 35.0
+      }
+    },
+    {
+      "ChildId": "d8744f92-4df0-491a-8ebc-53c6bf7751ee",
+      "SymbolName": "Lib.image.generate.pattern.SinForm",
+      "Position": {
+        "X": 467.2119,
+        "Y": 105.0
+      }
+    },
+    {
+      "ChildId": "e2055177-252e-473d-9da2-b15994fc8dd3",
+      "SymbolName": "Lib.field.render.RaymarchField",
+      "Position": {
+        "X": 467.2119,
+        "Y": 385.0
+      }
+    },
+    {
+      "ChildId": "e4c13f24-b983-48d0-948c-3054b12f900f",
+      "SymbolName": "Lib.image.generate.basic.Blob",
+      "Position": {
+        "X": 467.2119,
+        "Y": 70.0
+      }
+    }
+  ],
+  "OutputUis": [
+    {
+      "OutputId": "a74afc62-d1b0-4ad9-bb5f-48cc9fd7194e"/*Result*/,
+      "Position": {
+        "X": 877.2119,
+        "Y": 222.5
+      }
+    },
+    {
+      "OutputId": "00894818-2cd6-488d-8bf1-d07a7291f64e"/*Output*/,
+      "Position": {
+        "X": 877.2119,
+        "Y": 322.5
+      }
+    }
+  ]
+}

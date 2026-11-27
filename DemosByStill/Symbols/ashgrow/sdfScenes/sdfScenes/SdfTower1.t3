@@ -1,0 +1,972 @@
+{
+  "FormatVersion": 3,
+  "Id": "9f2a4317-7624-4d62-8887-9ee8797a9e8f"/*SdfTower1*/,
+  "Inputs": [],
+  "Children": [
+    {
+      "Id": "0b85560d-073f-4be4-85fe-130e2e6e7f11"/*RaymarchField*/,
+      "SymbolId": "9323e32f-078c-4156-941b-203f4c265ff5",
+      "SymbolName": "Lib.field.render.RaymarchField",
+      "InputValues": [
+        {
+          "Id": "0700d5cb-6a1e-43ad-b7fb-b9b7b1415584"/*WriteDepth*/,
+          "Type": "System.Boolean",
+          "Value": false
+        },
+        {
+          "Id": "9715075b-b02b-4290-9332-9bbfe67933f2"/*Color*/,
+          "Type": "System.Numerics.Vector4",
+          "Value": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0,
+            "W": 1.0
+          }
+        },
+        {
+          "Id": "ffb73f4d-6d24-4f4c-866b-5bdd6f876e6f"/*AoDistance*/,
+          "Type": "System.Single",
+          "Value": -0.8
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "159a2659-2c5f-4cd5-8cd4-0e62cbf25ae7"/*InvertSDF*/,
+      "SymbolId": "0707a816-d118-4419-84d6-7bdcbeee318d",
+      "SymbolName": "Lib.field.adjust.InvertSDF",
+      "InputValues": [],
+      "Outputs": []
+    },
+    {
+      "Id": "1f735345-8f91-47ba-9bb0-327bf050d3d3"/*OrbitCamera*/,
+      "SymbolId": "6415ed0e-3692-45e2-8e70-fe0cf4d29ebc",
+      "SymbolName": "Lib.render.camera.OrbitCamera",
+      "InputValues": [
+        {
+          "Id": "1af76b2e-cffe-4e3f-8793-c7a59d00430b"/*AimRollAngleAndWobble*/,
+          "Type": "System.Numerics.Vector2",
+          "Value": {
+            "X": 0.0,
+            "Y": 0.0
+          }
+        },
+        {
+          "Id": "8b75047f-03b7-4619-8869-2906e66731d1"/*OrbitAngleAndWobble*/,
+          "Type": "System.Numerics.Vector2",
+          "Value": {
+            "X": 16.0,
+            "Y": 0.0
+          }
+        },
+        {
+          "Id": "dd92fb0a-4b3e-4492-bf59-437d914a1ad3"/*DistanceToTarget*/,
+          "Type": "System.Single",
+          "Value": 8.82
+        },
+        {
+          "Id": "df65e717-e2fd-4e4f-9e41-d6bcd3fe67f1"/*SpinRate*/,
+          "Type": "System.Single",
+          "Value": 0.025
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "20db5d8e-5aa1-460f-a8b0-94c5692df1e8"/*CombineSDF*/,
+      "SymbolId": "82270977-07b5-4d86-8544-5aebc638d46c",
+      "SymbolName": "Lib.field.combine.CombineSDF",
+      "InputValues": [],
+      "Outputs": []
+    },
+    {
+      "Id": "34864cc4-7a47-4c80-ad6f-6bcb9b83f729"/*TransformField*/,
+      "SymbolId": "c44d23c7-bfac-403d-b49e-49d00001a316",
+      "SymbolName": "Lib.field.space.TransformField",
+      "InputValues": [
+        {
+          "Id": "3b817e6c-f532-4a8c-a2ff-a00dc926eeb2"/*Translation*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 0.0,
+            "Y": 0.372622,
+            "Z": -0.056037903
+          }
+        },
+        {
+          "Id": "566f1619-1de0-4b41-b167-7fc261730d62"/*UniformScale*/,
+          "Type": "System.Single",
+          "Value": 0.97
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "4111021a-3e54-456f-8ff6-45257a45742c"/*ParticleSystem*/,
+      "SymbolId": "e44ae9b6-cd56-4224-8a5d-118eda4cd3f4",
+      "SymbolName": "Lib.particle.ParticleSystem",
+      "InputValues": [],
+      "Outputs": []
+    },
+    {
+      "Id": "42d650e0-b99d-4ff6-80fd-d36690c7483d"/*RadialPoints*/,
+      "SymbolId": "3352d3a1-ab04-4d0a-bb43-da69095b73fd",
+      "SymbolName": "Lib.point.generate.RadialPoints",
+      "InputValues": [
+        {
+          "Id": "6df5829e-a534-4620-bcd5-9324f94b4f54"/*Axis*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 0.0,
+            "Y": 1.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Id": "acce4779-56d6-47c4-9c52-874fca91a3a1"/*Radius*/,
+          "Type": "System.Single",
+          "Value": 2.79
+        },
+        {
+          "Id": "b654ffe2-d46e-4a62-89b3-a9692d5c6481"/*Count*/,
+          "Type": "System.Int32",
+          "Value": 57
+        },
+        {
+          "Id": "ca84209e-d821-40c6-b23c-38fc4bbd47b0"/*Center*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 0.0,
+            "Y": 0.86851835,
+            "Z": 0.0
+          }
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "4840409e-5ef8-4176-8fc8-bd08eb4f5367"/*Translate*/,
+      "SymbolId": "7b81d100-b5a6-4a0e-8900-0d6418146b41",
+      "SymbolName": "Lib.field.space.Translate",
+      "InputValues": [
+        {
+          "Id": "c872228d-e9ca-4dc1-b6c2-2ca130b2330b"/*Translation*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 0.0,
+            "Y": 5.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "61a1d6b1-2405-4207-bd02-2c8ba930d014"/*Raster3dField*/,
+      "SymbolId": "edfc71fc-2d54-4226-b819-0340bb1fdd65",
+      "SymbolName": "Lib.field.generate.texture.Raster3dField",
+      "InputValues": [
+        {
+          "Id": "1108ec25-8d77-4c0b-8f17-5308ea017df4"/*Feather*/,
+          "Type": "System.Single",
+          "Value": 0.05
+        },
+        {
+          "Id": "21092a7f-01b8-47b4-ba37-c0b1dc6affc4"/*ColorB*/,
+          "Type": "System.Numerics.Vector4",
+          "Value": {
+            "X": 0.7,
+            "Y": 0.7,
+            "Z": 0.7,
+            "W": 1.0
+          }
+        },
+        {
+          "Id": "3938188b-41ba-4efe-b7e1-9720d2e58cd4"/*Offset*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 0.5,
+            "Y": 0.51,
+            "Z": 0.5
+          }
+        },
+        {
+          "Id": "606584e3-2c4a-432f-a7a4-c3093a34685e"/*LineWidth*/,
+          "Type": "System.Single",
+          "Value": 0.64
+        },
+        {
+          "Id": "9b324ca4-2116-489d-a829-8348a9984235"/*Scale*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 73.0,
+            "Y": 4.23,
+            "Z": 79.0
+          }
+        },
+        {
+          "Id": "d3d51c3c-9dd7-4f9b-849d-59e94abff605"/*ColorA*/,
+          "Type": "System.Numerics.Vector4",
+          "Value": {
+            "X": 0.4497608,
+            "Y": 0.4497608,
+            "Z": 0.4497608,
+            "W": 1.0
+          }
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "62442458-ee9d-4916-9212-5ef4cfc52ab8"/*MoveToSDF*/,
+      "SymbolId": "983d8a34-e225-456b-9f12-806eede743e3",
+      "SymbolName": "Lib.point.modify.MoveToSDF",
+      "InputValues": [
+        {
+          "Id": "f7861f70-9eeb-42aa-93b5-230f03f645be"/*MaxSteps*/,
+          "Type": "System.Int32",
+          "Value": 8
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "7b957086-c8a5-49da-b135-b741414d7295"/*FieldVolumeForce*/,
+      "SymbolId": "599ada75-b2ac-4f6c-ac98-f7b4bb6cf47d",
+      "SymbolName": "Lib.particle.force.FieldVolumeForce",
+      "InputValues": [
+        {
+          "Id": "212064e0-7adb-467d-91d7-9b8890d854bc"/*RandomizeReflection*/,
+          "Type": "System.Single",
+          "Value": 0.79
+        },
+        {
+          "Id": "57ddd456-78f1-486c-a28f-9cfc02f8a989"/*RandomizeBounce*/,
+          "Type": "System.Single",
+          "Value": 0.29
+        },
+        {
+          "Id": "637f406f-7cd2-496b-89b1-13945c14f637"/*NormalSamplingDistance*/,
+          "Type": "System.Single",
+          "Value": 0.314
+        },
+        {
+          "Id": "86f4bbf4-26a4-4dd7-9a23-3ef1a6c5a13b"/*Amount*/,
+          "Type": "System.Single",
+          "Value": 0.99
+        },
+        {
+          "Id": "8eac0a70-00ad-45cf-a72a-d58593475151"/*Bounciness*/,
+          "Type": "System.Single",
+          "Value": 0.26
+        },
+        {
+          "Id": "97334c3a-7d1b-4990-a541-70f6ef040197"/*ReflectOnCollision*/,
+          "Type": "System.Boolean",
+          "Value": true
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "845e58e7-8c1c-4cae-8d0c-2f4b520e77c5"/*DrawPoints*/,
+      "SymbolId": "ffd94e5a-bc98-4e70-84d8-cce831e6925f",
+      "SymbolName": "Lib.point.draw.DrawPoints",
+      "InputValues": [],
+      "Outputs": [
+        {
+          "Id": "b73347d9-9d9f-4929-b9df-e2d6db722856"/*DrawPoints*/,
+          "IsDisabled": true
+        }
+      ]
+    },
+    {
+      "Id": "864c9b2e-6de9-403e-936f-8671b75f6866"/*SphereSDF*/,
+      "SymbolId": "fc2a33fc-d957-4113-8096-92d4dcbe14b5",
+      "SymbolName": "Lib.field.generate.sdf.SphereSDF",
+      "InputValues": [
+        {
+          "Id": "3dd7c779-7982-4e7c-b4ce-f1915f477ad0"/*Radius*/,
+          "Type": "System.Single",
+          "Value": 58.0
+        },
+        {
+          "Id": "ca582e39-37d7-4df6-b942-e2330f2bf2c6"/*Center*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 0.0,
+            "Y": -0.40818125,
+            "Z": 0.0
+          }
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "a66cf5f0-0c4e-480d-ad9e-632003fbe445"/*Group*/,
+      "SymbolId": "a3f64d34-1fab-4230-86b3-1c3deba3f90b",
+      "SymbolName": "Lib.render.transform.Group",
+      "InputValues": [],
+      "Outputs": []
+    },
+    {
+      "Id": "a7717cdb-d670-4275-9b11-838239eccceb"/*TorusSDF*/,
+      "SymbolId": "a54e0946-71d0-4985-90bc-184cdb1b6b34",
+      "SymbolName": "Lib.field.generate.sdf.TorusSDF",
+      "InputValues": [
+        {
+          "Id": "522a9640-ca8c-47e6-ad36-5c316a9092ae"/*Axis*/,
+          "Type": "System.Int32",
+          "Value": 1
+        },
+        {
+          "Id": "5fe2ab92-f8e5-400d-b5a3-197f20570d6f"/*Radius*/,
+          "Type": "System.Single",
+          "Value": 41.66
+        },
+        {
+          "Id": "6a392bc1-2adf-4a50-bb3f-5d4f2a63bf0b"/*Thickness*/,
+          "Type": "System.Single",
+          "Value": 49.9
+        },
+        {
+          "Id": "dbc72bd7-6191-4145-a69f-d17b3808b3ab"/*Center*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 0.0,
+            "Y": 40.5,
+            "Z": 0.0
+          }
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "aad38342-e75e-4d68-81e9-1c681672ce97"/*SetSDFMaterial*/,
+      "SymbolId": "88926602-4694-4632-9fd7-04c8d6ddd728",
+      "SymbolName": "Lib.field.adjust.SetSDFMaterial",
+      "InputValues": [],
+      "Outputs": []
+    },
+    {
+      "Id": "aff7b6d0-4acc-455e-b146-32f9bb6b8672"/*CustomSDF*/,
+      "SymbolId": "637d00e4-ab63-4fe3-8e63-1e206c728841",
+      "SymbolName": "Lib.field.generate.sdf.CustomSDF",
+      "InputValues": [
+        {
+          "Id": "3c366d34-c398-410e-972b-d8cc2baffddb"/*A*/,
+          "Type": "System.Single",
+          "Value": 2.0
+        },
+        {
+          "Id": "874ae9c8-5835-4d0c-9bef-253ac75d19b2"/*B*/,
+          "Type": "System.Single",
+          "Value": 0.8
+        },
+        {
+          "Id": "bde89b93-224c-4a3f-85ab-d85b0401c02a"/*DistanceFunction*/,
+          "Type": "System.String",
+          "Value": "// Based on https://www.shadertoy.com/view/cdG3Wd \n// by @XorDev (with support from FabriceNeyret2 & coyote)\nfloat dist = 0.0;\nfor (float scale = 13.0; scale > 0.2; scale *= 0.4)\n{\n    // Rotate octave 2 radians\n    float angle = A; // A: 2.0\n    float c = cos(angle);\n    float s = sin(angle);\n    float2x2 rot = float2x2(c, -s, s, c);\n    p.xz = mul(p.xz, rot);\n\n    p = abs(mod(p, scale * A) - scale);\n    p = scale * B - p; // B: 0.8\n\n    float3 cubes = min(p, p.xxx);\n    cubes = min(cubes, p.zzz);\n\n    dist = max(dist, cubes.y);\n}\nreturn dist;"
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "b4cc5fcd-7bf6-41ec-b87f-4194dee5edff"/*RaymarchField*/,
+      "SymbolId": "9323e32f-078c-4156-941b-203f4c265ff5",
+      "SymbolName": "Lib.field.render.RaymarchField",
+      "InputValues": [
+        {
+          "Id": "0700d5cb-6a1e-43ad-b7fb-b9b7b1415584"/*WriteDepth*/,
+          "Type": "System.Boolean",
+          "Value": false
+        },
+        {
+          "Id": "9715075b-b02b-4290-9332-9bbfe67933f2"/*Color*/,
+          "Type": "System.Numerics.Vector4",
+          "Value": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0,
+            "W": 1.0
+          }
+        },
+        {
+          "Id": "ffb73f4d-6d24-4f4c-866b-5bdd6f876e6f"/*AoDistance*/,
+          "Type": "System.Single",
+          "Value": 2.42
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "b5c903d9-7793-4461-8412-eaefb5d640c0"/*TorusSDF*/,
+      "SymbolId": "a54e0946-71d0-4985-90bc-184cdb1b6b34",
+      "SymbolName": "Lib.field.generate.sdf.TorusSDF",
+      "InputValues": [
+        {
+          "Id": "522a9640-ca8c-47e6-ad36-5c316a9092ae"/*Axis*/,
+          "Type": "System.Int32",
+          "Value": 1
+        },
+        {
+          "Id": "5fe2ab92-f8e5-400d-b5a3-197f20570d6f"/*Radius*/,
+          "Type": "System.Single",
+          "Value": 65.7
+        },
+        {
+          "Id": "6a392bc1-2adf-4a50-bb3f-5d4f2a63bf0b"/*Thickness*/,
+          "Type": "System.Single",
+          "Value": 49.87
+        },
+        {
+          "Id": "dbc72bd7-6191-4145-a69f-d17b3808b3ab"/*Center*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 0.0,
+            "Y": 46.62655,
+            "Z": 0.0
+          }
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "b75f2f7f-4bfb-477f-8dae-578eb5855374"/*CombineSDF*/,
+      "SymbolId": "82270977-07b5-4d86-8544-5aebc638d46c",
+      "SymbolName": "Lib.field.combine.CombineSDF",
+      "InputValues": [
+        {
+          "Id": "4648e514-b48c-4a98-a728-3ebf9bcfa0b7"/*CombineMethod*/,
+          "Type": "System.Int32",
+          "Value": 5
+        },
+        {
+          "Id": "9e4f5916-722d-4c4b-b1ca-814958a5b836"/*K*/,
+          "Type": "System.Single",
+          "Value": 0.9
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "bfc989a1-072a-4c4b-acb1-a9f406b51245"/*TransformField*/,
+      "SymbolId": "c44d23c7-bfac-403d-b49e-49d00001a316",
+      "SymbolName": "Lib.field.space.TransformField",
+      "InputValues": [
+        {
+          "Id": "3b817e6c-f532-4a8c-a2ff-a00dc926eeb2"/*Translation*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 0.0,
+            "Y": 0.372622,
+            "Z": -0.056037903
+          }
+        },
+        {
+          "Id": "566f1619-1de0-4b41-b167-7fc261730d62"/*UniformScale*/,
+          "Type": "System.Single",
+          "Value": 0.04
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "c6079af7-f53b-4c2d-83f2-08fe503b9bc3"/*TorusSDF*/,
+      "SymbolId": "a54e0946-71d0-4985-90bc-184cdb1b6b34",
+      "SymbolName": "Lib.field.generate.sdf.TorusSDF",
+      "InputValues": [
+        {
+          "Id": "522a9640-ca8c-47e6-ad36-5c316a9092ae"/*Axis*/,
+          "Type": "System.Int32",
+          "Value": 1
+        },
+        {
+          "Id": "5fe2ab92-f8e5-400d-b5a3-197f20570d6f"/*Radius*/,
+          "Type": "System.Single",
+          "Value": 13.28
+        },
+        {
+          "Id": "6a392bc1-2adf-4a50-bb3f-5d4f2a63bf0b"/*Thickness*/,
+          "Type": "System.Single",
+          "Value": 10.0
+        },
+        {
+          "Id": "dbc72bd7-6191-4145-a69f-d17b3808b3ab"/*Center*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 0.0,
+            "Y": 10.643009,
+            "Z": 0.0
+          }
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "d22ee0a8-f998-45fb-95aa-cb860b83e60a"/*PlaneSDF*/,
+      "SymbolId": "883e01f5-44ee-4724-9e6e-f885255c17e5",
+      "SymbolName": "Lib.field.generate.sdf.PlaneSDF",
+      "InputValues": [
+        {
+          "Id": "76d4c422-399a-4b68-b0ea-5d2d2f54a667"/*Center*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 0.0,
+            "Y": -9.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "d6caa702-0a2c-4927-bb98-02996712eb96"/*DrawPoints*/,
+      "SymbolId": "ffd94e5a-bc98-4e70-84d8-cce831e6925f",
+      "SymbolName": "Lib.point.draw.DrawPoints",
+      "InputValues": [
+        {
+          "Id": "414c8045-5086-4449-9d9a-03f28c3966b3"/*PointSize*/,
+          "Type": "System.Single",
+          "Value": 0.23
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "b73347d9-9d9f-4929-b9df-e2d6db722856"/*DrawPoints*/,
+          "IsDisabled": true
+        }
+      ]
+    },
+    {
+      "Id": "ddf6bb01-0340-40fa-bc4d-e1a57c29a89e"/*GridPoints*/,
+      "SymbolId": "e46b50ce-c84f-46bb-b8e7-dea2a64a1bdc",
+      "SymbolName": "Lib.point.generate.GridPoints",
+      "InputValues": [
+        {
+          "Id": "2e3f0337-c7c1-4dff-9a84-ab7e5fbc3d18"/*Scale*/,
+          "Type": "System.Single",
+          "Value": 0.14
+        },
+        {
+          "Id": "3a8a5f10-62ff-41e5-9aba-c265308cf508"/*CountY*/,
+          "Type": "System.Int32",
+          "Value": 1
+        },
+        {
+          "Id": "761d5fce-a563-48e5-8adb-7eca1bc3a7cc"/*CountZ*/,
+          "Type": "System.Int32",
+          "Value": 100
+        },
+        {
+          "Id": "88793605-2c2a-43fb-9826-55db1152a716"/*Center*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 0.0,
+            "Y": 1.730689,
+            "Z": 0.0
+          }
+        },
+        {
+          "Id": "b071b537-5ee5-4bb6-bee5-b1e50183d93f"/*CountX*/,
+          "Type": "System.Int32",
+          "Value": 100
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "e621c32a-9449-491a-a8d8-b7482cca4552"/*VisualizeFieldDistance*/,
+      "SymbolId": "89dd9ee0-8754-4e4c-abdc-74425c39dcc2",
+      "SymbolName": "Lib.field.analyze.VisualizeFieldDistance",
+      "InputValues": [
+        {
+          "Id": "48359be0-336b-48da-954d-69c9cf3d69e4"/*LineColor*/,
+          "Type": "System.Numerics.Vector4",
+          "Value": {
+            "X": 0.6076555,
+            "Y": 0.16320442,
+            "Z": 0.34096095,
+            "W": 0.34999996
+          }
+        },
+        {
+          "Id": "8f8cad00-c152-47e6-8a4c-55f88ab985e2"/*Rotation*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Id": "92d5e264-3842-4a8b-a9c0-2cd016189ea6"/*Center*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 0.0,
+            "Y": 0.07856512,
+            "Z": 0.3370602
+          }
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "a6fb7868-37ea-48c8-921a-aa097cca885c"/*VisualizeFieldDistance*/,
+          "IsDisabled": true
+        }
+      ]
+    },
+    {
+      "Id": "ebc04d8f-f3fa-4ef5-892f-478ee215925a"/*SkyPlane*/,
+      "SymbolId": "883e01f5-44ee-4724-9e6e-f885255c17e5",
+      "SymbolName": "Lib.field.generate.sdf.PlaneSDF",
+      "Name": "SkyPlane",
+      "InputValues": [
+        {
+          "Id": "76d4c422-399a-4b68-b0ea-5d2d2f54a667"/*Center*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 0.0,
+            "Y": 47.12,
+            "Z": 0.0
+          }
+        },
+        {
+          "Id": "99fca01a-e0a6-49dc-9535-ebde0f5f8744"/*Axis*/,
+          "Type": "System.Int32",
+          "Value": 4
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "f36e7f4e-3d37-4d78-9a9f-c36b834fe983"/*PushPullSDF*/,
+      "SymbolId": "0ff18a32-c1e9-406d-b3e3-23700e2453a0",
+      "SymbolName": "Lib.field.adjust.PushPullSDF",
+      "InputValues": [
+        {
+          "Id": "9cd1120d-81fa-43ab-b023-c462fe651ffb"/*Amount*/,
+          "Type": "System.Single",
+          "Value": -0.02
+        }
+      ],
+      "Outputs": []
+    }
+  ],
+  "Connections": [
+    {
+      "SourceParentOrChildId": "a66cf5f0-0c4e-480d-ad9e-632003fbe445",
+      "SourceSlotId": "977ca2f4-cddb-4b9a-82b2-ff66453bbf9b",
+      "TargetParentOrChildId": "00000000-0000-0000-0000-000000000000",
+      "TargetSlotId": "e60eda24-e8a8-4212-88ca-2c217bbc6855"
+    },
+    {
+      "SourceParentOrChildId": "aad38342-e75e-4d68-81e9-1c681672ce97",
+      "SourceSlotId": "51c8b9dd-9798-44e6-a9d0-0baecfc9c9a5",
+      "TargetParentOrChildId": "00000000-0000-0000-0000-000000000000",
+      "TargetSlotId": "f8f908be-3bd6-4763-9b11-fed6a16eccdb"
+    },
+    {
+      "SourceParentOrChildId": "aad38342-e75e-4d68-81e9-1c681672ce97",
+      "SourceSlotId": "51c8b9dd-9798-44e6-a9d0-0baecfc9c9a5",
+      "TargetParentOrChildId": "0b85560d-073f-4be4-85fe-130e2e6e7f11",
+      "TargetSlotId": "340ca675-9356-4548-ba64-732181bebeef"
+    },
+    {
+      "SourceParentOrChildId": "864c9b2e-6de9-403e-936f-8671b75f6866",
+      "SourceSlotId": "02f7d494-72ed-4247-88d7-0cbb730edf65",
+      "TargetParentOrChildId": "159a2659-2c5f-4cd5-8cd4-0e62cbf25ae7",
+      "TargetSlotId": "532b4f4f-59b3-4f1d-8bca-f61c3e6a9e16"
+    },
+    {
+      "SourceParentOrChildId": "a66cf5f0-0c4e-480d-ad9e-632003fbe445",
+      "SourceSlotId": "977ca2f4-cddb-4b9a-82b2-ff66453bbf9b",
+      "TargetParentOrChildId": "1f735345-8f91-47ba-9bb0-327bf050d3d3",
+      "TargetSlotId": "33752356-8348-4938-8f73-6257e6bb1c1f"
+    },
+    {
+      "SourceParentOrChildId": "b75f2f7f-4bfb-477f-8dae-578eb5855374",
+      "SourceSlotId": "db0bbde0-18b6-4c53-8cf7-a294177d2089",
+      "TargetParentOrChildId": "20db5d8e-5aa1-460f-a8b0-94c5692df1e8",
+      "TargetSlotId": "7248c680-7279-4c1d-b968-3864cb849c77"
+    },
+    {
+      "SourceParentOrChildId": "d22ee0a8-f998-45fb-95aa-cb860b83e60a",
+      "SourceSlotId": "82527072-beb2-492f-b737-faf9ed454e3f",
+      "TargetParentOrChildId": "20db5d8e-5aa1-460f-a8b0-94c5692df1e8",
+      "TargetSlotId": "7248c680-7279-4c1d-b968-3864cb849c77"
+    },
+    {
+      "SourceParentOrChildId": "4840409e-5ef8-4176-8fc8-bd08eb4f5367",
+      "SourceSlotId": "bf2ac5fa-f77c-4f7c-bffb-b2a97cf57971",
+      "TargetParentOrChildId": "34864cc4-7a47-4c80-ad6f-6bcb9b83f729",
+      "TargetSlotId": "7248c680-7279-4c1d-b968-3864cb849c77"
+    },
+    {
+      "SourceParentOrChildId": "42d650e0-b99d-4ff6-80fd-d36690c7483d",
+      "SourceSlotId": "d7605a96-adc6-4a2b-9ba4-33adef3b7f4c",
+      "TargetParentOrChildId": "4111021a-3e54-456f-8ff6-45257a45742c",
+      "TargetSlotId": "ba08e719-a1d1-4ac6-9c8c-076478a65a81"
+    },
+    {
+      "SourceParentOrChildId": "7b957086-c8a5-49da-b135-b741414d7295",
+      "SourceSlotId": "3296dd74-7e80-459d-8b4d-6127437d73d8",
+      "TargetParentOrChildId": "4111021a-3e54-456f-8ff6-45257a45742c",
+      "TargetSlotId": "c41d9633-1397-4602-a5f8-7808c3d63108"
+    },
+    {
+      "SourceParentOrChildId": "aff7b6d0-4acc-455e-b146-32f9bb6b8672",
+      "SourceSlotId": "1aaaf637-a2f1-4706-909e-fa4fb102619d",
+      "TargetParentOrChildId": "4840409e-5ef8-4176-8fc8-bd08eb4f5367",
+      "TargetSlotId": "9aa6a5cd-4c0b-45c1-9a82-0f40f8aa43c2"
+    },
+    {
+      "SourceParentOrChildId": "ddf6bb01-0340-40fa-bc4d-e1a57c29a89e",
+      "SourceSlotId": "ac93edb1-0c2f-44ed-b8f1-07d8cb65c9ca",
+      "TargetParentOrChildId": "62442458-ee9d-4916-9212-5ef4cfc52ab8",
+      "TargetSlotId": "11c1db02-0897-4a87-85c5-c9aced73ed54"
+    },
+    {
+      "SourceParentOrChildId": "aad38342-e75e-4d68-81e9-1c681672ce97",
+      "SourceSlotId": "51c8b9dd-9798-44e6-a9d0-0baecfc9c9a5",
+      "TargetParentOrChildId": "62442458-ee9d-4916-9212-5ef4cfc52ab8",
+      "TargetSlotId": "e153cc10-a554-4e18-bece-691956df573f"
+    },
+    {
+      "SourceParentOrChildId": "aad38342-e75e-4d68-81e9-1c681672ce97",
+      "SourceSlotId": "51c8b9dd-9798-44e6-a9d0-0baecfc9c9a5",
+      "TargetParentOrChildId": "7b957086-c8a5-49da-b135-b741414d7295",
+      "TargetSlotId": "e24a0dca-504f-4fa9-8a1d-272611506613"
+    },
+    {
+      "SourceParentOrChildId": "4111021a-3e54-456f-8ff6-45257a45742c",
+      "SourceSlotId": "51b9c6bd-b7cc-48a4-979b-3febcac914c2",
+      "TargetParentOrChildId": "845e58e7-8c1c-4cae-8d0c-2f4b520e77c5",
+      "TargetSlotId": "5df18658-ef86-4c0f-8bb4-4ac3fbbf9a33"
+    },
+    {
+      "SourceParentOrChildId": "0b85560d-073f-4be4-85fe-130e2e6e7f11",
+      "SourceSlotId": "e178ef02-c9ac-48cd-a8cb-df3aec5941bb",
+      "TargetParentOrChildId": "a66cf5f0-0c4e-480d-ad9e-632003fbe445",
+      "TargetSlotId": "9e961f73-1ee7-4369-9ac7-5c653e570b6f"
+    },
+    {
+      "SourceParentOrChildId": "e621c32a-9449-491a-a8d8-b7482cca4552",
+      "SourceSlotId": "a6fb7868-37ea-48c8-921a-aa097cca885c",
+      "TargetParentOrChildId": "a66cf5f0-0c4e-480d-ad9e-632003fbe445",
+      "TargetSlotId": "9e961f73-1ee7-4369-9ac7-5c653e570b6f"
+    },
+    {
+      "SourceParentOrChildId": "d6caa702-0a2c-4927-bb98-02996712eb96",
+      "SourceSlotId": "b73347d9-9d9f-4929-b9df-e2d6db722856",
+      "TargetParentOrChildId": "a66cf5f0-0c4e-480d-ad9e-632003fbe445",
+      "TargetSlotId": "9e961f73-1ee7-4369-9ac7-5c653e570b6f"
+    },
+    {
+      "SourceParentOrChildId": "845e58e7-8c1c-4cae-8d0c-2f4b520e77c5",
+      "SourceSlotId": "b73347d9-9d9f-4929-b9df-e2d6db722856",
+      "TargetParentOrChildId": "a66cf5f0-0c4e-480d-ad9e-632003fbe445",
+      "TargetSlotId": "9e961f73-1ee7-4369-9ac7-5c653e570b6f"
+    },
+    {
+      "SourceParentOrChildId": "f36e7f4e-3d37-4d78-9a9f-c36b834fe983",
+      "SourceSlotId": "ffbb6690-d57e-4dea-8aa7-fbf0101b9c96",
+      "TargetParentOrChildId": "aad38342-e75e-4d68-81e9-1c681672ce97",
+      "TargetSlotId": "7c656067-ef12-4990-b094-7f8160a242d1"
+    },
+    {
+      "SourceParentOrChildId": "61a1d6b1-2405-4207-bd02-2c8ba930d014",
+      "SourceSlotId": "096ef8a1-c5bb-4cc1-a4a9-fdc8ab1214ae",
+      "TargetParentOrChildId": "aad38342-e75e-4d68-81e9-1c681672ce97",
+      "TargetSlotId": "93d0ee54-b2f6-41ea-bbaa-ef06bca1f1a0"
+    },
+    {
+      "SourceParentOrChildId": "f36e7f4e-3d37-4d78-9a9f-c36b834fe983",
+      "SourceSlotId": "ffbb6690-d57e-4dea-8aa7-fbf0101b9c96",
+      "TargetParentOrChildId": "b4cc5fcd-7bf6-41ec-b87f-4194dee5edff",
+      "TargetSlotId": "340ca675-9356-4548-ba64-732181bebeef"
+    },
+    {
+      "SourceParentOrChildId": "34864cc4-7a47-4c80-ad6f-6bcb9b83f729",
+      "SourceSlotId": "9b12e766-9dcd-4c8f-83ee-2a0b78beae43",
+      "TargetParentOrChildId": "b75f2f7f-4bfb-477f-8dae-578eb5855374",
+      "TargetSlotId": "7248c680-7279-4c1d-b968-3864cb849c77"
+    },
+    {
+      "SourceParentOrChildId": "ebc04d8f-f3fa-4ef5-892f-478ee215925a",
+      "SourceSlotId": "82527072-beb2-492f-b737-faf9ed454e3f",
+      "TargetParentOrChildId": "b75f2f7f-4bfb-477f-8dae-578eb5855374",
+      "TargetSlotId": "7248c680-7279-4c1d-b968-3864cb849c77"
+    },
+    {
+      "SourceParentOrChildId": "c6079af7-f53b-4c2d-83f2-08fe503b9bc3",
+      "SourceSlotId": "14cd4d1f-0b9b-43c4-93cc-d730c137cee8",
+      "TargetParentOrChildId": "b75f2f7f-4bfb-477f-8dae-578eb5855374",
+      "TargetSlotId": "7248c680-7279-4c1d-b968-3864cb849c77"
+    },
+    {
+      "SourceParentOrChildId": "a7717cdb-d670-4275-9b11-838239eccceb",
+      "SourceSlotId": "14cd4d1f-0b9b-43c4-93cc-d730c137cee8",
+      "TargetParentOrChildId": "b75f2f7f-4bfb-477f-8dae-578eb5855374",
+      "TargetSlotId": "7248c680-7279-4c1d-b968-3864cb849c77"
+    },
+    {
+      "SourceParentOrChildId": "159a2659-2c5f-4cd5-8cd4-0e62cbf25ae7",
+      "SourceSlotId": "7688fcf5-b225-4517-8bc0-9f8f5485d043",
+      "TargetParentOrChildId": "b75f2f7f-4bfb-477f-8dae-578eb5855374",
+      "TargetSlotId": "7248c680-7279-4c1d-b968-3864cb849c77"
+    },
+    {
+      "SourceParentOrChildId": "20db5d8e-5aa1-460f-a8b0-94c5692df1e8",
+      "SourceSlotId": "db0bbde0-18b6-4c53-8cf7-a294177d2089",
+      "TargetParentOrChildId": "bfc989a1-072a-4c4b-acb1-a9f406b51245",
+      "TargetSlotId": "7248c680-7279-4c1d-b968-3864cb849c77"
+    },
+    {
+      "SourceParentOrChildId": "62442458-ee9d-4916-9212-5ef4cfc52ab8",
+      "SourceSlotId": "d4009672-7c93-4962-81d7-656cbe70de2e",
+      "TargetParentOrChildId": "d6caa702-0a2c-4927-bb98-02996712eb96",
+      "TargetSlotId": "5df18658-ef86-4c0f-8bb4-4ac3fbbf9a33"
+    },
+    {
+      "SourceParentOrChildId": "aad38342-e75e-4d68-81e9-1c681672ce97",
+      "SourceSlotId": "51c8b9dd-9798-44e6-a9d0-0baecfc9c9a5",
+      "TargetParentOrChildId": "e621c32a-9449-491a-a8d8-b7482cca4552",
+      "TargetSlotId": "cce60e8d-3254-4838-8120-d0c777f73b93"
+    },
+    {
+      "SourceParentOrChildId": "bfc989a1-072a-4c4b-acb1-a9f406b51245",
+      "SourceSlotId": "9b12e766-9dcd-4c8f-83ee-2a0b78beae43",
+      "TargetParentOrChildId": "f36e7f4e-3d37-4d78-9a9f-c36b834fe983",
+      "TargetSlotId": "c57d91b6-a26a-4e69-be1f-dc04f86594b6"
+    }
+  ],
+  "Animator": [
+    {
+      "InstanceId": "a7717cdb-d670-4275-9b11-838239eccceb",
+      "InputId": "5fe2ab92-f8e5-400d-b5a3-197f20570d6f",
+      "Curve": {
+        "PreCurve": "Constant",
+        "PostCurve": "Constant",
+        "Keys": [
+          {
+            "Time": 55.7467,
+            "Value": 41.65999984741211,
+            "InInterpolation": "Horizontal",
+            "OutInterpolation": "Horizontal",
+            "OutTangentAngle": 3.141592653589793
+          },
+          {
+            "Time": 73.7159,
+            "Value": 79.19999694824219,
+            "InInterpolation": "Horizontal",
+            "OutInterpolation": "Horizontal",
+            "OutTangentAngle": -3.141592653589793
+          }
+        ]
+      }
+    },
+    {
+      "InstanceId": "4840409e-5ef8-4176-8fc8-bd08eb4f5367",
+      "InputId": "c872228d-e9ca-4dc1-b6c2-2ca130b2330b",
+      "Curve": {
+        "PreCurve": "Constant",
+        "PostCurve": "Constant",
+        "Keys": [
+          {
+            "Time": 54.6447,
+            "Value": 0.0,
+            "InInterpolation": "Linear",
+            "OutInterpolation": "Linear",
+            "OutTangentAngle": 3.141592653589793
+          },
+          {
+            "Time": 67.6662,
+            "Value": 0.0,
+            "InInterpolation": "Linear",
+            "OutInterpolation": "Linear",
+            "OutTangentAngle": -3.141592653589793
+          }
+        ]
+      }
+    },
+    {
+      "InstanceId": "34864cc4-7a47-4c80-ad6f-6bcb9b83f729",
+      "InputId": "566f1619-1de0-4b41-b167-7fc261730d62",
+      "Curve": {
+        "PreCurve": "Constant",
+        "PostCurve": "Constant",
+        "Keys": [
+          {
+            "Time": 55.3288,
+            "Value": 2.1700000762939453,
+            "InInterpolation": "Linear",
+            "OutInterpolation": "Linear",
+            "InTangentAngle": -0.06475388000473536,
+            "OutTangentAngle": 3.0768387735850578
+          },
+          {
+            "Time": 73.8346,
+            "Value": 0.9700000286102295,
+            "InInterpolation": "Linear",
+            "OutInterpolation": "Linear",
+            "InTangentAngle": -0.06475388000473581,
+            "OutTangentAngle": -3.206346533594529
+          }
+        ]
+      }
+    },
+    {
+      "InstanceId": "4840409e-5ef8-4176-8fc8-bd08eb4f5367",
+      "InputId": "c872228d-e9ca-4dc1-b6c2-2ca130b2330b",
+      "Index": 1,
+      "Curve": {
+        "PreCurve": "Constant",
+        "PostCurve": "Constant",
+        "Keys": [
+          {
+            "Time": 54.6447,
+            "Value": -7.5,
+            "InInterpolation": "Linear",
+            "OutInterpolation": "Linear",
+            "InTangentAngle": 0.7649672547079982,
+            "OutTangentAngle": 3.9065599082977913
+          },
+          {
+            "Time": 67.6662,
+            "Value": 5.0,
+            "InInterpolation": "Linear",
+            "OutInterpolation": "Linear",
+            "InTangentAngle": 0.7649672547079981,
+            "OutTangentAngle": -2.376625398881795
+          }
+        ]
+      }
+    },
+    {
+      "InstanceId": "4840409e-5ef8-4176-8fc8-bd08eb4f5367",
+      "InputId": "c872228d-e9ca-4dc1-b6c2-2ca130b2330b",
+      "Index": 2,
+      "Curve": {
+        "PreCurve": "Constant",
+        "PostCurve": "Constant",
+        "Keys": [
+          {
+            "Time": 54.6447,
+            "Value": 0.0,
+            "InInterpolation": "Linear",
+            "OutInterpolation": "Linear",
+            "OutTangentAngle": 3.141592653589793
+          },
+          {
+            "Time": 67.6662,
+            "Value": 0.0,
+            "InInterpolation": "Linear",
+            "OutInterpolation": "Linear",
+            "OutTangentAngle": -3.141592653589793
+          }
+        ]
+      }
+    }
+  ]
+}
