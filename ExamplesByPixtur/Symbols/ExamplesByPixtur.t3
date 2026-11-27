@@ -1,0 +1,22 @@
+{
+  "FormatVersion": 3,
+  "Id": "96720007-e610-408a-b2ea-ce0489880064"/*ExamplesByPixtur*/,
+  "Inputs": [],
+  "Children": [
+    {
+      "Id": "2cefe103-1643-4825-af1d-ee2122f76805"/*VJDeadlineAnimals*/,
+      "SymbolId": "8f1bc36a-0206-4c35-900d-ced5dd30481b",
+      "SymbolName": "pixtur.ExamplesByPixtur.vj.VJDeadlineAnimals",
+      "InputValues": [],
+      "Outputs": []
+    },
+    {
+      "Id": "c61a2d2b-22ef-49a2-a724-d60f516823f8"/*PlaygroundArchive2026*/,
+      "SymbolId": "dad57fdc-4043-4983-99eb-0ecd0b0ad4f7",
+      "SymbolName": "pixtur.ExamplesByPixtur.PlaygroundArchive2026",
+      "InputValues": [],
+      "Outputs": []
+    }
+  ],
+  "Connections": []
+}

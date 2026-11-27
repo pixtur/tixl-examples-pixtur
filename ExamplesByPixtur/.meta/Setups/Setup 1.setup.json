@@ -1,0 +1,28 @@
+{
+  "Version": 1,
+  "Id": "a27538ba-a788-419c-8ebb-8dc5a125a0fb",
+  "Name": "Setup 1",
+  "ReferenceImages": [],
+  "Surfaces": [],
+  "ContentSources": [
+    {
+      "Id": "640f3ab7-da89-42fd-8045-38430d0560a4",
+      "SymbolChildId": "6063006c-abd3-4bc6-a199-afddb2ece618",
+      "Name": "SendToOutput"
+    }
+  ],
+  "Slices": [],
+  "Outputs": [
+    {
+      "Id": "b6a3c1f0-5d2e-4e8a-9c71-0d4f3e2a1b90",
+      "Name": "Default",
+      "Kind": "Default",
+      "CanvasResolution": [
+        1920,
+        1080
+      ],
+      "Send": true
+    }
+  ],
+  "Props": []
+}
