@@ -8399,7 +8399,7 @@
     },
     {
       "ChildId": "93fd6ff4-7532-42e9-8276-07b22bd0e5b1",
-      "SymbolName": "Lib.mesh.draw.DrawMeshChunksAtPoints",
+      "SymbolName": "Lib.mesh.draw.DrawMeshChunks",
       "SectionId": "337e0c09-a3da-4eef-9481-e7c73ba3ff16",
       "Position": {
         "X": 25372.893,
@@ -10043,7 +10043,7 @@
     },
     {
       "ChildId": "b62496d2-05f5-4b8c-8ff8-87ec7958da04",
-      "SymbolName": "Lib.mesh.draw.DrawMeshChunksAtPoints",
+      "SymbolName": "Lib.mesh.draw.DrawMeshChunks",
       "SectionId": "337e0c09-a3da-4eef-9481-e7c73ba3ff16",
       "Position": {
         "X": 25783.016,

@@ -1,10 +1,14 @@
 {
   "Version": 1,
-  "CompositionPath": "907a4bb3-0e65-7045-4384-815180e967e9/2cefe103-1643-4825-af1d-ee2122f76805",
-  "SelectedChildIds": [],
+  "CompositionPath": "907a4bb3-0e65-7045-4384-815180e967e9",
+  "SelectedChildIds": [
+    "2cefe103-1643-4825-af1d-ee2122f76805"
+  ],
   "NavigationHistory": [
-    "907a4bb3-0e65-7045-4384-815180e967e9/2cefe103-1643-4825-af1d-ee2122f76805/dccd1b9c-fa77-4975-836d-612f4935f78a",
+    "907a4bb3-0e65-7045-4384-815180e967e9/2cefe103-1643-4825-af1d-ee2122f76805/3cca6985-7079-4ec9-b6eb-d8093a3c9400",
     "907a4bb3-0e65-7045-4384-815180e967e9/2cefe103-1643-4825-af1d-ee2122f76805",
+    "907a4bb3-0e65-7045-4384-815180e967e9/2cefe103-1643-4825-af1d-ee2122f76805/acf1463b-75e7-4512-90ed-2ca274e1c002",
+    "907a4bb3-0e65-7045-4384-815180e967e9/2cefe103-1643-4825-af1d-ee2122f76805/dccd1b9c-fa77-4975-836d-612f4935f78a",
     "907a4bb3-0e65-7045-4384-815180e967e9/c61a2d2b-22ef-49a2-a724-d60f516823f8",
     "907a4bb3-0e65-7045-4384-815180e967e9/c61a2d2b-22ef-49a2-a724-d60f516823f8/88f1cd69-1091-4e78-a766-4f6a93bc26dc",
     "907a4bb3-0e65-7045-4384-815180e967e9",
@@ -22,7 +26,7 @@
     "907a4bb3-0e65-7045-4384-815180e967e9/c61a2d2b-22ef-49a2-a724-d60f516823f8/686a518e-e918-4206-a23b-bd82e40e2a13",
     "907a4bb3-0e65-7045-4384-815180e967e9/e76d5b29-5f31-4efd-a9fc-dea584082f58"
   ],
-  "WindowLayout": "[Window][Graph View##1]\nPos=578,27\nSize=666,1385\nCollapsed=0\nDockId=0x00000003,0\n\n[Window][Variations]\nPos=1770,902\nSize=790,510\nCollapsed=0\nDockId=0x0000000A,1\n\n[Window][Output View##0]\nPos=1246,27\nSize=1314,873\nCollapsed=0\nDockId=0x00000007,0\n\n[Window][Symbol Library]\nPos=0,27\nSize=576,685\nCollapsed=0\nDockId=0x0000000D,0\n\n[Window][Parameters##1]\nPos=1246,902\nSize=522,510\nCollapsed=0\nDockId=0x00000009,0\n\n[Window][Assets]\nPos=0,714\nSize=576,698\nCollapsed=0\nDockId=0x0000000E,0\n\n[Window][Help]\nPos=1770,902\nSize=790,510\nCollapsed=0\nDockId=0x0000000A,0\n\n[Table][0xB8A46330,3]\nRefScale=19\nColumn 0  Weight=1.0000\nColumn 1  Width=140\nColumn 2  Width=60\n\n[Table][0x339D62ED,5]\nRefScale=19\nColumn 0  Width=40\nColumn 1  Width=70\nColumn 2  Width=50\nColumn 3  Width=60\nColumn 4  Weight=1.0000\n\n[Docking][Data]\nDockSpace         ID=0x08BD597D Window=0x1BBC0F80 Pos=0,27 Size=2560,1385 Split=X Selected=0x8995E68A\n  DockNode        ID=0x0000000B Parent=0x08BD597D SizeRef=576,1385 Split=Y Selected=0x42C24103\n    DockNode      ID=0x0000000D Parent=0x0000000B SizeRef=247,685 HiddenTabBar=1 Selected=0xD41FC2E2\n    DockNode      ID=0x0000000E Parent=0x0000000B SizeRef=247,698 HiddenTabBar=1 Selected=0x42C24103\n  DockNode        ID=0x0000000C Parent=0x08BD597D SizeRef=1982,1385 Split=X\n    DockNode      ID=0x00000003 Parent=0x0000000C SizeRef=666,1385 CentralNode=1 HiddenTabBar=1 Selected=0x8995E68A\n    DockNode      ID=0x00000004 Parent=0x0000000C SizeRef=1314,1385 Split=Y Selected=0xC9567BC1\n      DockNode    ID=0x00000007 Parent=0x00000004 SizeRef=1314,873 HiddenTabBar=1 Selected=0xC9567BC1\n      DockNode    ID=0x00000008 Parent=0x00000004 SizeRef=1314,510 Split=X Selected=0x35577784\n        DockNode  ID=0x00000009 Parent=0x00000008 SizeRef=522,510 HiddenTabBar=1 Selected=0x35577784\n        DockNode  ID=0x0000000A Parent=0x00000008 SizeRef=790,510 Selected=0x742F3B5B\n\n",
+  "WindowLayout": "[Window][Graph View##1]\nPos=650,32\nSize=1219,1768\nCollapsed=0\nDockId=0x00000003,0\n\n[Window][Variations]\nPos=1991,1149\nSize=889,651\nCollapsed=0\nDockId=0x0000000A,1\n\n[Window][Output View##0]\nPos=1871,32\nSize=1009,1115\nCollapsed=0\nDockId=0x00000007,0\n\n[Window][Symbol Library]\nPos=0,32\nSize=648,875\nCollapsed=0\nDockId=0x0000000D,0\n\n[Window][Parameters##1]\nPos=1871,1149\nSize=118,651\nCollapsed=0\nDockId=0x00000009,0\n\n[Window][Assets]\nPos=0,909\nSize=648,891\nCollapsed=0\nDockId=0x0000000E,0\n\n[Window][Help]\nPos=1991,1149\nSize=889,651\nCollapsed=0\nDockId=0x0000000A,0\n\n[Table][0xB8A46330,3]\nRefScale=19\nColumn 0  Weight=1.0000\nColumn 1  Width=140\nColumn 2  Width=60\n\n[Table][0x339D62ED,5]\nRefScale=19\nColumn 0  Width=40\nColumn 1  Width=70\nColumn 2  Width=50\nColumn 3  Width=60\nColumn 4  Weight=1.0000\n\n[Docking][Data]\nDockSpace         ID=0x08BD597D Window=0x1BBC0F80 Pos=0,32 Size=2880,1768 Split=X Selected=0x8995E68A\n  DockNode        ID=0x0000000B Parent=0x08BD597D SizeRef=648,1768 Split=Y Selected=0x42C24103\n    DockNode      ID=0x0000000D Parent=0x0000000B SizeRef=648,875 HiddenTabBar=1 Selected=0xD41FC2E2\n    DockNode      ID=0x0000000E Parent=0x0000000B SizeRef=648,891 HiddenTabBar=1 Selected=0x42C24103\n  DockNode        ID=0x0000000C Parent=0x08BD597D SizeRef=2230,1768 Split=X\n    DockNode      ID=0x00000003 Parent=0x0000000C SizeRef=1219,1768 CentralNode=1 HiddenTabBar=1 Selected=0x8995E68A\n    DockNode      ID=0x00000004 Parent=0x0000000C SizeRef=1009,1768 Split=Y Selected=0xC9567BC1\n      DockNode    ID=0x00000007 Parent=0x00000004 SizeRef=1479,1115 HiddenTabBar=1 Selected=0xC9567BC1\n      DockNode    ID=0x00000008 Parent=0x00000004 SizeRef=1479,651 Split=X Selected=0x35577784\n        DockNode  ID=0x00000009 Parent=0x00000008 SizeRef=118,651 HiddenTabBar=1 Selected=0x35577784\n        DockNode  ID=0x0000000A Parent=0x00000008 SizeRef=889,651 Selected=0x742F3B5B\n\n",
   "WindowLayoutImGuiVersion": "1.91.6",
   "WindowVisibility": {
     "Variations": true,

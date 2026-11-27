@@ -371,7 +371,7 @@
     },
     {
       "ChildId": "2cd29344-f4f4-4a94-b1d7-c029887839bf",
-      "SymbolName": "Examples.user.pixtur.examples.MixTapes",
+      "SymbolName": "Examples.Community.pixtur.examples.MixTapes",
       "Position": {
         "X": 2567.3857,
         "Y": -765.5526
@@ -891,7 +891,7 @@
     },
     {
       "ChildId": "732f2001-843a-458e-a815-c9b1487eb2ea",
-      "SymbolName": "Examples.user.pixtur.research._AnalyzeSound",
+      "SymbolName": "Examples.Community.pixtur.research._AnalyzeSound",
       "Position": {
         "X": 2883.1794,
         "Y": -2321.9807

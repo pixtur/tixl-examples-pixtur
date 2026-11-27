@@ -119,7 +119,7 @@
     {
       "Id": "1a3f4e90-d43f-41e3-98b2-46fb40ab9240"/*_AnalyzeSound*/,
       "SymbolId": "112ea923-a349-412f-8dd3-4d9d9fc42dc6",
-      "SymbolName": "Examples.user.pixtur.research._AnalyzeSound",
+      "SymbolName": "Examples.Community.pixtur.research._AnalyzeSound",
       "InputValues": [
         {
           "Id": "9aff8ca6-d2f5-4bb5-9c38-af798061596c"/*HihatThreshold*/,

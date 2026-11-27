@@ -17504,9 +17504,9 @@
       "Outputs": []
     },
     {
-      "Id": "93fd6ff4-7532-42e9-8276-07b22bd0e5b1"/*DrawMeshChunksAtPoints*/,
+      "Id": "93fd6ff4-7532-42e9-8276-07b22bd0e5b1"/*DrawMeshChunks*/,
       "SymbolId": "0e313329-74fb-4f2a-b1c2-136e1ecf9b3e",
-      "SymbolName": "Lib.mesh.draw.DrawMeshChunksAtPoints",
+      "SymbolName": "Lib.mesh.draw.DrawMeshChunks",
       "InputValues": [
         {
           "Id": "f3c88d15-a33e-4d44-bf13-27f76a1e7a50"/*BlendMode*/,
@@ -21107,9 +21107,9 @@
       "Outputs": []
     },
     {
-      "Id": "b62496d2-05f5-4b8c-8ff8-87ec7958da04"/*DrawMeshChunksAtPoints*/,
+      "Id": "b62496d2-05f5-4b8c-8ff8-87ec7958da04"/*DrawMeshChunks*/,
       "SymbolId": "0e313329-74fb-4f2a-b1c2-136e1ecf9b3e",
-      "SymbolName": "Lib.mesh.draw.DrawMeshChunksAtPoints",
+      "SymbolName": "Lib.mesh.draw.DrawMeshChunks",
       "InputValues": [
         {
           "Id": "f3c88d15-a33e-4d44-bf13-27f76a1e7a50"/*BlendMode*/,
