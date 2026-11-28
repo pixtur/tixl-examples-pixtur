@@ -16,6 +16,13 @@
       "SymbolName": "pixtur.ExamplesByPixtur.PlaygroundArchive2026",
       "InputValues": [],
       "Outputs": []
+    },
+    {
+      "Id": "d69cdb8e-0463-44e7-b975-6e17a7c17106"/*Deadline2021*/,
+      "SymbolId": "3664007f-9105-40b7-ba58-1466e4f6edbd",
+      "SymbolName": "pixtur.ExamplesByPixtur.vj.Deadline2021",
+      "InputValues": [],
+      "Outputs": []
     }
   ],
   "Connections": []

@@ -60,5 +60,44 @@
       "Outputs": []
     }
   ],
-  "Connections": []
+  "Connections": [],
+  "ProjectSettings": {
+    "Enabled": true,
+    "Playback": {
+      "Bpm": 120.0,
+      "OnBpmChange": 0,
+      "AudioSource": 0,
+      "Syncing": 0,
+      "AudioDecayFactor": 0.9,
+      "AudioGainFactor": 1.0,
+      "AudioInputDeviceName": "",
+      "EnableAudioBeatLocking": "True",
+      "BeatLockSource": 0,
+      "BeatLockSmoothing": 0.5,
+      "BeatLockAudioOffsetSec": "0"
+    },
+    "Audio": {
+      "SoundtrackMute": false,
+      "SoundtrackVolume": 0.5,
+      "OperatorMute": false,
+      "OperatorVolume": 1.0,
+      "AudioResyncThreshold": 0.04
+    },
+    "Export": {
+      "Title": "",
+      "Author": "",
+      "DefaultWindowMode": 1,
+      "EnablePlaybackControlWithKeyboard": true,
+      "PreferredWidth": 1920,
+      "PreferredHeight": 1080,
+      "ShowLogs": false,
+      "SkipStartupDialog": false,
+      "StripUnusedOperators": true
+    },
+    "Proxy": {
+      "Format": 1,
+      "Resolution": 0.5,
+      "UseForPreview": true
+    }
+  }
 }

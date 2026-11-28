@@ -774,13 +774,6 @@
       "Outputs": []
     },
     {
-      "Id": "2cd29344-f4f4-4a94-b1d7-c029887839bf"/*MixTapes*/,
-      "SymbolId": "b48e2f43-e87f-4cba-ab86-078e7cdd7444",
-      "SymbolName": "Examples.Community.pixtur.examples.MixTapes",
-      "InputValues": [],
-      "Outputs": []
-    },
-    {
       "Id": "2cdc5d6b-a104-45d9-9704-b1c006e421e9"/*Counter*/,
       "SymbolId": "11882635-4757-4cac-a024-70bb4e8b504c",
       "SymbolName": "Lib.numbers.anim._obsolete.Counter",
@@ -1614,7 +1607,7 @@
         {
           "Id": "7d576017-89bd-4813-bc9b-70214efe6a27"/*Path*/,
           "Type": "System.String",
-          "Value": "Examples.Community:pixtur/mesh/tiger.obj"
+          "Value": "pixtur.ExamplesByPixtur:mesh/tiger.obj"
         }
       ],
       "Outputs": []
@@ -1879,7 +1872,7 @@
     {
       "Id": "732f2001-843a-458e-a815-c9b1487eb2ea"/*_AnalyzeSound*/,
       "SymbolId": "112ea923-a349-412f-8dd3-4d9d9fc42dc6",
-      "SymbolName": "Examples.Community.pixtur.research._AnalyzeSound",
+      "SymbolName": "Examples.helpers._AnalyzeSound",
       "InputValues": [
         {
           "Id": "29ef504f-c6a4-4740-a5fe-95e45117fc32"/*Reset*/,
