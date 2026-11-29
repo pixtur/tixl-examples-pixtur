@@ -493,6 +493,7 @@
     },
     {
       "Id": "63231aec-f065-407b-bff7-1b4a1b53e9c8"/*SimDirectionalOffset*/,
+      "IsBypassed": true,
       "SymbolId": "7a08d73e-1aea-479f-8d36-ecb119d75c3a",
       "SymbolName": "Lib.point.sim.SimDirectionalOffset",
       "InputValues": [
@@ -566,8 +567,7 @@
               "LayerIndex": 0,
               "SourceUnit": "Bars"
             }
-          },
-          "IsDisabled": true
+          }
         }
       ]
     },
@@ -1058,9 +1058,9 @@
       "SymbolName": "Lib.point.sim.experimental.SimFollowMeshSurface",
       "InputValues": [
         {
-          "Id": "73e0911b-a10b-44aa-a8b3-7a31c4d2180b"/*SurfaceDistance*/,
+          "Id": "a63907ec-606c-4e56-aa16-6186678a1868"/*RandomSpeed*/,
           "Type": "System.Single",
-          "Value": -0.002
+          "Value": 0.1
         },
         {
           "Id": "cd86f4c4-7189-450f-a383-62bc4967366b"/*IsEnabled*/,
