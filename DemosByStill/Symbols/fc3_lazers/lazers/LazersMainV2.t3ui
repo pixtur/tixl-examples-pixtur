@@ -334,7 +334,7 @@
     },
     {
       "ChildId": "46f94a63-e9dd-4751-8103-b205ff08ad8c",
-      "SymbolName": "Examples.Community.pixtur.research._AnalyzeSound",
+      "SymbolName": "Examples.helpers._AnalyzeSound",
       "Position": {
         "X": 1596.8121,
         "Y": 880.78906
@@ -571,7 +571,7 @@
     },
     {
       "ChildId": "9e303105-1a05-4bea-94d0-7a13f7defe91",
-      "SymbolName": "Examples.Community.pixtur.research._AnalyzeSound",
+      "SymbolName": "Examples.helpers._AnalyzeSound",
       "Position": {
         "X": 2391.4385,
         "Y": 1212.541

@@ -993,7 +993,7 @@
     {
       "Id": "46f94a63-e9dd-4751-8103-b205ff08ad8c"/*_AnalyzeSound*/,
       "SymbolId": "112ea923-a349-412f-8dd3-4d9d9fc42dc6",
-      "SymbolName": "Examples.Community.pixtur.research._AnalyzeSound",
+      "SymbolName": "Examples.helpers._AnalyzeSound",
       "InputValues": [],
       "Outputs": []
     },
@@ -1593,7 +1593,7 @@
     {
       "Id": "9e303105-1a05-4bea-94d0-7a13f7defe91"/*_AnalyzeSound*/,
       "SymbolId": "112ea923-a349-412f-8dd3-4d9d9fc42dc6",
-      "SymbolName": "Examples.Community.pixtur.research._AnalyzeSound",
+      "SymbolName": "Examples.helpers._AnalyzeSound",
       "InputValues": [
         {
           "Id": "cc3b0ab3-7379-4197-9a84-dc1b368790c5"/*BeatThreshold*/,

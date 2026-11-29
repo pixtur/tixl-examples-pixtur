@@ -6,7 +6,7 @@
   "SymbolChildUis": [
     {
       "ChildId": "00792662-b45a-4dc4-b692-19dc95a22977",
-      "SymbolName": "Examples.Community.pixtur.research._AnalyzeSound",
+      "SymbolName": "Examples.helpers._AnalyzeSound",
       "Position": {
         "X": 3091.3535,
         "Y": 0.0
