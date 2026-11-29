@@ -2,7 +2,7 @@
 <Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <DisableTransitiveProjectReferences>true</DisableTransitiveProjectReferences>
-    <VersionPrefix>1.0.1</VersionPrefix>
+    <VersionPrefix>1.0.2</VersionPrefix>
     <TixlExtensionId>pixtur.DemosByStill</TixlExtensionId>
     <Title>Demos by Still and WAKE</Title>
     <Description>Demoscene productions by Still and WAKE made with TiXL, with links to the releases.</Description>
