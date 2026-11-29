@@ -2,7 +2,7 @@
 <Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <DisableTransitiveProjectReferences>true</DisableTransitiveProjectReferences>
-    <VersionPrefix>1.0.1</VersionPrefix>
+    <VersionPrefix>1.0.2</VersionPrefix>
     <TixlExtensionId>pixtur.ExamplesByPixtur</TixlExtensionId>
     <Title>Examples by pixtur</Title>
     <Description>Demo scenes, VJ setups and research operators by pixtur. The VJ setups sync to Ableton Link when the AbletonLink extension is installed (Windows).</Description>
