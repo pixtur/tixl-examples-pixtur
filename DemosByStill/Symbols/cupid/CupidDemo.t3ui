@@ -1,7 +1,7 @@
 {
   "FormatVersion": 3,
   "Id": "442d40e3-7c00-4161-a606-79c2fe6c36c1"/*CupidDemo*/,
-  "Description": "A fast exploration in anaglyph (red cyan 3D) rendering demo for Deadline 2022.",
+  "Description": "A fast exploration in anaglyph (red cyan 3D) rendering demo for Deadline 2022.\n\nCupid by Still, 2nd place in the three-dee competition. Music by Virgill. Released under CC BY 4.0.",
   "SymbolTags": "6",
   "InputUis": [],
   "SymbolChildUis": [
@@ -1074,6 +1074,22 @@
         "X": 1130.417,
         "Y": 264.7988
       }
+    }
+  ],
+  "Links": [
+    {
+      "Id": "0da0d3ec-53ed-4bea-8da1-66fc066bbc35",
+      "Title": "Pouët: Cupid",
+      "Description": "Release page with credits and comments",
+      "LinkUrl": "https://www.pouet.net/prod.php?which=92481",
+      "LinkType": "Reference"
+    },
+    {
+      "Id": "d974be8d-63d3-4c34-859d-0ee2faa9301d",
+      "Title": "Download (scene.org)",
+      "Description": "",
+      "LinkUrl": "https://files.scene.org/view/parties/2022/deadline22/three-dee/still-cupid-anaglyph.zip",
+      "LinkType": "Other"
     }
   ],
   "Settings": {

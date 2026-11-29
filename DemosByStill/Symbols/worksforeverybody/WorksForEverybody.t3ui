@@ -1,7 +1,7 @@
 {
   "FormatVersion": 3,
   "Id": "00485ce8-d342-4c97-aac3-1af8a7f03897"/*WorksForEverybody*/,
-  "Description": "",
+  "Description": "Works for Everybody, a demo by Still for Revision 2023 (3rd place).\n\nMusic by lucid. Released under CC BY 2.5. Uses the models \"1970 TV\" by Warkarma, \"Japanese Classroom\" by T I A N and \"Poppy Playtime | Tv & Stand Combo\" by Xoffly, each under CC BY 4.0.",
   "SymbolTags": "6",
   "InputUis": [],
   "SymbolChildUis": [
@@ -4118,6 +4118,29 @@
         "X": 1466.0361,
         "Y": 524.0
       }
+    }
+  ],
+  "Links": [
+    {
+      "Id": "774d414f-2bb1-424f-9ed4-17d5ac05bf0a",
+      "Title": "Pouët: Works for Everybody",
+      "Description": "Release page with credits and comments",
+      "LinkUrl": "https://www.pouet.net/prod.php?which=94176",
+      "LinkType": "Reference"
+    },
+    {
+      "Id": "f124c589-d361-4da7-8f3a-1f7c7d9a4357",
+      "Title": "Video: Works for Everybody",
+      "Description": "",
+      "LinkUrl": "https://youtu.be/ODrlK3u5Hzc",
+      "LinkType": "TutorialVideo"
+    },
+    {
+      "Id": "f7483925-293c-4bd5-8f2d-30fc8c21a90d",
+      "Title": "Download (scene.org)",
+      "Description": "",
+      "LinkUrl": "https://files.scene.org/view/parties/2023/revision23/pc-demo/still-works-for-everybody-v0.97.zip",
+      "LinkType": "Other"
     }
   ]
 }

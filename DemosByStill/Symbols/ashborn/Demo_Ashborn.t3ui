@@ -1,7 +1,7 @@
 {
   "FormatVersion": 3,
-  "Id": "c9fd7362-dd14-428b-b8d2-11b0dd0fe6f9"/*Demo_Ashgrow*/,
-  "Description": "",
+  "Id": "c9fd7362-dd14-428b-b8d2-11b0dd0fe6f9"/*Demo_Ashborn*/,
+  "Description": "Ashborn, a demo by Still for Evoke 2025.\n\nMusic by lucid. Released under CC BY 2.5.",
   "SymbolTags": "6",
   "InputUis": [],
   "SymbolChildUis": [
@@ -353,7 +353,7 @@
     },
     {
       "ChildId": "130390f0-27c7-41b7-b27f-e3cda3fef0c8",
-      "SymbolName": "pixtur.DemosByStill.ashgrow.sdfScenes.sdfScenes.SdfTower1",
+      "SymbolName": "pixtur.DemosByStill.ashborn.sdfScenes.sdfScenes.SdfTower1",
       "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
       "Position": {
         "X": 2096.93,
@@ -4336,7 +4336,7 @@
     },
     {
       "ChildId": "fdb6eb8c-8b0c-4423-a2ed-b0d9c4163675",
-      "SymbolName": "pixtur.DemosByStill.ashgrow.sdfScenes.sdfScenes.ab_Mountains1",
+      "SymbolName": "pixtur.DemosByStill.ashborn.sdfScenes.sdfScenes.ab_Mountains1",
       "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
       "Position": {
         "X": 2096.93,
@@ -4743,6 +4743,36 @@
         "X": 567.40625,
         "Y": 392.10498
       }
+    }
+  ],
+  "Links": [
+    {
+      "Id": "080e392c-f580-40a4-be4f-97d8fd7b4b1d",
+      "Title": "Pouët: Ashborn",
+      "Description": "Release page with credits and comments",
+      "LinkUrl": "https://www.pouet.net/prod.php?which=104894",
+      "LinkType": "Reference"
+    },
+    {
+      "Id": "7226c0cc-605b-4478-8b85-d2c7461a53db",
+      "Title": "Video: Ashborn",
+      "Description": "",
+      "LinkUrl": "https://www.youtube.com/watch?v=Ka01mKhrZXI",
+      "LinkType": "TutorialVideo"
+    },
+    {
+      "Id": "862d9053-3c28-49a8-a2c2-67e91d565a16",
+      "Title": "Download (scene.org)",
+      "Description": "",
+      "LinkUrl": "https://files.scene.org/view/parties/2025/evoke25/demo/still-ashborn-v0.3.zip",
+      "LinkType": "Other"
+    },
+    {
+      "Id": "8db13673-1495-4ab8-9567-2f8ea9fc8c65",
+      "Title": "Soundtrack (Bandcamp)",
+      "Description": "Music by lucid",
+      "LinkUrl": "https://sleeplab.bandcamp.com/track/ashborn-evoke-2025",
+      "LinkType": "Other"
     }
   ],
   "Settings": {

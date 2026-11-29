@@ -1,7 +1,7 @@
 {
   "FormatVersion": 3,
   "Id": "4c6d2682-e92a-46c1-9f16-19d61fb1fce5"/*DulcimerMain*/,
-  "Description": "",
+  "Description": "Strings, an outtake of the WAKE VJ set at Revision 2021 (7th place).\n\nMusic by lucid. Released under CC BY 2.5.",
   "SymbolTags": "1030",
   "InputUis": [],
   "SymbolChildUis": [
@@ -2362,6 +2362,29 @@
         "X": 4533.9966,
         "Y": -513.60895
       }
+    }
+  ],
+  "Links": [
+    {
+      "Id": "7dc992f2-900e-4744-ba4f-77e5c73da32a",
+      "Title": "Pouët: Strings",
+      "Description": "Release page with credits and comments",
+      "LinkUrl": "https://www.pouet.net/prod.php?which=88634",
+      "LinkType": "Reference"
+    },
+    {
+      "Id": "ace6e4ff-5f28-4386-b732-a0edff79c71c",
+      "Title": "Video: Strings",
+      "Description": "",
+      "LinkUrl": "https://www.youtube.com/watch?v=Rq1ZK6jDoKc",
+      "LinkType": "TutorialVideo"
+    },
+    {
+      "Id": "b1928809-777d-423c-a798-2b6d92b92757",
+      "Title": "Download (Dropbox)",
+      "Description": "",
+      "LinkUrl": "https://www.dropbox.com/s/dhabobze3wj4esn/wake-strings.zip?dl=0",
+      "LinkType": "Other"
     }
   ],
   "Settings": {

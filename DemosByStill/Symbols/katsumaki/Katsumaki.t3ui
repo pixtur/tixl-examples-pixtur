@@ -1,7 +1,7 @@
 {
   "FormatVersion": 3,
   "Id": "bfa5b00c-e1f3-4b15-8fec-859156facfce"/*Katsumaki*/,
-  "Description": "A short and fast demo for deadline 2023",
+  "Description": "A short and fast demo for Deadline 2023.\n\nKatsumaki by Still, 2nd place in the PC demo competition. Music by rp. Released under CC BY 2.5.",
   "SymbolTags": "6",
   "InputUis": [],
   "SymbolChildUis": [
@@ -1950,6 +1950,29 @@
         "X": 1193.3323,
         "Y": 784.3325
       }
+    }
+  ],
+  "Links": [
+    {
+      "Id": "33e35283-0067-4693-a2d5-5e6188030d7b",
+      "Title": "Pouët: Katsumaki",
+      "Description": "Release page with credits and comments",
+      "LinkUrl": "https://www.pouet.net/prod.php?which=95242",
+      "LinkType": "Reference"
+    },
+    {
+      "Id": "6e9e7e8b-b4be-4633-acc8-4eb5dac9ecee",
+      "Title": "Video: Katsumaki",
+      "Description": "",
+      "LinkUrl": "https://www.youtube.com/watch?v=ZePLCK3-GRw",
+      "LinkType": "TutorialVideo"
+    },
+    {
+      "Id": "a8fb0fcf-f323-4e45-b0e4-eb3ecb9cb39d",
+      "Title": "Download (scene.org)",
+      "Description": "",
+      "LinkUrl": "https://files.scene.org/view/parties/2023/deadline23/pc_demo/still-katsumaki-v01.zip",
+      "LinkType": "Other"
     }
   ],
   "Settings": {

@@ -3,6 +3,9 @@
   <PropertyGroup>
     <DisableTransitiveProjectReferences>true</DisableTransitiveProjectReferences>
     <VersionPrefix>1.0.0</VersionPrefix>
+    <Title>Demos by Still and WAKE</Title>
+    <Description>Demoscene productions by Still and WAKE made with TiXL, with links to the releases.</Description>
+    <PackageLicenseExpression>CC-BY-2.5 AND CC-BY-4.0</PackageLicenseExpression>
     <Nullable>enable</Nullable>
     <EditorVersion>4.4.0</EditorVersion>
     <IsEditorOnly>false</IsEditorOnly>

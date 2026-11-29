@@ -1,7 +1,7 @@
 {
   "FormatVersion": 3,
   "Id": "02625eeb-7f7d-4c48-af5b-13d9a2079b3b"/*Synchotron*/,
-  "Description": "",
+  "Description": "Synchotron, a piece from the WAKE visuals set at Revision 2020.\n\nBy WAKE: music by lucid, visuals by pixtur, code by cynic. Released under CC BY 2.5.",
   "SymbolTags": "6",
   "InputUis": [],
   "SymbolChildUis": [
@@ -181,6 +181,29 @@
         "X": 1536.1562,
         "Y": 1028.4053
       }
+    }
+  ],
+  "Links": [
+    {
+      "Id": "9e4a85b1-eead-462b-9e11-c663140cecd7",
+      "Title": "Pouët: Synchotron",
+      "Description": "Release page with credits and comments",
+      "LinkUrl": "https://www.pouet.net/prod.php?which=85345",
+      "LinkType": "Reference"
+    },
+    {
+      "Id": "a8434f80-4db1-4be7-ac17-a04e4d663de3",
+      "Title": "Video: Synchotron (WAKE set, Revision 2020)",
+      "Description": "",
+      "LinkUrl": "https://youtu.be/lpJrqrUVsP0?t=2063",
+      "LinkType": "TutorialVideo"
+    },
+    {
+      "Id": "abc3ab0c-e96b-4da0-9ebd-575267af6d7b",
+      "Title": "Download (scene.org)",
+      "Description": "",
+      "LinkUrl": "https://files.scene.org/view/parties/2020/revision20/misc/wake-synchotron-v1.0.zip",
+      "LinkType": "Other"
     }
   ]
 }

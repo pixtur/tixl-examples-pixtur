@@ -1,7 +1,7 @@
 {
   "FormatVersion": 3,
   "Id": "5ea8bc54-d1f6-4748-9839-e3e4415a5608"/*ThereDemo*/,
-  "Description": "A calm demo. Ranked 3rd at Revision 2022 PC demo competition.",
+  "Description": "A calm demo. Ranked 3rd at Revision 2021 PC demo competition.\n\nThere by Still. Music by lucid, code by cynic. Released under CC BY 2.5.",
   "SymbolTags": "6",
   "InputUis": [],
   "SymbolChildUis": [
@@ -796,6 +796,29 @@
         "X": 1225.9215,
         "Y": 477.46954
       }
+    }
+  ],
+  "Links": [
+    {
+      "Id": "a29d7536-4232-4281-bf33-bdcff5dc6ebc",
+      "Title": "Pouët: There",
+      "Description": "Release page with credits and comments",
+      "LinkUrl": "https://www.pouet.net/prod.php?which=88632",
+      "LinkType": "Reference"
+    },
+    {
+      "Id": "e0574f02-00ff-4845-9892-448ffc7f0cda",
+      "Title": "Video: There",
+      "Description": "",
+      "LinkUrl": "https://www.youtube.com/watch?v=wMSdGMpqWJs",
+      "LinkType": "TutorialVideo"
+    },
+    {
+      "Id": "ee0cc3c6-b1db-4017-b647-b55133c6b5b0",
+      "Title": "Download (scene.org)",
+      "Description": "",
+      "LinkUrl": "https://files.scene.org/view/parties/2021/revision21/pc-demo/still-there-v06.zip",
+      "LinkType": "Other"
     }
   ],
   "Settings": {

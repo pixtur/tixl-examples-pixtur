@@ -1,7 +1,7 @@
 {
   "FormatVersion": 3,
   "Id": "a60138eb-2a78-40a9-899a-e7593723a945"/*Desatyr*/,
-  "Description": "",
+  "Description": "Desatyr, the invitation demo by Still for Deadline 2025.\n\nShown at Revision 2025. Released under CC BY 4.0.",
   "InputUis": [],
   "SymbolChildUis": [
     {
@@ -1707,6 +1707,29 @@
         "X": -320.5796,
         "Y": 3398.8472
       }
+    }
+  ],
+  "Links": [
+    {
+      "Id": "61ef5da0-8f09-4b44-b103-80b94cb58d17",
+      "Title": "Pouët: Desatyr",
+      "Description": "Release page with credits and comments",
+      "LinkUrl": "https://www.pouet.net/prod.php?which=104039",
+      "LinkType": "Reference"
+    },
+    {
+      "Id": "d0c4a3f4-e464-41bf-953d-35393a619a4b",
+      "Title": "Video: Desatyr",
+      "Description": "",
+      "LinkUrl": "https://youtu.be/szKK3MxTVvw",
+      "LinkType": "TutorialVideo"
+    },
+    {
+      "Id": "d6499352-adf5-4124-9584-93ec7d7ff5f6",
+      "Title": "Download (scene.org)",
+      "Description": "",
+      "LinkUrl": "https://files.scene.org/view/parties/2025/revision25/pc-demo/still-desatyr-v1.0.zip",
+      "LinkType": "Other"
     }
   ],
   "Settings": {
