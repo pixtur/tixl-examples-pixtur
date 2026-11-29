@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.there;
+namespace Examples.DemosByStill.there;
 
 [Guid("44d744da-cf4e-43e5-853a-126cfed6c865")]
 internal sealed class AscendingTogether : Instance<AscendingTogether>

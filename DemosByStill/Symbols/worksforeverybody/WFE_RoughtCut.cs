@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.worksforeverybody;
+namespace Examples.DemosByStill.worksforeverybody;
 
 [Guid("edc5e1e6-b850-485a-99e1-7eaa070cc301")]
 internal sealed class WFE_RoughtCut : Instance<WFE_RoughtCut>

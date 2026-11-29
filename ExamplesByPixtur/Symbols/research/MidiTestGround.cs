@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.research;
+namespace Examples.ByPixtur.research;
 
 [Guid("db162ead-71a4-4835-95c8-6a719511314e")]
 public class MidiTestGround : Instance<MidiTestGround>

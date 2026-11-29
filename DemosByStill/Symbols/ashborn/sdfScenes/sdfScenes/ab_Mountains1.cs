@@ -5,7 +5,7 @@ using T3.Core.Operator.Attributes;
 using T3.Core.Operator.Slots;
 using System.Runtime.InteropServices;
 
-namespace pixtur.DemosByStill.ashborn.sdfScenes.sdfScenes{
+namespace Examples.DemosByStill.ashborn.sdfScenes.sdfScenes{
     [Guid("034f6054-4b70-4d6f-afb2-f24bd9b3f0dc")]
     internal sealed class ab_Mountains1 : Instance<ab_Mountains1>
     {

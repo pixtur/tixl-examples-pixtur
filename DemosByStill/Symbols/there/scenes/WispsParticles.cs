@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.there.scenes;
+namespace Examples.DemosByStill.there.scenes;
 
 [Guid("f56a981c-2080-4617-b9f1-d7a625a44b57")]
 internal sealed class WispsParticles : Instance<WispsParticles>

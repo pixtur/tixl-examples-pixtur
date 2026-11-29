@@ -63,7 +63,7 @@
     },
     {
       "ChildId": "41c17716-6eb6-47d3-ba89-bc09cb4b2f9e",
-      "SymbolName": "Examples.Community.pixtur.examples.ImageMosaic.DrawImageMosaic",
+      "SymbolName": "Examples.ByPixtur.examples.ImageMosaic.DrawImageMosaic",
       "Position": {
         "X": 834.2197,
         "Y": -120.63861

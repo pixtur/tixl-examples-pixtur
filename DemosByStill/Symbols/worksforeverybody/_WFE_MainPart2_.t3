@@ -517,7 +517,7 @@
     {
       "Id": "0f1aea75-f997-4858-b51d-4840ba690f62"/*ParamBlender*/,
       "SymbolId": "957961ad-797c-48ac-b9d6-7f2fa2ce17eb",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "InputValues": [
         {
           "Id": "46801ba5-4e1d-4148-aa91-fe2491822e26"/*B_ExploreRange*/,
@@ -1302,7 +1302,7 @@
     {
       "Id": "22d3d28c-01d5-4096-a31e-7f09511573b9"/*ParamBlender*/,
       "SymbolId": "957961ad-797c-48ac-b9d6-7f2fa2ce17eb",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "InputValues": [
         {
           "Id": "46801ba5-4e1d-4148-aa91-fe2491822e26"/*B_ExploreRange*/,
@@ -1823,7 +1823,7 @@
     {
       "Id": "30d093bf-5af8-4346-9f0f-eca718021781"/*ParamBlender*/,
       "SymbolId": "957961ad-797c-48ac-b9d6-7f2fa2ce17eb",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "InputValues": [
         {
           "Id": "46801ba5-4e1d-4148-aa91-fe2491822e26"/*B_ExploreRange*/,
@@ -2718,7 +2718,7 @@
         {
           "Id": "76cc3811-4ae0-48b2-a119-890db5a4eeb2"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:Resources/user/still/proj-worksforeverybody/_shared/storyboard/v02/B12.jpg"
+          "Value": "Examples.DemosByStill:Resources/user/still/proj-worksforeverybody/_shared/storyboard/v02/B12.jpg"
         }
       ],
       "Outputs": []
@@ -3594,7 +3594,7 @@
     {
       "Id": "5ba88b3e-8a74-4796-b600-545c06df378d"/*ParamBlender*/,
       "SymbolId": "957961ad-797c-48ac-b9d6-7f2fa2ce17eb",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "InputValues": [
         {
           "Id": "46801ba5-4e1d-4148-aa91-fe2491822e26"/*B_ExploreRange*/,
@@ -3705,7 +3705,7 @@
         {
           "Id": "76cc3811-4ae0-48b2-a119-890db5a4eeb2"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:Resources/user/still/proj-worksforeverybody/_shared/storyboard/v02/B11.jpg"
+          "Value": "Examples.DemosByStill:Resources/user/still/proj-worksforeverybody/_shared/storyboard/v02/B11.jpg"
         }
       ],
       "Outputs": []
@@ -3915,7 +3915,7 @@
     {
       "Id": "697f39bc-58d6-4305-9011-9fc44e3d4cbc"/*ParamBlender*/,
       "SymbolId": "957961ad-797c-48ac-b9d6-7f2fa2ce17eb",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "InputValues": [
         {
           "Id": "46801ba5-4e1d-4148-aa91-fe2491822e26"/*B_ExploreRange*/,
@@ -5846,7 +5846,7 @@
         {
           "Id": "76cc3811-4ae0-48b2-a119-890db5a4eeb2"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:Resources/user/still/proj-worksforeverybody/_shared/storyboard/v02/B13.jpg"
+          "Value": "Examples.DemosByStill:Resources/user/still/proj-worksforeverybody/_shared/storyboard/v02/B13.jpg"
         }
       ],
       "Outputs": []
@@ -6121,7 +6121,7 @@
     {
       "Id": "9e3111b0-4665-4af5-8d46-a8dbcea817f9"/*ParamBlender*/,
       "SymbolId": "957961ad-797c-48ac-b9d6-7f2fa2ce17eb",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "InputValues": [
         {
           "Id": "46801ba5-4e1d-4148-aa91-fe2491822e26"/*B_ExploreRange*/,
@@ -7128,7 +7128,7 @@
     {
       "Id": "bb880053-818c-47ed-b00b-03528e4ed308"/*ParamBlender*/,
       "SymbolId": "957961ad-797c-48ac-b9d6-7f2fa2ce17eb",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "InputValues": [
         {
           "Id": "46801ba5-4e1d-4148-aa91-fe2491822e26"/*B_ExploreRange*/,
@@ -8465,7 +8465,7 @@
         {
           "Id": "76cc3811-4ae0-48b2-a119-890db5a4eeb2"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:Resources/user/still/proj-worksforeverybody/_shared/storyboard/v02/B16.jpg"
+          "Value": "Examples.DemosByStill:Resources/user/still/proj-worksforeverybody/_shared/storyboard/v02/B16.jpg"
         }
       ],
       "Outputs": []
@@ -9557,7 +9557,7 @@
         {
           "Id": "76cc3811-4ae0-48b2-a119-890db5a4eeb2"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:Resources/user/still/proj-worksforeverybody/_shared/storyboard/v02/B06.jpg"
+          "Value": "Examples.DemosByStill:Resources/user/still/proj-worksforeverybody/_shared/storyboard/v02/B06.jpg"
         }
       ],
       "Outputs": []

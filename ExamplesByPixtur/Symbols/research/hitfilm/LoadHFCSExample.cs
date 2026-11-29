@@ -1,4 +1,4 @@
-namespace Examples.Community.pixtur.research.hitfilm;
+namespace Examples.ByPixtur.research.hitfilm;
 
 [Guid("6f3d09b4-5b3e-44cf-b023-7db157682897")]
 public class LoadHFCSExample : Instance<LoadHFCSExample>

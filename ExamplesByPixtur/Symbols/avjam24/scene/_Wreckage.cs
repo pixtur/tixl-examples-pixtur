@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.avjam24.scene;
+namespace Examples.ByPixtur.avjam24.scene;
 
 [Guid("6fac1ed8-e6d4-4ef9-84a2-bdd4a54650d7")]
 public class _Wreckage : Instance<_Wreckage>

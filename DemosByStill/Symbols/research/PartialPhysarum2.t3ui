@@ -332,7 +332,7 @@
     },
     {
       "ChildId": "ad99d969-edf7-47c4-ae55-e7dbd7d23864",
-      "SymbolName": "pixtur.DemosByStill.fx._PhysrumAgents2",
+      "SymbolName": "Examples.DemosByStill.fx._PhysrumAgents2",
       "Style": "Expanded",
       "Size": {
         "X": 110.0,
@@ -471,7 +471,7 @@
     },
     {
       "ChildId": "d2c280a0-52c5-4cca-9ae5-d7ff29e9eb0d",
-      "SymbolName": "pixtur.DemosByStill.fx._SpeciesDefinition",
+      "SymbolName": "Examples.DemosByStill.fx._SpeciesDefinition",
       "Position": {
         "X": -754.4838,
         "Y": 1420.9192

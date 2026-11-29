@@ -4,7 +4,7 @@ using T3.Core.Operator.Attributes;
 using T3.Core.Operator.Slots;
 using System.Runtime.InteropServices;
 
-namespace pixtur.DemosByStill.ashborn{
+namespace Examples.DemosByStill.ashborn{
     [Guid("c9fd7362-dd14-428b-b8d2-11b0dd0fe6f9")]
     internal sealed class Demo_Ashborn : Instance<Demo_Ashborn>
     {

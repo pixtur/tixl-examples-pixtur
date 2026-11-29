@@ -15,7 +15,7 @@
     },
     {
       "ChildId": "1edb7898-ced3-4dac-b08e-64a340eec743",
-      "SymbolName": "pixtur.DemosByStill.helpers.CreditText",
+      "SymbolName": "Examples.DemosByStill.helpers.CreditText",
       "Position": {
         "X": 205.40118,
         "Y": -175.0
@@ -31,7 +31,7 @@
     },
     {
       "ChildId": "251bc857-dc18-42f3-9c6c-f72b108ddfb9",
-      "SymbolName": "pixtur.DemosByStill.helpers.CreditText",
+      "SymbolName": "Examples.DemosByStill.helpers.CreditText",
       "Position": {
         "X": 205.40118,
         "Y": -140.0
@@ -39,7 +39,7 @@
     },
     {
       "ChildId": "39379b07-8aa4-4d53-ba7e-f5bba55111e1",
-      "SymbolName": "pixtur.DemosByStill.helpers.CreditText",
+      "SymbolName": "Examples.DemosByStill.helpers.CreditText",
       "Position": {
         "X": 205.40118,
         "Y": -105.0
@@ -71,7 +71,7 @@
     },
     {
       "ChildId": "4e57ef45-414d-45b0-b0cb-6eca63ac6aa1",
-      "SymbolName": "pixtur.DemosByStill.helpers.CreditText",
+      "SymbolName": "Examples.DemosByStill.helpers.CreditText",
       "Position": {
         "X": 205.40118,
         "Y": -210.0
@@ -95,7 +95,7 @@
     },
     {
       "ChildId": "b13ed921-23e1-4ecb-8128-fd197fbe73f3",
-      "SymbolName": "pixtur.DemosByStill.helpers.CreditText",
+      "SymbolName": "Examples.DemosByStill.helpers.CreditText",
       "Position": {
         "X": 205.40118,
         "Y": -35.0
@@ -132,7 +132,7 @@
     },
     {
       "ChildId": "f36c44b6-6599-4683-96a3-62bc2bfe4898",
-      "SymbolName": "pixtur.DemosByStill.helpers.CreditText",
+      "SymbolName": "Examples.DemosByStill.helpers.CreditText",
       "Position": {
         "X": 205.40118,
         "Y": -70.0

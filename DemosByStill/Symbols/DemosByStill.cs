@@ -6,7 +6,7 @@ using T3.Core.Operator.Interfaces;
 using T3.Core.Operator.Slots;
 using T3.Core.Resource;
 
-namespace pixtur.DemosByStill;
+namespace Examples.DemosByStill;
 
 [Guid("2cd2252a-9cc9-4531-ad46-48d327bbd779")]
 internal sealed class DemosByStill : Instance<DemosByStill>

@@ -921,7 +921,7 @@
         {
           "Id": "625951af-5f99-4171-b5b0-c97413121f56"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:ashborn/soundtrack/piano-improv_KW2-2025_Ebmm.mp3"
+          "Value": "Examples.DemosByStill:ashborn/soundtrack/piano-improv_KW2-2025_Ebmm.mp3"
         },
         {
           "Id": "8f2e6b10-4c5d-4e8f-9a1b-2c3d4e5f6a70"/*Display*/,
@@ -958,7 +958,7 @@
     {
       "Id": "130390f0-27c7-41b7-b27f-e3cda3fef0c8"/*SdfTower1*/,
       "SymbolId": "9f2a4317-7624-4d62-8887-9ee8797a9e8f",
-      "SymbolName": "pixtur.DemosByStill.ashborn.sdfScenes.sdfScenes.SdfTower1",
+      "SymbolName": "Examples.DemosByStill.ashborn.sdfScenes.sdfScenes.SdfTower1",
       "InputValues": [],
       "Outputs": []
     },
@@ -10051,7 +10051,7 @@
     {
       "Id": "fdb6eb8c-8b0c-4423-a2ed-b0d9c4163675"/*ab_Mountains1*/,
       "SymbolId": "034f6054-4b70-4d6f-afb2-f24bd9b3f0dc",
-      "SymbolName": "pixtur.DemosByStill.ashborn.sdfScenes.sdfScenes.ab_Mountains1",
+      "SymbolName": "Examples.DemosByStill.ashborn.sdfScenes.sdfScenes.ab_Mountains1",
       "InputValues": [],
       "Outputs": []
     },

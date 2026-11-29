@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.dulcimer;
+namespace Examples.DemosByStill.dulcimer;
 
 [Guid("4c6d2682-e92a-46c1-9f16-19d61fb1fce5")]
  internal sealed class DulcimerMain : Instance<DulcimerMain>

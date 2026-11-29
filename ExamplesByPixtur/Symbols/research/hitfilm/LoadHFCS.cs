@@ -1,7 +1,7 @@
 using T3.Core.Utils;
 
 
-namespace Examples.Community.pixtur.research.hitfilm;
+namespace Examples.ByPixtur.research.hitfilm;
 
 [Guid("73faed85-f936-4f54-bef5-600a11405af3")]
 public class LoadHFCS : Instance<LoadHFCS>

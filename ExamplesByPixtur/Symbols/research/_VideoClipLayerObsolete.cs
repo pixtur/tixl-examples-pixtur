@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.research;
+namespace Examples.ByPixtur.research;
 
 [Guid("0dbc4f3f-8fdb-402b-a7cb-6949cf21a98a")]
 public class _VideoClipLayerObsolete :Instance<_VideoClipLayerObsolete>{

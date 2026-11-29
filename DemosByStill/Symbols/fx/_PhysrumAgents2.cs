@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.fx;
+namespace Examples.DemosByStill.fx;
 
 [Guid("c0feef61-8cec-4418-8889-4001cbe1a957")]
 internal sealed class _PhysrumAgents2 : Instance<_PhysrumAgents2>

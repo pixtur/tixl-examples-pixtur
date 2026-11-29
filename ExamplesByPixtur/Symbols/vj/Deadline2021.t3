@@ -441,7 +441,7 @@
     {
       "Id": "13aa72b9-cecf-4e54-9cd7-bab014f0d917"/*SetVJVariables*/,
       "SymbolId": "e14af8a3-8672-4348-af9e-735714c31c92",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.SetVJVariables",
+      "SymbolName": "Examples.ByPixtur.vj.SetVJVariables",
       "InputValues": [],
       "Outputs": []
     },
@@ -745,7 +745,7 @@
     {
       "Id": "2ba2ea8d-3a3b-496e-a23e-430e70f00f94"/*VJDeadlineAnimals*/,
       "SymbolId": "8f1bc36a-0206-4c35-900d-ced5dd30481b",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.VJDeadlineAnimals",
+      "SymbolName": "Examples.ByPixtur.vj.VJDeadlineAnimals",
       "InputValues": [],
       "Outputs": []
     },
@@ -1238,7 +1238,7 @@
     {
       "Id": "44302161-68fd-4b2d-8790-ee441b2985e5"/*VjFaceSplits*/,
       "SymbolId": "9e967eb6-b336-4ffc-9be0-88205f8ea0f0",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.VjFaceSplits",
+      "SymbolName": "Examples.ByPixtur.vj.VjFaceSplits",
       "InputValues": [],
       "Outputs": []
     },
@@ -1607,7 +1607,7 @@
         {
           "Id": "7d576017-89bd-4813-bc9b-70214efe6a27"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.ExamplesByPixtur:mesh/tiger.obj"
+          "Value": "Examples.ByPixtur:mesh/tiger.obj"
         }
       ],
       "Outputs": []
@@ -2567,7 +2567,7 @@
     {
       "Id": "92e6a9e6-7f78-46a4-8c85-64554f46a7e3"/*SetVJVariables*/,
       "SymbolId": "e14af8a3-8672-4348-af9e-735714c31c92",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.SetVJVariables",
+      "SymbolName": "Examples.ByPixtur.vj.SetVJVariables",
       "InputValues": [],
       "Outputs": []
     },
@@ -3104,7 +3104,7 @@
     {
       "Id": "a96f4916-8e48-4fb4-8c84-935f33569a4a"/*SetVJVariables*/,
       "SymbolId": "e14af8a3-8672-4348-af9e-735714c31c92",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.SetVJVariables",
+      "SymbolName": "Examples.ByPixtur.vj.SetVJVariables",
       "InputValues": [],
       "Outputs": []
     },
@@ -3118,7 +3118,7 @@
     {
       "Id": "aaec64e6-3a81-40dc-9ca8-294f1eaff93f"/*VJDeadlineAnimals*/,
       "SymbolId": "8f1bc36a-0206-4c35-900d-ced5dd30481b",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.VJDeadlineAnimals",
+      "SymbolName": "Examples.ByPixtur.vj.VJDeadlineAnimals",
       "InputValues": [],
       "Outputs": []
     },

@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.scenes;
+namespace Examples.ByPixtur.scenes;
 
 [Guid("3570b49b-274c-4289-97fc-11a53b9184dc")]
 public class VJMovieCuts : Instance<VJMovieCuts>

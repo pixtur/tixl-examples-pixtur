@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.lennies;
+namespace Examples.ByPixtur.lennies;
 
 [Guid("ee425946-3c6f-4bac-ab25-0e30571e8ca6")]
 public class NothingChanges : Instance<NothingChanges>

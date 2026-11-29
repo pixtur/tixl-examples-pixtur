@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.scenes;
+namespace Examples.ByPixtur.scenes;
 
 [Guid("fdaed904-b7be-4cf9-97ce-5c2090c6571e")]
 public class VJFraeser : Instance<VJFraeser>

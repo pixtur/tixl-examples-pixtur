@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.there.scenes;
+namespace Examples.DemosByStill.there.scenes;
 
 [Guid("6231f780-c66f-452d-ba1c-4b5e21efc97d")]
 internal sealed class IntoTheWhiteScene : Instance<IntoTheWhiteScene>

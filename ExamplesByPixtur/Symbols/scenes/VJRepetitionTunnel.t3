@@ -867,7 +867,7 @@
     {
       "Id": "8768e72d-7def-4b73-9881-04d0abfc66b7"/*SetVJVariables*/,
       "SymbolId": "e14af8a3-8672-4348-af9e-735714c31c92",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.SetVJVariables",
+      "SymbolName": "Examples.ByPixtur.vj.SetVJVariables",
       "InputValues": [],
       "Outputs": []
     },

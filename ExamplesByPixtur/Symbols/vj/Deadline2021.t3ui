@@ -179,7 +179,7 @@
     },
     {
       "ChildId": "13aa72b9-cecf-4e54-9cd7-bab014f0d917",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.SetVJVariables",
+      "SymbolName": "Examples.ByPixtur.vj.SetVJVariables",
       "Position": {
         "X": 5420.448,
         "Y": 8.358551
@@ -347,7 +347,7 @@
     },
     {
       "ChildId": "2ba2ea8d-3a3b-496e-a23e-430e70f00f94",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.VJDeadlineAnimals",
+      "SymbolName": "Examples.ByPixtur.vj.VJDeadlineAnimals",
       "Position": {
         "X": 2411.5522,
         "Y": -427.3091
@@ -563,7 +563,7 @@
     },
     {
       "ChildId": "44302161-68fd-4b2d-8790-ee441b2985e5",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.VjFaceSplits",
+      "SymbolName": "Examples.ByPixtur.vj.VjFaceSplits",
       "Position": {
         "X": 3085.0269,
         "Y": -623.9513
@@ -1139,7 +1139,7 @@
     },
     {
       "ChildId": "92e6a9e6-7f78-46a4-8c85-64554f46a7e3",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.SetVJVariables",
+      "SymbolName": "Examples.ByPixtur.vj.SetVJVariables",
       "Position": {
         "X": 3232.446,
         "Y": -2355.294
@@ -1307,7 +1307,7 @@
     },
     {
       "ChildId": "a96f4916-8e48-4fb4-8c84-935f33569a4a",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.SetVJVariables",
+      "SymbolName": "Examples.ByPixtur.vj.SetVJVariables",
       "Position": {
         "X": 3407.761,
         "Y": -884.1317
@@ -1323,7 +1323,7 @@
     },
     {
       "ChildId": "aaec64e6-3a81-40dc-9ca8-294f1eaff93f",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.VJDeadlineAnimals",
+      "SymbolName": "Examples.ByPixtur.vj.VJDeadlineAnimals",
       "Position": {
         "X": 3142.9016,
         "Y": -902.6534

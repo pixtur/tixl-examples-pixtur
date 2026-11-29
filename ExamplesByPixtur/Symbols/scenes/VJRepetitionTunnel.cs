@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.scenes;
+namespace Examples.ByPixtur.scenes;
 
 [Guid("eb863321-07e8-41d3-ae6e-29d9abacfa66")]
 public class VJRepetitionTunnel : Instance<VJRepetitionTunnel>

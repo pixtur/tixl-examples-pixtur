@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.vj;
+namespace Examples.ByPixtur.vj;
 
 [Guid("3664007f-9105-40b7-ba58-1466e4f6edbd")]
 public class Deadline2021 : Instance<Deadline2021>

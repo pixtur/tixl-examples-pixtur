@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.avjam24.scene;
+namespace Examples.ByPixtur.avjam24.scene;
 
 [Guid("669ecc91-d4fa-4f11-8cdd-f9533e6b8b4b")]
 public class _AVColorRings : Instance<_AVColorRings>

@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.scenes;
+namespace Examples.ByPixtur.scenes;
 
 [Guid("60b237ce-5096-4aa5-bc56-76ae8d8016cd")]
 public class VJLineChurches : Instance<VJLineChurches>

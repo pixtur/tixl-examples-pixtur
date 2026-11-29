@@ -6,7 +6,7 @@
   "SymbolChildUis": [
     {
       "ChildId": "03095e1e-74f2-45de-81fb-ac980b53e005",
-      "SymbolName": "pixtur.DemosByStill.ashborn.Demo_Ashborn",
+      "SymbolName": "Examples.DemosByStill.ashborn.Demo_Ashborn",
       "SectionId": "bb466ff5-e164-41cb-85ac-29669ef73762",
       "Position": {
         "X": 408.6937,
@@ -15,7 +15,7 @@
     },
     {
       "ChildId": "14f6c3c0-11f3-4503-8f8b-d98fdb88d752",
-      "SymbolName": "pixtur.DemosByStill.fc2_liquid.FC2_Liquids",
+      "SymbolName": "Examples.DemosByStill.fc2_liquid.FC2_Liquids",
       "SectionId": "8f7efb9a-8182-4e85-b848-6084f9dbf33a",
       "Position": {
         "X": -163.80334,
@@ -24,7 +24,7 @@
     },
     {
       "ChildId": "33b92c84-a296-40c7-ba29-55e22e3c0888",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.WorksForEverybody",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.WorksForEverybody",
       "SectionId": "c3651f58-5840-4b8e-91fb-63122efa3884",
       "Position": {
         "X": 121.30139,
@@ -33,7 +33,7 @@
     },
     {
       "ChildId": "4c069967-b50e-487b-8ac8-58ee0ded9c85",
-      "SymbolName": "pixtur.DemosByStill.desatyr.Desatyr",
+      "SymbolName": "Examples.DemosByStill.desatyr.Desatyr",
       "SectionId": "c3651f58-5840-4b8e-91fb-63122efa3884",
       "Position": {
         "X": 121.30139,
@@ -42,7 +42,7 @@
     },
     {
       "ChildId": "5c30039a-0739-4d10-bc57-13886d6e2a40",
-      "SymbolName": "pixtur.DemosByStill.pulsarium.Pulsarium",
+      "SymbolName": "Examples.DemosByStill.pulsarium.Pulsarium",
       "SectionId": "bc96362e-1593-4e7c-a660-6ef5a485e5b7",
       "Position": {
         "X": -532.7525,
@@ -51,7 +51,7 @@
     },
     {
       "ChildId": "8f13b305-c195-4192-854e-b1b9de995cbe",
-      "SymbolName": "pixtur.DemosByStill.fc3_lazers.FC3_Lazers",
+      "SymbolName": "Examples.DemosByStill.fc3_lazers.FC3_Lazers",
       "SectionId": "bc96362e-1593-4e7c-a660-6ef5a485e5b7",
       "Position": {
         "X": -532.7525,
@@ -60,7 +60,7 @@
     },
     {
       "ChildId": "cc3c42f3-0405-442f-851c-86b4f1240e20",
-      "SymbolName": "pixtur.DemosByStill.dulcimer.DulcimerMain",
+      "SymbolName": "Examples.DemosByStill.dulcimer.DulcimerMain",
       "SectionId": "bc96362e-1593-4e7c-a660-6ef5a485e5b7",
       "Position": {
         "X": -532.7525,
@@ -69,7 +69,7 @@
     },
     {
       "ChildId": "cef717c5-fff2-4be2-8324-8dbdb729a6ef",
-      "SymbolName": "pixtur.DemosByStill.cupid.CupidDemo",
+      "SymbolName": "Examples.DemosByStill.cupid.CupidDemo",
       "SectionId": "8f7efb9a-8182-4e85-b848-6084f9dbf33a",
       "Position": {
         "X": -163.80334,

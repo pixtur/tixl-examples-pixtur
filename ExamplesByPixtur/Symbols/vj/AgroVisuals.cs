@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.vj;
+namespace Examples.ByPixtur.vj;
 
 [Guid("3ec672b7-f794-49a8-a5e1-e04c927f2ac5")]
 public class AgroVisuals : Instance<AgroVisuals>

@@ -1,6 +1,6 @@
 using System.Net.Http.Headers;
 
-namespace pixtur.DemosByStill.elements;
+namespace Examples.DemosByStill.elements;
 
 [Guid("5cc6cc51-75ab-474d-b0b8-aaa03ea77326")]
 internal sealed class _WFEGetSupabasee : Instance<_WFEGetSupabasee>

@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.vj;
+namespace Examples.ByPixtur.vj;
 
 [Guid("6c39dca3-8d0c-477f-923b-30f52f2b4efa")]
 public class LineCondomExperiment : Instance<LineCondomExperiment>

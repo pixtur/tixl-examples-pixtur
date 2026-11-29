@@ -241,7 +241,7 @@
     },
     {
       "ChildId": "12a3d4d0-1d15-4ea0-b407-a84b75463e0b",
-      "SymbolName": "pixtur.DemosByStill.fx._OldTvGlitch",
+      "SymbolName": "Examples.DemosByStill.fx._OldTvGlitch",
       "SectionId": "c38c40f2-a942-4423-ab4a-4375cc2a78f7",
       "Position": {
         "X": -2635.76,
@@ -1151,7 +1151,7 @@
     },
     {
       "ChildId": "5560e0f3-3b49-411f-ab67-4d1501d046f8",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.DoyleSpiralPoints",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.DoyleSpiralPoints",
       "SectionId": "df7e28de-e132-4a8c-9a98-3628f05bdbbf",
       "Position": {
         "X": -2987.06,
@@ -1610,7 +1610,7 @@
     },
     {
       "ChildId": "71bbe24a-bc65-4476-b11b-cbf5ab38ed9e",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "df7e28de-e132-4a8c-9a98-3628f05bdbbf",
       "Position": {
         "X": -3524.295,
@@ -2079,7 +2079,7 @@
     },
     {
       "ChildId": "90519958-eb58-4d6d-886c-7d4ebb7d94f6",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.WFE_RoughtCut",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.WFE_RoughtCut",
       "Style": "Resizable",
       "Size": {
         "X": 900.93805,
@@ -2425,7 +2425,7 @@
     },
     {
       "ChildId": "a3cb6f4f-db50-406c-bfb9-f59fa917beed",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.DoyleSpiralPoints",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.DoyleSpiralPoints",
       "SectionId": "619b6d43-94ec-4063-8c39-74691d6aa675",
       "Position": {
         "X": 2951.232,
@@ -2912,7 +2912,7 @@
     },
     {
       "ChildId": "c2108841-38ae-4c1d-9da9-f3f6047e85db",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.DoyleSpiralPoints",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.DoyleSpiralPoints",
       "SectionId": "eb66908b-cb7a-4b76-8bed-8f22ca28ab34",
       "Position": {
         "X": 264.39966,
@@ -3119,7 +3119,7 @@
     },
     {
       "ChildId": "d1922aa3-7925-485b-8ade-92121c70c1ca",
-      "SymbolName": "pixtur.DemosByStill.scenes.TVIntroScene",
+      "SymbolName": "Examples.DemosByStill.scenes.TVIntroScene",
       "Position": {
         "X": 6109.3315,
         "Y": 3007.9084

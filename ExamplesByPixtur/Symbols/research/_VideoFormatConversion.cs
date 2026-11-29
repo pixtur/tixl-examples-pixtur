@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.research;
+namespace Examples.ByPixtur.research;
 
 [Guid("7845ec24-e249-4c6a-84e3-63422ede1a1d")]
 public class _VideoFormatConversion : Instance<_VideoFormatConversion>

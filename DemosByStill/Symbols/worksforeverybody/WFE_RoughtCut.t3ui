@@ -129,7 +129,7 @@
     },
     {
       "ChildId": "3dc4e0bd-ed39-480e-aa21-b4dd6062d489",
-      "SymbolName": "pixtur.DemosByStill.scenes._WFE_MainPart1_Backup1",
+      "SymbolName": "Examples.DemosByStill.scenes._WFE_MainPart1_Backup1",
       "SectionId": "d501ac90-093c-431c-8fa0-3e30609dab89",
       "Position": {
         "X": 3555.438,
@@ -155,7 +155,7 @@
     },
     {
       "ChildId": "44c1d69b-38b7-4a1a-995a-e8ed2a5ac204",
-      "SymbolName": "pixtur.DemosByStill.elements._CreditOverlay",
+      "SymbolName": "Examples.DemosByStill.elements._CreditOverlay",
       "SectionId": "fbf1dfa3-8f38-4b7f-88c7-6c65bab61280",
       "Position": {
         "X": 5103.9834,
@@ -164,7 +164,7 @@
     },
     {
       "ChildId": "48df8b97-809e-4a2f-a717-f749da18408b",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody._WFE_MainPart2_",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody._WFE_MainPart2_",
       "SectionId": "d501ac90-093c-431c-8fa0-3e30609dab89",
       "Position": {
         "X": 3846.3406,
@@ -182,7 +182,7 @@
     },
     {
       "ChildId": "519c8c86-91b7-49c8-aa48-e13babe13493",
-      "SymbolName": "pixtur.DemosByStill.elements._DoubleArrowLinePoint",
+      "SymbolName": "Examples.DemosByStill.elements._DoubleArrowLinePoint",
       "SectionId": "8e876be0-3fa2-4aa9-ad76-b9bd90d858bf",
       "Position": {
         "X": 3623.6792,
@@ -272,7 +272,7 @@
     },
     {
       "ChildId": "7132a5f4-1ee7-4c39-902f-8847d40c144d",
-      "SymbolName": "pixtur.DemosByStill.scenes._WFE_MainPart1",
+      "SymbolName": "Examples.DemosByStill.scenes._WFE_MainPart1",
       "SectionId": "d501ac90-093c-431c-8fa0-3e30609dab89",
       "Position": {
         "X": 3833.4207,
@@ -308,7 +308,7 @@
     },
     {
       "ChildId": "80955cae-53a5-4af4-96b4-cd1e9935ebd8",
-      "SymbolName": "pixtur.DemosByStill.elements._ParamBlendingOverlay",
+      "SymbolName": "Examples.DemosByStill.elements._ParamBlendingOverlay",
       "SectionId": "fbf1dfa3-8f38-4b7f-88c7-6c65bab61280",
       "Position": {
         "X": 5100.8657,
@@ -326,7 +326,7 @@
     },
     {
       "ChildId": "941b4672-1770-4f67-a039-fd8fc3a8a385",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody._WFE_MainPart2_backup1",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody._WFE_MainPart2_backup1",
       "SectionId": "d501ac90-093c-431c-8fa0-3e30609dab89",
       "Position": {
         "X": 3525.6814,
@@ -335,7 +335,7 @@
     },
     {
       "ChildId": "96c10fd3-8149-4545-a937-b1e349ab1f9f",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody._WFEGameUi",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody._WFEGameUi",
       "SectionId": "fbf1dfa3-8f38-4b7f-88c7-6c65bab61280",
       "Position": {
         "X": 5103.9834,
@@ -378,7 +378,7 @@
     },
     {
       "ChildId": "acd07c60-a765-4c36-b068-18c76109381d",
-      "SymbolName": "pixtur.DemosByStill.scenes.TVIntroSceneSetup",
+      "SymbolName": "Examples.DemosByStill.scenes.TVIntroSceneSetup",
       "Position": {
         "X": 6220.074,
         "Y": -448.72296
@@ -386,7 +386,7 @@
     },
     {
       "ChildId": "b64ae2fe-8c4f-4ed2-8709-18fe2073e087",
-      "SymbolName": "pixtur.DemosByStill.scenes._WFE_IntroPart",
+      "SymbolName": "Examples.DemosByStill.scenes._WFE_IntroPart",
       "Position": {
         "X": 5333.0107,
         "Y": -516.5646
@@ -430,7 +430,7 @@
     },
     {
       "ChildId": "c5b4f7c8-5f71-450f-8cac-e61bb991db9a",
-      "SymbolName": "pixtur.DemosByStill.scenes._WfeFinalPart",
+      "SymbolName": "Examples.DemosByStill.scenes._WfeFinalPart",
       "Position": {
         "X": 5333.0107,
         "Y": -406.56458
@@ -489,7 +489,7 @@
     },
     {
       "ChildId": "f6741975-2f1b-4bc2-83fe-3f07930f2b51",
-      "SymbolName": "pixtur.DemosByStill.elements._DoubleArrowLinePoint",
+      "SymbolName": "Examples.DemosByStill.elements._DoubleArrowLinePoint",
       "SectionId": "8e876be0-3fa2-4aa9-ad76-b9bd90d858bf",
       "Position": {
         "X": 3773.6797,

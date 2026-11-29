@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.research;
+namespace Examples.ByPixtur.research;
 
 [Guid("0fc6dc9f-713f-4f59-922b-3224454704c5")]
 public class DrawShadowResearch : Instance<DrawShadowResearch>

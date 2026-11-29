@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.vj;
+namespace Examples.ByPixtur.vj;
 
 [Guid("8f1bc36a-0206-4c35-900d-ced5dd30481b")]
 public class VJDeadlineAnimals : Instance<VJDeadlineAnimals>

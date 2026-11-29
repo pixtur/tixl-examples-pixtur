@@ -696,7 +696,7 @@
         {
           "Id": "895dab2c-e3be-4e73-9c96-0f6101cea113"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:there/linedrawings/intro-logo-with-title.obj"
+          "Value": "Examples.DemosByStill:there/linedrawings/intro-logo-with-title.obj"
         },
         {
           "Id": "dcacd412-1885-4a10-b073-54192f074ae8"/*Mode*/,
@@ -972,7 +972,7 @@
     {
       "Id": "77f954a9-41b0-414f-a529-04ba3e1f9e5e"/*AscendingTogether*/,
       "SymbolId": "44d744da-cf4e-43e5-853a-126cfed6c865",
-      "SymbolName": "pixtur.DemosByStill.there.AscendingTogether",
+      "SymbolName": "Examples.DemosByStill.there.AscendingTogether",
       "InputValues": [],
       "Outputs": [
         {
@@ -1232,7 +1232,7 @@
     {
       "Id": "9740f9da-2194-4094-a953-714ddc3a1e47"/*PartialPhysarum2*/,
       "SymbolId": "0998c5a8-8771-4161-801d-e14507c2e89c",
-      "SymbolName": "pixtur.DemosByStill.research.PartialPhysarum2",
+      "SymbolName": "Examples.DemosByStill.research.PartialPhysarum2",
       "InputValues": [],
       "Outputs": [
         {
@@ -1307,7 +1307,7 @@
         {
           "Id": "ef2a461d-c66d-44d8-8b0e-e48a57ec991f"/*FilePath*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:there/svgs/intro-mournings/col-03.svg"
+          "Value": "Examples.DemosByStill:there/svgs/intro-mournings/col-03.svg"
         }
       ],
       "Outputs": []
@@ -1411,7 +1411,7 @@
         {
           "Id": "895dab2c-e3be-4e73-9c96-0f6101cea113"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:there/linedrawings/intro-logo-marion.obj"
+          "Value": "Examples.DemosByStill:there/linedrawings/intro-logo-marion.obj"
         },
         {
           "Id": "dcacd412-1885-4a10-b073-54192f074ae8"/*Mode*/,
@@ -1472,7 +1472,7 @@
     {
       "Id": "b6be6764-bdd9-481a-adef-b597e68d9c5a"/*WispsParticles*/,
       "SymbolId": "f56a981c-2080-4617-b9f1-d7a625a44b57",
-      "SymbolName": "pixtur.DemosByStill.there.scenes.WispsParticles",
+      "SymbolName": "Examples.DemosByStill.there.scenes.WispsParticles",
       "InputValues": [],
       "Outputs": [
         {
@@ -1498,7 +1498,7 @@
     {
       "Id": "b9c2bedb-94fd-46fc-9ef3-c5b6c1f057cc"/*IntoTheWhiteScene*/,
       "SymbolId": "6231f780-c66f-452d-ba1c-4b5e21efc97d",
-      "SymbolName": "pixtur.DemosByStill.there.scenes.IntoTheWhiteScene",
+      "SymbolName": "Examples.DemosByStill.there.scenes.IntoTheWhiteScene",
       "InputValues": [],
       "Outputs": [
         {
@@ -1534,7 +1534,7 @@
         {
           "Id": "ef2a461d-c66d-44d8-8b0e-e48a57ec991f"/*FilePath*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:there/svgs/intro-mournings/col-03.svg"
+          "Value": "Examples.DemosByStill:there/svgs/intro-mournings/col-03.svg"
         }
       ],
       "Outputs": []
@@ -1542,7 +1542,7 @@
     {
       "Id": "bde3fe01-8e67-4456-999c-2df34eca9bd4"/*PartialCredits*/,
       "SymbolId": "ec9d9b04-9f86-49f9-9463-f5ba04e4ee00",
-      "SymbolName": "pixtur.DemosByStill.there.scenes.PartialCredits",
+      "SymbolName": "Examples.DemosByStill.there.scenes.PartialCredits",
       "InputValues": [],
       "Outputs": [
         {
@@ -1578,7 +1578,7 @@
         {
           "Id": "625951af-5f99-4171-b5b0-c97413121f56"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:there/soundtrack/partial.mp3"
+          "Value": "Examples.DemosByStill:there/soundtrack/partial.mp3"
         },
         {
           "Id": "8f2e6b10-4c5d-4e8f-9a1b-2c3d4e5f6a70"/*Display*/,
@@ -1828,7 +1828,7 @@
         {
           "Id": "ef2a461d-c66d-44d8-8b0e-e48a57ec991f"/*FilePath*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:there/svgs/intro-mournings/col-02b.svg"
+          "Value": "Examples.DemosByStill:there/svgs/intro-mournings/col-02b.svg"
         }
       ],
       "Outputs": []
@@ -2061,7 +2061,7 @@
         {
           "Id": "ef2a461d-c66d-44d8-8b0e-e48a57ec991f"/*FilePath*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:there/svgs/intro-mournings/col-04.svg"
+          "Value": "Examples.DemosByStill:there/svgs/intro-mournings/col-04.svg"
         }
       ],
       "Outputs": []

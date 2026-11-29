@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.avjam24.scene;
+namespace Examples.ByPixtur.avjam24.scene;
 
 [Guid("19371378-a831-474f-88c6-690a41e0947a")]
 public class _PointingFingers : Instance<_PointingFingers>

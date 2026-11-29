@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.vj;
+namespace Examples.ByPixtur.vj;
 
 [Guid("ff6d6856-c287-4f2c-9a9e-7dda8b4c2921")]
 public class SyncedNestBalls : Instance<SyncedNestBalls>

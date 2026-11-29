@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.lennies;
+namespace Examples.ByPixtur.lennies;
 
 [Guid("758e28e9-e149-4a41-be5a-dcaad705345c")]
 public class LenniesBreakcore : Instance<LenniesBreakcore>

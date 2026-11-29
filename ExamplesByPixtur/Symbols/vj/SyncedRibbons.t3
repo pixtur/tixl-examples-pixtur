@@ -739,7 +739,7 @@
     {
       "Id": "caed5280-42f3-4b0e-a909-285ef965c2c8"/*SyncedRandomScroller*/,
       "SymbolId": "aaf19aea-06f6-4c5b-8765-9910f8ed7ad0",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.SyncedRandomScroller",
+      "SymbolName": "Examples.ByPixtur.vj.SyncedRandomScroller",
       "InputValues": [],
       "Outputs": []
     },

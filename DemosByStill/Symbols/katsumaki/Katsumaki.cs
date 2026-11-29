@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.katsumaki;
+namespace Examples.DemosByStill.katsumaki;
 
 [Guid("bfa5b00c-e1f3-4b15-8fec-859156facfce")]
 internal sealed class Katsumaki : Instance<Katsumaki>

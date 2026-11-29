@@ -307,7 +307,7 @@
     },
     {
       "ChildId": "8768e72d-7def-4b73-9881-04d0abfc66b7",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.SetVJVariables",
+      "SymbolName": "Examples.ByPixtur.vj.SetVJVariables",
       "Position": {
         "X": 3082.8188,
         "Y": 174.68225

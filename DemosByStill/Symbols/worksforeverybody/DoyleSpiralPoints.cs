@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.worksforeverybody;
+namespace Examples.DemosByStill.worksforeverybody;
 
 [Guid("4895a804-84df-4642-a2d3-db34a268d887")]
 internal sealed class DoyleSpiralPoints : Instance<DoyleSpiralPoints>

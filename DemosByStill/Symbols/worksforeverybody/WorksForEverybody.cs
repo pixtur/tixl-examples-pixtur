@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.worksforeverybody;
+namespace Examples.DemosByStill.worksforeverybody;
 
 [Guid("00485ce8-d342-4c97-aac3-1af8a7f03897")]
 internal sealed class WorksForEverybody : Instance<WorksForEverybody>

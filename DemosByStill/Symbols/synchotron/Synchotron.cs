@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.synchotron;
+namespace Examples.DemosByStill.synchotron;
 
 [Guid("02625eeb-7f7d-4c48-af5b-13d9a2079b3b")]
 internal sealed class Synchotron : Instance<Synchotron>

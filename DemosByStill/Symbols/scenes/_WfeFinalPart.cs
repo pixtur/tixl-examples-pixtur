@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.scenes;
+namespace Examples.DemosByStill.scenes;
 
 [Guid("1026538b-f021-43f0-b6bd-dda89c57de94")]
 internal sealed class _WfeFinalPart : Instance<_WfeFinalPart>

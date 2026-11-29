@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill{
+namespace Examples.DemosByStill{
     [Guid("cf9a082f-490c-4b59-8a9a-eee161420d06")]
     internal sealed class DemoProjectTests : Instance<DemoProjectTests>
     {

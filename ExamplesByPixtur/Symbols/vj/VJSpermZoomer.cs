@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.vj;
+namespace Examples.ByPixtur.vj;
 
 [Guid("a9bd30b1-8b58-4b88-8c8e-5f14b425edec")]
 public class VJSpermZoomer : Instance<VJSpermZoomer>

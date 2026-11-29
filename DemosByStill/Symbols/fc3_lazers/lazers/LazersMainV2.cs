@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.fc3_lazers.lazers;
+namespace Examples.DemosByStill.fc3_lazers.lazers;
 
 [Guid("275b0dfd-be60-40f8-9e0f-5d1ebe0fe4b4")]
 public class LazersMainV2 : Instance<LazersMainV2>

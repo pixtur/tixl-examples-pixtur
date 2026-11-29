@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.vj;
+namespace Examples.ByPixtur.vj;
 
 [Guid("70e3725d-42d9-450a-8068-58ef244d0e09")]
 public class Vj_AbstractCubes : Instance<Vj_AbstractCubes>

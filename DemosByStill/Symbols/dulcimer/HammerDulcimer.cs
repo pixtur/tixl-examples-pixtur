@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.dulcimer;
+namespace Examples.DemosByStill.dulcimer;
 
 [Guid("d1432885-5d16-49ec-afb9-845d0f3efcb8")]
  internal sealed class HammerDulcimer : Instance<HammerDulcimer>

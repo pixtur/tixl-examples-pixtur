@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.worksforeverybody;
+namespace Examples.DemosByStill.worksforeverybody;
 
 [Guid("957961ad-797c-48ac-b9d6-7f2fa2ce17eb")]
 internal sealed class ParamBlender : Instance<ParamBlender>

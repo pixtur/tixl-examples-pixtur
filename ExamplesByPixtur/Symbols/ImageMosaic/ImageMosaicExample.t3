@@ -222,7 +222,7 @@
     {
       "Id": "41c17716-6eb6-47d3-ba89-bc09cb4b2f9e"/*DrawImageMosaic*/,
       "SymbolId": "816eda66-79c3-430c-9f03-d51b93b17987",
-      "SymbolName": "Examples.Community.pixtur.examples.ImageMosaic.DrawImageMosaic",
+      "SymbolName": "Examples.ByPixtur.examples.ImageMosaic.DrawImageMosaic",
       "InputValues": [
         {
           "Id": "0a8188a1-6a5f-44bf-92dc-ada83c1df1da"/*Size*/,

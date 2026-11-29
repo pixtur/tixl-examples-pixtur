@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.scenes;
+namespace Examples.ByPixtur.scenes;
 
 [Guid("78024fb9-4c07-400d-a919-8e1488dc37c5")]
 public class VJSkullScene : Instance<VJSkullScene>

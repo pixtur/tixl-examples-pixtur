@@ -353,7 +353,7 @@
     },
     {
       "ChildId": "130390f0-27c7-41b7-b27f-e3cda3fef0c8",
-      "SymbolName": "pixtur.DemosByStill.ashborn.sdfScenes.sdfScenes.SdfTower1",
+      "SymbolName": "Examples.DemosByStill.ashborn.sdfScenes.sdfScenes.SdfTower1",
       "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
       "Position": {
         "X": 2096.93,
@@ -4336,7 +4336,7 @@
     },
     {
       "ChildId": "fdb6eb8c-8b0c-4423-a2ed-b0d9c4163675",
-      "SymbolName": "pixtur.DemosByStill.ashborn.sdfScenes.sdfScenes.ab_Mountains1",
+      "SymbolName": "Examples.DemosByStill.ashborn.sdfScenes.sdfScenes.ab_Mountains1",
       "SectionId": "cefe92db-8171-41dd-830a-3d2c02fc4f9c",
       "Position": {
         "X": 2096.93,

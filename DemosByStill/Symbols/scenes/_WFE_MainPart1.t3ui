@@ -36,7 +36,7 @@
     },
     {
       "ChildId": "013ceaa8-799a-45f3-a9fb-4b6ad1a8db08",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "825f705c-5d4d-4100-baff-da76d5e6c9e9",
       "Position": {
         "X": 3207.7383,
@@ -116,7 +116,7 @@
     },
     {
       "ChildId": "06337a16-5a52-4489-a71d-64ce95b3d776",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "02ab505c-288e-45ef-be75-127d46ed3685",
       "Position": {
         "X": 3507.7913,
@@ -418,7 +418,7 @@
     },
     {
       "ChildId": "153b3e8e-ed73-486e-84ac-637cb99d0182",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "d5b4725b-84e9-47f0-8fb5-16b63849e039",
       "Position": {
         "X": 3836.487,
@@ -436,7 +436,7 @@
     },
     {
       "ChildId": "15c3c5b6-4194-41c1-863a-13d6198b98bb",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "d5b4725b-84e9-47f0-8fb5-16b63849e039",
       "Position": {
         "X": 3875.3215,
@@ -544,7 +544,7 @@
     },
     {
       "ChildId": "1c2d073d-6cf6-428b-a1e8-22cda40d2f83",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "db63b903-f8be-43ab-ac44-c64560044c45",
       "Position": {
         "X": 3070.6794,
@@ -784,7 +784,7 @@
     },
     {
       "ChildId": "2cc907dc-7c3c-45f3-8508-3cb66c09fb8c",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "d5b4725b-84e9-47f0-8fb5-16b63849e039",
       "Position": {
         "X": 3726.209,
@@ -838,7 +838,7 @@
     },
     {
       "ChildId": "2f0caa44-fa3d-4d77-9f56-030e98247af9",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "8373b1d3-7e46-409b-a940-3a3f5119f56c",
       "Position": {
         "X": 3102.561,
@@ -1604,7 +1604,7 @@
     },
     {
       "ChildId": "6597fb91-0ae9-4f39-a786-b65e6405a484",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "8373b1d3-7e46-409b-a940-3a3f5119f56c",
       "Position": {
         "X": 4620.3643,
@@ -1762,7 +1762,7 @@
     },
     {
       "ChildId": "6e16e7e5-0976-4abd-ae2d-ede72a895821",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "09068e97-04b1-4da5-b554-5227d560e545",
       "Position": {
         "X": 3015.979,
@@ -1958,7 +1958,7 @@
     },
     {
       "ChildId": "78f194fb-2783-4b7f-8c11-7ac0caa50962",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "6d00ceeb-d968-44de-a4db-599d8fe72e14",
       "Position": {
         "X": 3839.095,
@@ -2312,7 +2312,7 @@
     },
     {
       "ChildId": "8a1c97ea-7fdd-44c5-bdce-74dda7f528d1",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "cb033259-b0c3-42a4-81a4-6f8ed4505185",
       "Position": {
         "X": 3877.7073,
@@ -2768,7 +2768,7 @@
     },
     {
       "ChildId": "a2d83699-c693-492c-953d-3edf355ba46e",
-      "SymbolName": "pixtur.DemosByStill.fx.CafeWallPattern",
+      "SymbolName": "Examples.DemosByStill.fx.CafeWallPattern",
       "SectionId": "9796f818-3b14-4834-93d1-777d64527c9c",
       "Position": {
         "X": 3192.1494,
@@ -3066,7 +3066,7 @@
     },
     {
       "ChildId": "be37a3e7-63bb-49a8-a0b0-eefc356aeca7",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "f2bc7654-dd49-49c5-999f-6d7b0593a262",
       "Position": {
         "X": 3561.7168,
@@ -3470,7 +3470,7 @@
     },
     {
       "ChildId": "dba12e80-713c-4575-b4d6-99e25e763bea",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "9796f818-3b14-4834-93d1-777d64527c9c",
       "Position": {
         "X": 3042.0469,
@@ -3847,7 +3847,7 @@
     },
     {
       "ChildId": "f10ded8a-111e-49ab-840d-9c229222d412",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "eca4b309-5922-438a-a7f6-22b39d2c6e9b",
       "Position": {
         "X": 3167.6655,
@@ -3945,7 +3945,7 @@
     },
     {
       "ChildId": "f697663a-3ee9-4073-b79a-04bf9707072c",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "542e5641-fb42-4996-b6ba-772ae9fa52f8",
       "Position": {
         "X": 3898.9084,
@@ -4034,7 +4034,7 @@
     },
     {
       "ChildId": "fb1f6298-d5b3-4119-aef8-a6f4b7981eda",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "22da426f-c097-45b7-972c-bb88e6206440",
       "Position": {
         "X": 4492.134,

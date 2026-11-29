@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.elements;
+namespace Examples.DemosByStill.elements;
 
 [Guid("cea732a4-c4c2-40df-a0ff-f209125e7c99")]
 internal sealed class _CreditOverlay : Instance<_CreditOverlay>

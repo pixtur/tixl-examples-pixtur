@@ -19,7 +19,7 @@
     {
       "Id": "49676bbc-9566-479e-87ff-68741dedf878"/*_VideoFormatConversion*/,
       "SymbolId": "7845ec24-e249-4c6a-84e3-63422ede1a1d",
-      "SymbolName": "Examples.Community.pixtur.research._VideoFormatConversion",
+      "SymbolName": "Examples.ByPixtur.research._VideoFormatConversion",
       "InputValues": [
         {
           "Id": "b0c4ceaa-5101-42c6-bf71-230a01918916"/*Format*/,

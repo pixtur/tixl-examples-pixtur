@@ -159,7 +159,7 @@
     },
     {
       "ChildId": "0f1aea75-f997-4858-b51d-4840ba690f62",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "5496e4be-29e2-42f4-8d0a-d74df1eda6e5",
       "Position": {
         "X": -2230.7664,
@@ -392,7 +392,7 @@
     },
     {
       "ChildId": "22d3d28c-01d5-4096-a31e-7f09511573b9",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "03e8c9f0-f441-447b-91a2-bb4788b87ee1",
       "Position": {
         "X": -2263.3367,
@@ -598,7 +598,7 @@
     },
     {
       "ChildId": "30d093bf-5af8-4346-9f0f-eca718021781",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "dea3756a-ed14-4f1a-b7ec-fffd8f7549ca",
       "Position": {
         "X": -2874.9365,
@@ -1100,7 +1100,7 @@
     },
     {
       "ChildId": "5ba88b3e-8a74-4796-b600-545c06df378d",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "b4a5885f-74f9-4c69-88cd-84620fce2804",
       "Position": {
         "X": -2393.525,
@@ -1208,7 +1208,7 @@
     },
     {
       "ChildId": "697f39bc-58d6-4305-9011-9fc44e3d4cbc",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "816d2346-3222-44cb-948a-638bffcea62b",
       "Position": {
         "X": -2448.0193,
@@ -1954,7 +1954,7 @@
     },
     {
       "ChildId": "9e3111b0-4665-4af5-8d46-a8dbcea817f9",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "9f76e471-f6b6-4a8b-9629-60257054fe93",
       "Position": {
         "X": -2605.06,
@@ -2269,7 +2269,7 @@
     },
     {
       "ChildId": "bb880053-818c-47ed-b00b-03528e4ed308",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "SectionId": "63c43ffa-a398-416d-823b-0010c69be12b",
       "Position": {
         "X": -2516.7002,

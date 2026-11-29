@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.pulsarium;
+namespace Examples.DemosByStill.pulsarium;
 
 [Guid("198321f6-3aa4-42ad-a34f-b39e02fe314b")]
 public class Pulsarium : Instance<Pulsarium>

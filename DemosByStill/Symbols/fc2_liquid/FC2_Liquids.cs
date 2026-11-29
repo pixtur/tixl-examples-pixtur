@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.fc2_liquid;
+namespace Examples.DemosByStill.fc2_liquid;
 
 [Guid("20a10411-8a39-4ca3-85db-8f34537f66b8")]
 public class FC2_Liquids :Instance<FC2_Liquids>{

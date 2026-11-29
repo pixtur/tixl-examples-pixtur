@@ -59,7 +59,7 @@
     },
     {
       "ChildId": "3a5e9b99-363d-466d-9b51-a0cad7884e3d",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody._WFEGameState",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody._WFEGameState",
       "Position": {
         "X": 162.56267,
         "Y": 111.53912
@@ -99,7 +99,7 @@
     },
     {
       "ChildId": "9038c415-d933-4114-aaf0-5edc72e7957d",
-      "SymbolName": "pixtur.DemosByStill.fx.WFESaveScore",
+      "SymbolName": "Examples.DemosByStill.fx.WFESaveScore",
       "Position": {
         "X": 702.8311,
         "Y": 402.5283

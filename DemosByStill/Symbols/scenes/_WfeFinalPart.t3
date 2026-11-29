@@ -69,7 +69,7 @@
     {
       "Id": "02315d34-b915-405d-ac15-89fa649e2128"/*_ColorCycleMotion2*/,
       "SymbolId": "7b18587a-e75a-47c0-88de-c92ac6442c4c",
-      "SymbolName": "pixtur.DemosByStill.fx._ColorCycleMotion2",
+      "SymbolName": "Examples.DemosByStill.fx._ColorCycleMotion2",
       "InputValues": [
         {
           "Id": "1d0bee55-4745-4499-b837-ee410e1a1b47"/*FakeTranslate*/,
@@ -135,7 +135,7 @@
     {
       "Id": "02e16cef-0b8f-4368-b426-be5e35656aca"/*_ColorCycleMotion2*/,
       "SymbolId": "7b18587a-e75a-47c0-88de-c92ac6442c4c",
-      "SymbolName": "pixtur.DemosByStill.fx._ColorCycleMotion2",
+      "SymbolName": "Examples.DemosByStill.fx._ColorCycleMotion2",
       "InputValues": [
         {
           "Id": "2b794031-698c-461c-9bbc-23125ef475a0"/*TimeOverride*/,
@@ -397,7 +397,7 @@
         {
           "Id": "ca8724d8-a362-4af4-bdf8-a80a1b0ef72e"/*FolderWithImages*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/images/sketches/"
+          "Value": "Examples.DemosByStill:worksforeverybody/images/sketches/"
         }
       ],
       "Outputs": []
@@ -549,7 +549,7 @@
         {
           "Id": "7d576017-89bd-4813-bc9b-70214efe6a27"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/geometry/2nd-reality/ship.obj"
+          "Value": "Examples.DemosByStill:worksforeverybody/geometry/2nd-reality/ship.obj"
         }
       ],
       "Outputs": []
@@ -707,7 +707,7 @@
         {
           "Id": "ef2a461d-c66d-44d8-8b0e-e48a57ec991f"/*FilePath*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/svg/ceci.svg"
+          "Value": "Examples.DemosByStill:worksforeverybody/svg/ceci.svg"
         }
       ],
       "Outputs": []
@@ -809,7 +809,7 @@
         {
           "Id": "895dab2c-e3be-4e73-9c96-0f6101cea113"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/geometry/2nd-reality/city-lines.obj"
+          "Value": "Examples.DemosByStill:worksforeverybody/geometry/2nd-reality/city-lines.obj"
         },
         {
           "Id": "dcacd412-1885-4a10-b073-54192f074ae8"/*Mode*/,
@@ -1400,7 +1400,7 @@
         {
           "Id": "ef2a461d-c66d-44d8-8b0e-e48a57ec991f"/*FilePath*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/svg/revision-logo-2b.svg"
+          "Value": "Examples.DemosByStill:worksforeverybody/svg/revision-logo-2b.svg"
         }
       ],
       "Outputs": []
@@ -1804,7 +1804,7 @@
     {
       "Id": "57d7ea19-56fc-449e-abcb-c59bef868f2a"/*_ColorCycleMotion2*/,
       "SymbolId": "7b18587a-e75a-47c0-88de-c92ac6442c4c",
-      "SymbolName": "pixtur.DemosByStill.fx._ColorCycleMotion2",
+      "SymbolName": "Examples.DemosByStill.fx._ColorCycleMotion2",
       "InputValues": [
         {
           "Id": "1d0bee55-4745-4499-b837-ee410e1a1b47"/*FakeTranslate*/,
@@ -1876,7 +1876,7 @@
     {
       "Id": "5a316f9f-7802-427e-96b3-0f29ad007e60"/*_DoubleArrowLinePoint*/,
       "SymbolId": "4aaa90f5-b9ea-4654-957d-dace5850c776",
-      "SymbolName": "pixtur.DemosByStill.elements._DoubleArrowLinePoint",
+      "SymbolName": "Examples.DemosByStill.elements._DoubleArrowLinePoint",
       "InputValues": [
         {
           "Id": "7acdfd60-0e3f-4866-ac37-bfd8efb34e5f"/*LineWidth*/,
@@ -2101,7 +2101,7 @@
         {
           "Id": "ca8724d8-a362-4af4-bdf8-a80a1b0ef72e"/*FolderWithImages*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/images/sketches/"
+          "Value": "Examples.DemosByStill:worksforeverybody/images/sketches/"
         }
       ],
       "Outputs": []
@@ -2414,7 +2414,7 @@
         {
           "Id": "ef2a461d-c66d-44d8-8b0e-e48a57ec991f"/*FilePath*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/svg/revision-logo-2d.svg"
+          "Value": "Examples.DemosByStill:worksforeverybody/svg/revision-logo-2d.svg"
         }
       ],
       "Outputs": []
@@ -3113,7 +3113,7 @@
     {
       "Id": "91527933-3b6d-4b45-808d-f6acbe6242a5"/*_DoubleArrowLinePoint*/,
       "SymbolId": "4aaa90f5-b9ea-4654-957d-dace5850c776",
-      "SymbolName": "pixtur.DemosByStill.elements._DoubleArrowLinePoint",
+      "SymbolName": "Examples.DemosByStill.elements._DoubleArrowLinePoint",
       "InputValues": [
         {
           "Id": "7acdfd60-0e3f-4866-ac37-bfd8efb34e5f"/*LineWidth*/,
@@ -3341,7 +3341,7 @@
     {
       "Id": "9d3504b7-a9bc-4874-9aa5-ecabb3023918"/*_ColorCycleMotion2*/,
       "SymbolId": "7b18587a-e75a-47c0-88de-c92ac6442c4c",
-      "SymbolName": "pixtur.DemosByStill.fx._ColorCycleMotion2",
+      "SymbolName": "Examples.DemosByStill.fx._ColorCycleMotion2",
       "InputValues": [
         {
           "Id": "1d0bee55-4745-4499-b837-ee410e1a1b47"/*FakeTranslate*/,
@@ -3784,7 +3784,7 @@
         {
           "Id": "895dab2c-e3be-4e73-9c96-0f6101cea113"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/geometry/2nd-reality/ship.obj"
+          "Value": "Examples.DemosByStill:worksforeverybody/geometry/2nd-reality/ship.obj"
         },
         {
           "Id": "dcacd412-1885-4a10-b073-54192f074ae8"/*Mode*/,
@@ -4367,7 +4367,7 @@
         {
           "Id": "ef2a461d-c66d-44d8-8b0e-e48a57ec991f"/*FilePath*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/svg/revision-logo-2a.svg"
+          "Value": "Examples.DemosByStill:worksforeverybody/svg/revision-logo-2a.svg"
         }
       ],
       "Outputs": []
@@ -4467,7 +4467,7 @@
     {
       "Id": "d6c09195-34b6-4ea6-a083-c08221effe88"/*ParamBlender*/,
       "SymbolId": "957961ad-797c-48ac-b9d6-7f2fa2ce17eb",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "InputValues": [
         {
           "Id": "46801ba5-4e1d-4148-aa91-fe2491822e26"/*B_ExploreRange*/,
@@ -4529,7 +4529,7 @@
         {
           "Id": "7d576017-89bd-4813-bc9b-70214efe6a27"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/geometry/2nd-reality/city-holdout.obj"
+          "Value": "Examples.DemosByStill:worksforeverybody/geometry/2nd-reality/city-holdout.obj"
         }
       ],
       "Outputs": []
@@ -4628,7 +4628,7 @@
         {
           "Id": "ef2a461d-c66d-44d8-8b0e-e48a57ec991f"/*FilePath*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/svg/revision-logo-2c.svg"
+          "Value": "Examples.DemosByStill:worksforeverybody/svg/revision-logo-2c.svg"
         }
       ],
       "Outputs": []
@@ -5051,7 +5051,7 @@
     {
       "Id": "f508e8d1-f774-4718-9103-9ee647050728"/*ParamBlender*/,
       "SymbolId": "957961ad-797c-48ac-b9d6-7f2fa2ce17eb",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "InputValues": [
         {
           "Id": "46801ba5-4e1d-4148-aa91-fe2491822e26"/*B_ExploreRange*/,
@@ -5102,7 +5102,7 @@
     {
       "Id": "f562390e-742c-4d11-aa35-a0ca759d5619"/*_ColorCycleMotion2*/,
       "SymbolId": "7b18587a-e75a-47c0-88de-c92ac6442c4c",
-      "SymbolName": "pixtur.DemosByStill.fx._ColorCycleMotion2",
+      "SymbolName": "Examples.DemosByStill.fx._ColorCycleMotion2",
       "InputValues": [
         {
           "Id": "2b794031-698c-461c-9bbc-23125ef475a0"/*TimeOverride*/,

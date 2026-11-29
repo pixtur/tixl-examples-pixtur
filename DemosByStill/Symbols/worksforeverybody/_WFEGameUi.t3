@@ -82,7 +82,7 @@
     {
       "Id": "3a5e9b99-363d-466d-9b51-a0cad7884e3d"/*_WFEGameState*/,
       "SymbolId": "1dfc9f6d-effa-407b-8f8d-5adf62504205",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody._WFEGameState",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody._WFEGameState",
       "InputValues": [
         {
           "Id": "163da70f-3aaa-4321-b575-dff9f5772b30"/*SceneIndex*/,
@@ -163,7 +163,7 @@
         {
           "Id": "76cc3811-4ae0-48b2-a119-890db5a4eeb2"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/icon/play.png"
+          "Value": "Examples.DemosByStill:worksforeverybody/icon/play.png"
         }
       ],
       "Outputs": []
@@ -171,7 +171,7 @@
     {
       "Id": "9038c415-d933-4114-aaf0-5edc72e7957d"/*WFESaveScore*/,
       "SymbolId": "40676c51-ecca-4bc3-bd4a-eeb80fc0b937",
-      "SymbolName": "pixtur.DemosByStill.fx.WFESaveScore",
+      "SymbolName": "Examples.DemosByStill.fx.WFESaveScore",
       "InputValues": [
         {
           "Id": "7bb45f86-c144-4cf0-a13f-9a60fe4d83cf"/*Score*/,

@@ -84,7 +84,7 @@
     },
     {
       "ChildId": "2fb50928-1bd0-4289-b483-e7fa197e2a23",
-      "SymbolName": "pixtur.DemosByStill.fc3_lazers._LenseFlareSetupFc3",
+      "SymbolName": "Examples.DemosByStill.fc3_lazers._LenseFlareSetupFc3",
       "Position": {
         "X": 643.7731,
         "Y": -403.8363

@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.helpers;
+namespace Examples.DemosByStill.helpers;
 
 [Guid("7b1093bb-33ec-4fa4-a102-9a28002b511c")]
 internal sealed class CreditText : Instance<CreditText>

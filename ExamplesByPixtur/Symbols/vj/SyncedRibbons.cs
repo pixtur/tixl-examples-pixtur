@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.vj;
+namespace Examples.ByPixtur.vj;
 
 [Guid("dda7898a-00c3-40c9-9fcd-020706969733")]
 public class SyncedRibbons : Instance<SyncedRibbons>

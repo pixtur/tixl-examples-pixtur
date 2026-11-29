@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.cupid;
+namespace Examples.DemosByStill.cupid;
 
 [Guid("442d40e3-7c00-4161-a606-79c2fe6c36c1")]
 internal sealed class CupidDemo : Instance<CupidDemo>

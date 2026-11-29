@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.vj;
+namespace Examples.ByPixtur.vj;
 
 [Guid("e14af8a3-8672-4348-af9e-735714c31c92")]
 public class SetVJVariables : Instance<SetVJVariables>

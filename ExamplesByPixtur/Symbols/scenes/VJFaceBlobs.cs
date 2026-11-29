@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.scenes;
+namespace Examples.ByPixtur.scenes;
 
 [Guid("8309d82d-7a78-45c7-8b00-b9d82c4b36a2")]
 public class VJFaceBlobs : Instance<VJFaceBlobs>

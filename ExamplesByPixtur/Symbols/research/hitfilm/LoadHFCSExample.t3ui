@@ -81,7 +81,7 @@
     },
     {
       "ChildId": "1d0cfd7f-ba38-4245-bc2a-92e235eb52ca",
-      "SymbolName": "Examples.Community.pixtur.research.hitform.LoadHFCS",
+      "SymbolName": "Examples.ByPixtur.research.hitform.LoadHFCS",
       "Position": {
         "X": 231.81534,
         "Y": 1011.9998

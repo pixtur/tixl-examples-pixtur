@@ -27,7 +27,7 @@
     {
       "Id": "043a823f-c4af-4c99-9eba-529fe00ce3e3"/*VJAcidCats*/,
       "SymbolId": "f6c3d1a2-909f-4671-9609-68fbc3143275",
-      "SymbolName": "pixtur.ExamplesByPixtur.scenes.VJAcidCats",
+      "SymbolName": "Examples.ByPixtur.scenes.VJAcidCats",
       "InputValues": [],
       "Outputs": []
     },
@@ -263,7 +263,7 @@
     {
       "Id": "111aa1d6-1531-4833-bd0d-ed7f8d1cf7cc"/*VJPhotoDrops*/,
       "SymbolId": "e443fb22-4186-4dd4-b455-1b6d76e666e9",
-      "SymbolName": "pixtur.ExamplesByPixtur.avjam24.scene.VJPhotoDrops",
+      "SymbolName": "Examples.ByPixtur.avjam24.scene.VJPhotoDrops",
       "InputValues": [],
       "Outputs": []
     },
@@ -571,7 +571,7 @@
         {
           "Id": "7d576017-89bd-4813-bc9b-70214efe6a27"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.ExamplesByPixtur:mesh/lazer-eyes.obj"
+          "Value": "Examples.ByPixtur:mesh/lazer-eyes.obj"
         },
         {
           "Id": "aa19e71d-329c-448b-901c-565bf8c0da4f"/*SortVertices*/,
@@ -735,7 +735,7 @@
     {
       "Id": "296f0c62-ff91-49e2-98a8-95624622b7d3"/*SetVJVariables*/,
       "SymbolId": "e14af8a3-8672-4348-af9e-735714c31c92",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.SetVJVariables",
+      "SymbolName": "Examples.ByPixtur.vj.SetVJVariables",
       "InputValues": [
         {
           "Id": "83188b7c-4bb7-4884-b6f0-d73fbf7debe1"/*MidiDevice*/,
@@ -1419,7 +1419,7 @@
     {
       "Id": "4b050fca-e8fa-4adb-a52b-8924e65cc352"/*SetVJVariables*/,
       "SymbolId": "e14af8a3-8672-4348-af9e-735714c31c92",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.SetVJVariables",
+      "SymbolName": "Examples.ByPixtur.vj.SetVJVariables",
       "InputValues": [],
       "Outputs": []
     },
@@ -1496,7 +1496,7 @@
     {
       "Id": "4c868351-769f-44f9-83bf-3899435cd732"/*VJFaceBlobs*/,
       "SymbolId": "8309d82d-7a78-45c7-8b00-b9d82c4b36a2",
-      "SymbolName": "pixtur.ExamplesByPixtur.scenes.VJFaceBlobs",
+      "SymbolName": "Examples.ByPixtur.scenes.VJFaceBlobs",
       "InputValues": [],
       "Outputs": []
     },
@@ -1734,7 +1734,7 @@
         {
           "Id": "7d576017-89bd-4813-bc9b-70214efe6a27"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.ExamplesByPixtur:mesh/rooster.obj"
+          "Value": "Examples.ByPixtur:mesh/rooster.obj"
         },
         {
           "Id": "aa19e71d-329c-448b-901c-565bf8c0da4f"/*SortVertices*/,
@@ -1762,7 +1762,7 @@
         {
           "Id": "ca9778e7-072c-4304-9043-eeb2dc4ca5d7"/*Folder*/,
           "Type": "System.String",
-          "Value": "pixtur.ExamplesByPixtur:mesh/animals-2k/"
+          "Value": "Examples.ByPixtur:mesh/animals-2k/"
         },
         {
           "Id": "e14a4aae-e253-4d14-80ef-a90271cd306a"/*TriggerUpdate*/,
@@ -2823,7 +2823,7 @@
     {
       "Id": "8b3f36b5-11c7-4cc4-95b1-467aaa84feef"/*VJSkullScene*/,
       "SymbolId": "78024fb9-4c07-400d-a919-8e1488dc37c5",
-      "SymbolName": "pixtur.ExamplesByPixtur.scenes.VJSkullScene",
+      "SymbolName": "Examples.ByPixtur.scenes.VJSkullScene",
       "InputValues": [],
       "Outputs": []
     },
@@ -3376,7 +3376,7 @@
     {
       "Id": "a4950032-442b-4900-aca1-2914ee4d3797"/*CutOffShapes*/,
       "SymbolId": "49bbae57-da13-4fe6-b28b-8878d63c1fee",
-      "SymbolName": "pixtur.ExamplesByPixtur.scenes.CutOffShapes",
+      "SymbolName": "Examples.ByPixtur.scenes.CutOffShapes",
       "InputValues": [],
       "Outputs": []
     },
@@ -3403,7 +3403,7 @@
     {
       "Id": "a536dbc0-affd-437f-9db9-4b4488b9fc3e"/*VJMovieCuts*/,
       "SymbolId": "3570b49b-274c-4289-97fc-11a53b9184dc",
-      "SymbolName": "pixtur.ExamplesByPixtur.scenes.VJMovieCuts",
+      "SymbolName": "Examples.ByPixtur.scenes.VJMovieCuts",
       "InputValues": [],
       "Outputs": []
     },
@@ -3574,7 +3574,7 @@
     {
       "Id": "b4a9df5b-9b05-45bc-9a21-108c1fcbf372"/*VJFraeser*/,
       "SymbolId": "fdaed904-b7be-4cf9-97ce-5c2090c6571e",
-      "SymbolName": "pixtur.ExamplesByPixtur.scenes.VJFraeser",
+      "SymbolName": "Examples.ByPixtur.scenes.VJFraeser",
       "InputValues": [],
       "Outputs": []
     },
@@ -4058,7 +4058,7 @@
     {
       "Id": "d1400200-312f-42c6-86b1-33e6cdcf5dfc"/*VJRepetitionTunnel*/,
       "SymbolId": "eb863321-07e8-41d3-ae6e-29d9abacfa66",
-      "SymbolName": "pixtur.ExamplesByPixtur.scenes.VJRepetitionTunnel",
+      "SymbolName": "Examples.ByPixtur.scenes.VJRepetitionTunnel",
       "InputValues": [],
       "Outputs": []
     },
@@ -4165,7 +4165,7 @@
     {
       "Id": "d75f53da-f048-4ea4-8d76-ddb761f81c8d"/*VJLineChurches*/,
       "SymbolId": "60b237ce-5096-4aa5-bc56-76ae8d8016cd",
-      "SymbolName": "pixtur.ExamplesByPixtur.scenes.VJLineChurches",
+      "SymbolName": "Examples.ByPixtur.scenes.VJLineChurches",
       "InputValues": [],
       "Outputs": []
     },
@@ -4445,7 +4445,7 @@
     {
       "Id": "e419ae5c-2ede-4780-b551-53e0094e7755"/*VJWordDrops*/,
       "SymbolId": "a9f09407-b002-4658-ba91-ed0d10cd43ff",
-      "SymbolName": "pixtur.ExamplesByPixtur.avjam24.scene.VJWordDrops",
+      "SymbolName": "Examples.ByPixtur.avjam24.scene.VJWordDrops",
       "InputValues": [],
       "Outputs": []
     },

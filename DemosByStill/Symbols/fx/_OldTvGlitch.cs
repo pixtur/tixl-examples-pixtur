@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.fx;
+namespace Examples.DemosByStill.fx;
 
 [Guid("cb28de70-6111-4f64-b6ee-f52b1a35b44a")]
 internal sealed class _OldTvGlitch : Instance<_OldTvGlitch>

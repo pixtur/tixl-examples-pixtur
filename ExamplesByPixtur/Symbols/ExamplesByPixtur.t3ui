@@ -6,7 +6,7 @@
   "SymbolChildUis": [
     {
       "ChildId": "2cefe103-1643-4825-af1d-ee2122f76805",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.VJDeadlineAnimals",
+      "SymbolName": "Examples.ByPixtur.vj.VJDeadlineAnimals",
       "Position": {
         "X": -2827.5896,
         "Y": -5403.231
@@ -14,7 +14,7 @@
     },
     {
       "ChildId": "c61a2d2b-22ef-49a2-a724-d60f516823f8",
-      "SymbolName": "pixtur.ExamplesByPixtur.PlaygroundArchive2026",
+      "SymbolName": "Examples.ByPixtur.PlaygroundArchive2026",
       "Position": {
         "X": -2698.945,
         "Y": -5208.103
@@ -22,7 +22,7 @@
     },
     {
       "ChildId": "d69cdb8e-0463-44e7-b975-6e17a7c17106",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.Deadline2021",
+      "SymbolName": "Examples.ByPixtur.vj.Deadline2021",
       "Position": {
         "X": -2986.2,
         "Y": -5573.143

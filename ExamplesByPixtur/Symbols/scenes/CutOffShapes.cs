@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.scenes;
+namespace Examples.ByPixtur.scenes;
 
 [Guid("49bbae57-da13-4fe6-b28b-8878d63c1fee")]
 public class CutOffShapes : Instance<CutOffShapes>

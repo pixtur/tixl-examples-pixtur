@@ -699,7 +699,7 @@
     },
     {
       "ChildId": "0c68db8b-0a4b-4ca1-b557-328049fac9f4",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.SetVJVariables",
+      "SymbolName": "Examples.ByPixtur.vj.SetVJVariables",
       "SectionId": "5616300c-ac1f-4563-a74b-6f630f25ec89",
       "Position": {
         "X": -1527.3818,

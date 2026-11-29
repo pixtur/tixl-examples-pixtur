@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.fc4_memory;
+namespace Examples.DemosByStill.fc4_memory;
 
 [Guid("995cc9f3-b23a-42fb-ac0d-3f1037e3aeaa")]
 public class FC4_Memory : Instance<FC4_Memory>

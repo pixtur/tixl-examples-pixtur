@@ -1440,7 +1440,7 @@
     {
       "Id": "0c68db8b-0a4b-4ca1-b557-328049fac9f4"/*SetVJVariables*/,
       "SymbolId": "e14af8a3-8672-4348-af9e-735714c31c92",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.SetVJVariables",
+      "SymbolName": "Examples.ByPixtur.vj.SetVJVariables",
       "InputValues": [],
       "Outputs": []
     },

@@ -4,7 +4,7 @@ using T3.Core.Operator.Attributes;
 using T3.Core.Operator.Slots;
 using System.Runtime.InteropServices;
 
-namespace pixtur.DemosByStill.desatyr{
+namespace Examples.DemosByStill.desatyr{
     [Guid("a60138eb-2a78-40a9-899a-e7593723a945")]
     internal sealed class Desatyr :Instance<Desatyr>    {
 

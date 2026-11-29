@@ -605,7 +605,7 @@
         {
           "Id": "625951af-5f99-4171-b5b0-c97413121f56"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:fc4_memory/soundtrack/glxblt_-_super_blekare.mp3"
+          "Value": "Examples.DemosByStill:fc4_memory/soundtrack/glxblt_-_super_blekare.mp3"
         },
         {
           "Id": "8f2e6b10-4c5d-4e8f-9a1b-2c3d4e5f6a70"/*Display*/,
@@ -929,7 +929,7 @@
         {
           "Id": "31fe831f-c3be-4ae3-884b-d2fc4f1754a4"/*Filename*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:fc4_memory/soundtrack/glxblt_-_super_blekare.mid"
+          "Value": "Examples.DemosByStill:fc4_memory/soundtrack/glxblt_-_super_blekare.mid"
         },
         {
           "Id": "8b88c669-7351-4332-9294-9a06a46f45a1"/*PrintLogMessages*/,

@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.vj;
+namespace Examples.ByPixtur.vj;
 
 [Guid("aaf19aea-06f6-4c5b-8765-9910f8ed7ad0")]
 public class SyncedRandomScroller : Instance<SyncedRandomScroller>

@@ -6,56 +6,56 @@
     {
       "Id": "03095e1e-74f2-45de-81fb-ac980b53e005"/*Demo_Ashborn*/,
       "SymbolId": "c9fd7362-dd14-428b-b8d2-11b0dd0fe6f9",
-      "SymbolName": "pixtur.DemosByStill.ashborn.Demo_Ashborn",
+      "SymbolName": "Examples.DemosByStill.ashborn.Demo_Ashborn",
       "InputValues": [],
       "Outputs": []
     },
     {
       "Id": "14f6c3c0-11f3-4503-8f8b-d98fdb88d752"/*FC2_Liquids*/,
       "SymbolId": "20a10411-8a39-4ca3-85db-8f34537f66b8",
-      "SymbolName": "pixtur.DemosByStill.fc2_liquid.FC2_Liquids",
+      "SymbolName": "Examples.DemosByStill.fc2_liquid.FC2_Liquids",
       "InputValues": [],
       "Outputs": []
     },
     {
       "Id": "33b92c84-a296-40c7-ba29-55e22e3c0888"/*WorksForEverybody*/,
       "SymbolId": "00485ce8-d342-4c97-aac3-1af8a7f03897",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.WorksForEverybody",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.WorksForEverybody",
       "InputValues": [],
       "Outputs": []
     },
     {
       "Id": "4c069967-b50e-487b-8ac8-58ee0ded9c85"/*Desatyr*/,
       "SymbolId": "a60138eb-2a78-40a9-899a-e7593723a945",
-      "SymbolName": "pixtur.DemosByStill.desatyr.Desatyr",
+      "SymbolName": "Examples.DemosByStill.desatyr.Desatyr",
       "InputValues": [],
       "Outputs": []
     },
     {
       "Id": "5c30039a-0739-4d10-bc57-13886d6e2a40"/*Pulsarium*/,
       "SymbolId": "198321f6-3aa4-42ad-a34f-b39e02fe314b",
-      "SymbolName": "pixtur.DemosByStill.pulsarium.Pulsarium",
+      "SymbolName": "Examples.DemosByStill.pulsarium.Pulsarium",
       "InputValues": [],
       "Outputs": []
     },
     {
       "Id": "8f13b305-c195-4192-854e-b1b9de995cbe"/*FC3_Lazers*/,
       "SymbolId": "88aa2a40-5841-48b7-8e95-907ee6b70270",
-      "SymbolName": "pixtur.DemosByStill.fc3_lazers.FC3_Lazers",
+      "SymbolName": "Examples.DemosByStill.fc3_lazers.FC3_Lazers",
       "InputValues": [],
       "Outputs": []
     },
     {
       "Id": "cc3c42f3-0405-442f-851c-86b4f1240e20"/*DulcimerMain*/,
       "SymbolId": "4c6d2682-e92a-46c1-9f16-19d61fb1fce5",
-      "SymbolName": "pixtur.DemosByStill.dulcimer.DulcimerMain",
+      "SymbolName": "Examples.DemosByStill.dulcimer.DulcimerMain",
       "InputValues": [],
       "Outputs": []
     },
     {
       "Id": "cef717c5-fff2-4be2-8324-8dbdb729a6ef"/*CupidDemo*/,
       "SymbolId": "442d40e3-7c00-4161-a606-79c2fe6c36c1",
-      "SymbolName": "pixtur.DemosByStill.cupid.CupidDemo",
+      "SymbolName": "Examples.DemosByStill.cupid.CupidDemo",
       "InputValues": [],
       "Outputs": []
     }

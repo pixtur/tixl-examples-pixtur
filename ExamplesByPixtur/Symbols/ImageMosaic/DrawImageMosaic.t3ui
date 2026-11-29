@@ -140,7 +140,7 @@
     },
     {
       "ChildId": "6f4b4830-ab0a-4b8f-ad1b-634a137121d1",
-      "SymbolName": "Examples.Community.pixtur.examples.ImageMosaic._ImageMosaicInitialize",
+      "SymbolName": "Examples.ByPixtur.examples.ImageMosaic._ImageMosaicInitialize",
       "Comment": "Loads all images and builds texture array and lookup texture.",
       "Position": {
         "X": 813.26306,

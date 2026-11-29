@@ -479,7 +479,7 @@
     {
       "Id": "12a3d4d0-1d15-4ea0-b407-a84b75463e0b"/*_OldTvGlitch*/,
       "SymbolId": "cb28de70-6111-4f64-b6ee-f52b1a35b44a",
-      "SymbolName": "pixtur.DemosByStill.fx._OldTvGlitch",
+      "SymbolName": "Examples.DemosByStill.fx._OldTvGlitch",
       "InputValues": [],
       "Outputs": []
     },
@@ -836,7 +836,7 @@
         {
           "Id": "24b7e7e1-fe0b-46be-807e-0afacd4800f9"/*FilePath*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:Resources/user/still/proj-works-for-everybody/shader/StripePattern.hlsl"
+          "Value": "Examples.DemosByStill:Resources/user/still/proj-works-for-everybody/shader/StripePattern.hlsl"
         },
         {
           "Id": "5c6241f7-6a4f-4972-a314-98fd070f91dd"/*TriggerUpdate*/,
@@ -2583,7 +2583,7 @@
     {
       "Id": "5560e0f3-3b49-411f-ab67-4d1501d046f8"/*DoyleSpiralPoints*/,
       "SymbolId": "4895a804-84df-4642-a2d3-db34a268d887",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.DoyleSpiralPoints",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.DoyleSpiralPoints",
       "InputValues": [],
       "Outputs": []
     },
@@ -3809,7 +3809,7 @@
     {
       "Id": "71bbe24a-bc65-4476-b11b-cbf5ab38ed9e"/*ParamBlender*/,
       "SymbolId": "957961ad-797c-48ac-b9d6-7f2fa2ce17eb",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "InputValues": [
         {
           "Id": "46801ba5-4e1d-4148-aa91-fe2491822e26"/*B_ExploreRange*/,
@@ -5190,7 +5190,7 @@
     {
       "Id": "90519958-eb58-4d6d-886c-7d4ebb7d94f6"/*WFE_RoughtCut*/,
       "SymbolId": "edc5e1e6-b850-485a-99e1-7eaa070cc301",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.WFE_RoughtCut",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.WFE_RoughtCut",
       "InputValues": [],
       "Outputs": []
     },
@@ -5971,7 +5971,7 @@
     {
       "Id": "a3cb6f4f-db50-406c-bfb9-f59fa917beed"/*DoyleSpiralPoints*/,
       "SymbolId": "4895a804-84df-4642-a2d3-db34a268d887",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.DoyleSpiralPoints",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.DoyleSpiralPoints",
       "InputValues": [],
       "Outputs": []
     },
@@ -7390,7 +7390,7 @@
     {
       "Id": "c2108841-38ae-4c1d-9da9-f3f6047e85db"/*DoyleSpiralPoints*/,
       "SymbolId": "4895a804-84df-4642-a2d3-db34a268d887",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.DoyleSpiralPoints",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.DoyleSpiralPoints",
       "InputValues": [
         {
           "Id": "5ab2f357-5845-435e-9339-df06b57a5cf4"/*Points*/,
@@ -7823,7 +7823,7 @@
     {
       "Id": "d1922aa3-7925-485b-8ade-92121c70c1ca"/*TVIntroScene*/,
       "SymbolId": "d71f9aa0-687f-4537-9154-eed685a8ecc2",
-      "SymbolName": "pixtur.DemosByStill.scenes.TVIntroScene",
+      "SymbolName": "Examples.DemosByStill.scenes.TVIntroScene",
       "InputValues": [],
       "Outputs": []
     },

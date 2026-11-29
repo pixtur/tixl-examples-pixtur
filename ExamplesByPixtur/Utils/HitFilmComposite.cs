@@ -1,6 +1,6 @@
 using System.Xml.Serialization;
 
-namespace Examples.Community.pixtur.research.hitfilm;
+namespace Examples.ByPixtur.research.hitfilm;
 
 public static class HitFilmComposite
 {

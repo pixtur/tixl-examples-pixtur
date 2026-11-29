@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.avjam24.scene;
+namespace Examples.ByPixtur.avjam24.scene;
 
 [Guid("32bb788b-042b-458f-9cb6-4a6b5f942e78")]
 public class _AVFingerDrops : Instance<_AVFingerDrops>

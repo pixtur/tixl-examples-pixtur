@@ -6,21 +6,21 @@
     {
       "Id": "2cefe103-1643-4825-af1d-ee2122f76805"/*VJDeadlineAnimals*/,
       "SymbolId": "8f1bc36a-0206-4c35-900d-ced5dd30481b",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.VJDeadlineAnimals",
+      "SymbolName": "Examples.ByPixtur.vj.VJDeadlineAnimals",
       "InputValues": [],
       "Outputs": []
     },
     {
       "Id": "c61a2d2b-22ef-49a2-a724-d60f516823f8"/*PlaygroundArchive2026*/,
       "SymbolId": "dad57fdc-4043-4983-99eb-0ecd0b0ad4f7",
-      "SymbolName": "pixtur.ExamplesByPixtur.PlaygroundArchive2026",
+      "SymbolName": "Examples.ByPixtur.PlaygroundArchive2026",
       "InputValues": [],
       "Outputs": []
     },
     {
       "Id": "d69cdb8e-0463-44e7-b975-6e17a7c17106"/*Deadline2021*/,
       "SymbolId": "3664007f-9105-40b7-ba58-1466e4f6edbd",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.Deadline2021",
+      "SymbolName": "Examples.ByPixtur.vj.Deadline2021",
       "InputValues": [],
       "Outputs": []
     }

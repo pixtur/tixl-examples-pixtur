@@ -4,7 +4,7 @@ using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
 using T3.Core.Utils;
 
-namespace pixtur.DemosByStill.fx;
+namespace Examples.DemosByStill.fx;
 
 [Guid("40676c51-ecca-4bc3-bd4a-eeb80fc0b937")]
 internal sealed class WFESaveScore : Instance<WFESaveScore>

@@ -2544,7 +2544,7 @@
     {
       "Id": "3b0b823d-44de-4074-9577-929f2558afe3"/*ParamBlender*/,
       "SymbolId": "957961ad-797c-48ac-b9d6-7f2fa2ce17eb",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "InputValues": [
         {
           "Id": "46801ba5-4e1d-4148-aa91-fe2491822e26"/*B_ExploreRange*/,
@@ -2619,7 +2619,7 @@
     {
       "Id": "3ed98ce2-276f-4020-b563-b5c3e3e60b53"/*ParamBlender*/,
       "SymbolId": "957961ad-797c-48ac-b9d6-7f2fa2ce17eb",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "InputValues": [
         {
           "Id": "46801ba5-4e1d-4148-aa91-fe2491822e26"/*B_ExploreRange*/,
@@ -3293,7 +3293,7 @@
     {
       "Id": "551c5706-2cf0-4f30-9801-81470a343d07"/*ParamBlender*/,
       "SymbolId": "957961ad-797c-48ac-b9d6-7f2fa2ce17eb",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "InputValues": [
         {
           "Id": "46801ba5-4e1d-4148-aa91-fe2491822e26"/*B_ExploreRange*/,
@@ -6782,7 +6782,7 @@
     {
       "Id": "aa465495-b015-4787-80d6-b777e38140fa"/*ParamBlender*/,
       "SymbolId": "957961ad-797c-48ac-b9d6-7f2fa2ce17eb",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "InputValues": [
         {
           "Id": "46801ba5-4e1d-4148-aa91-fe2491822e26"/*B_ExploreRange*/,
@@ -7285,7 +7285,7 @@
     {
       "Id": "b8111ae4-5c44-4432-af5f-2c20a77fa27e"/*ParamBlender*/,
       "SymbolId": "957961ad-797c-48ac-b9d6-7f2fa2ce17eb",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody.ParamBlender",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.ParamBlender",
       "InputValues": [
         {
           "Id": "46801ba5-4e1d-4148-aa91-fe2491822e26"/*B_ExploreRange*/,
@@ -9220,7 +9220,7 @@
     {
       "Id": "ef255441-8ff2-44da-b9d9-7c1d85382c80"/*CafeWallPattern*/,
       "SymbolId": "6854e04f-8b60-41b2-a369-ca0b715c4df3",
-      "SymbolName": "pixtur.DemosByStill.fx.CafeWallPattern",
+      "SymbolName": "Examples.DemosByStill.fx.CafeWallPattern",
       "InputValues": [
         {
           "Id": "0199068d-c826-4b08-9987-8e480ce064a7"/*RAffects_Ratio*/,

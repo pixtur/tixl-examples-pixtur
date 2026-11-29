@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.avjam24;
+namespace Examples.ByPixtur.avjam24;
 
 [Guid("4e588dd5-9171-4de9-bf39-9cd777c0d5c1")]
 public class WaitingScene2 : Instance<WaitingScene2>

@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.research;
+namespace Examples.DemosByStill.research;
 
 [Guid("2d388f2b-3d07-4cbd-a86a-63c5cb83ed26")]
 internal sealed class ThereLetterBoxOverlay : Instance<ThereLetterBoxOverlay>

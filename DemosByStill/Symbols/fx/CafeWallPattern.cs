@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.fx;
+namespace Examples.DemosByStill.fx;
 
 [Guid("6854e04f-8b60-41b2-a369-ca0b715c4df3")]
 internal sealed class CafeWallPattern : Instance<CafeWallPattern>

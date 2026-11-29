@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.avjam24.scene;
+namespace Examples.ByPixtur.avjam24.scene;
 
 [Guid("a9f09407-b002-4658-ba91-ed0d10cd43ff")]
 public class VJWordDrops : Instance<VJWordDrops>

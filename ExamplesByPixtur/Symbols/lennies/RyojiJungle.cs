@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.lennies;
+namespace Examples.ByPixtur.lennies;
 
 [Guid("40a3acf4-4e8f-4728-9bc0-4e34a4c8cf8d")]
 public class RyojiJungle : Instance<RyojiJungle>

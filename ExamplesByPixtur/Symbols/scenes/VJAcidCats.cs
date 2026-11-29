@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.scenes;
+namespace Examples.ByPixtur.scenes;
 
 [Guid("f6c3d1a2-909f-4671-9609-68fbc3143275")]
 public class VJAcidCats : Instance<VJAcidCats>

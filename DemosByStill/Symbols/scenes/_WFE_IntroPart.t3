@@ -56,7 +56,7 @@
         {
           "Id": "7d576017-89bd-4813-bc9b-70214efe6a27"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/geometry/tv-screen.obj"
+          "Value": "Examples.DemosByStill:worksforeverybody/geometry/tv-screen.obj"
         }
       ],
       "Outputs": []
@@ -348,7 +348,7 @@
         {
           "Id": "7d576017-89bd-4813-bc9b-70214efe6a27"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/geometry/tv-case.obj"
+          "Value": "Examples.DemosByStill:worksforeverybody/geometry/tv-case.obj"
         }
       ],
       "Outputs": []
@@ -684,7 +684,7 @@
     {
       "Id": "701dbcfb-fd3b-4c7c-95b5-8cf4fe0682e3"/*_T3LogoAnimation*/,
       "SymbolId": "37b19195-5781-4f8d-af7b-c9ef6a4d146d",
-      "SymbolName": "pixtur.DemosByStill.elements._T3LogoAnimation",
+      "SymbolName": "Examples.DemosByStill.elements._T3LogoAnimation",
       "InputValues": [],
       "Outputs": []
     },
@@ -812,7 +812,7 @@
     {
       "Id": "8698676e-24d2-4cfe-b91a-85cf18a95b2f"/*TVIntroScene*/,
       "SymbolId": "d71f9aa0-687f-4537-9154-eed685a8ecc2",
-      "SymbolName": "pixtur.DemosByStill.scenes.TVIntroScene",
+      "SymbolName": "Examples.DemosByStill.scenes.TVIntroScene",
       "InputValues": [],
       "Outputs": []
     },
@@ -1692,7 +1692,7 @@
     {
       "Id": "f22501c3-6296-4aae-bfe2-3f4287a0eb9a"/*TVIntroSceneSetup*/,
       "SymbolId": "1cdedb32-f23b-4649-b4d3-9e158ef9be40",
-      "SymbolName": "pixtur.DemosByStill.scenes.TVIntroSceneSetup",
+      "SymbolName": "Examples.DemosByStill.scenes.TVIntroSceneSetup",
       "InputValues": [
         {
           "Id": "4a3bb4d3-89ad-4d1f-969d-6791c6384a41"/*FX_Amount*/,
@@ -1795,7 +1795,7 @@
         {
           "Id": "ef2a461d-c66d-44d8-8b0e-e48a57ec991f"/*FilePath*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/svg/still-logo.svg"
+          "Value": "Examples.DemosByStill:worksforeverybody/svg/still-logo.svg"
         }
       ],
       "Outputs": []

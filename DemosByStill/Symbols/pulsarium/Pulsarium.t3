@@ -1643,7 +1643,7 @@
         {
           "Id": "625951af-5f99-4171-b5b0-c97413121f56"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:pulsarium/soundtrack/lucid-80s-quickProd02-formsLoopGrowth_v1.2.mp3"
+          "Value": "Examples.DemosByStill:pulsarium/soundtrack/lucid-80s-quickProd02-formsLoopGrowth_v1.2.mp3"
         },
         {
           "Id": "8f2e6b10-4c5d-4e8f-9a1b-2c3d4e5f6a70"/*Display*/,

@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.worksforeverybody;
+namespace Examples.DemosByStill.worksforeverybody;
 
 [Guid("8373fee8-b212-4118-8803-dd53b7c02bca")]
 internal sealed class _WFE_MainPart2_ : Instance<_WFE_MainPart2_>

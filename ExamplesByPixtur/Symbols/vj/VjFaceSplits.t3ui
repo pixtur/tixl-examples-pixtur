@@ -235,7 +235,7 @@
     },
     {
       "ChildId": "ad1bfbf7-9978-4aa7-9353-210712b0dc06",
-      "SymbolName": "pixtur.ExamplesByPixtur.vj.SyncedRandomScroller",
+      "SymbolName": "Examples.ByPixtur.vj.SyncedRandomScroller",
       "Position": {
         "X": 376.98993,
         "Y": 1153.6084

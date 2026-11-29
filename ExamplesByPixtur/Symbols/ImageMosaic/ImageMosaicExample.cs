@@ -1,4 +1,4 @@
-namespace pixtur.ExamplesByPixtur.ImageMosaic;
+namespace Examples.ByPixtur.ImageMosaic;
 
 [Guid("56238f0c-bb4c-4883-ab13-80a64887ccd2")]
 public class ImageMosaicExample : Instance<ImageMosaicExample>

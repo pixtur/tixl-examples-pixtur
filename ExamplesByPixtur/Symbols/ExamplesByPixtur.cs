@@ -6,7 +6,7 @@ using T3.Core.Operator.Interfaces;
 using T3.Core.Operator.Slots;
 using T3.Core.Resource;
 
-namespace pixtur.ExamplesByPixtur;
+namespace Examples.ByPixtur;
 
 [Guid("96720007-e610-408a-b2ea-ce0489880064")]
 internal sealed class ExamplesByPixtur : Instance<ExamplesByPixtur>

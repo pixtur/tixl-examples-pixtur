@@ -1,4 +1,4 @@
-namespace pixtur.DemosByStill.elements;
+namespace Examples.DemosByStill.elements;
 
 [Guid("b60f2321-0df5-42a7-bdcf-4660bbe549d6")]
 internal sealed class WipOverlay : Instance<WipOverlay>

@@ -239,7 +239,7 @@
         {
           "Id": "625951af-5f99-4171-b5b0-c97413121f56"/*Path*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/soundtrack/works-for-everybody.mp3"
+          "Value": "Examples.DemosByStill:worksforeverybody/soundtrack/works-for-everybody.mp3"
         },
         {
           "Id": "8f2e6b10-4c5d-4e8f-9a1b-2c3d4e5f6a70"/*Display*/,
@@ -330,7 +330,7 @@
     {
       "Id": "3dc4e0bd-ed39-480e-aa21-b4dd6062d489"/*_WFE_MainPart1_Backup1*/,
       "SymbolId": "6aa19380-e446-4b9d-a3d9-b275de97f374",
-      "SymbolName": "pixtur.DemosByStill.scenes._WFE_MainPart1_Backup1",
+      "SymbolName": "Examples.DemosByStill.scenes._WFE_MainPart1_Backup1",
       "InputValues": [],
       "Outputs": []
     },
@@ -420,7 +420,7 @@
     {
       "Id": "44c1d69b-38b7-4a1a-995a-e8ed2a5ac204"/*_CreditOverlay*/,
       "SymbolId": "cea732a4-c4c2-40df-a0ff-f209125e7c99",
-      "SymbolName": "pixtur.DemosByStill.elements._CreditOverlay",
+      "SymbolName": "Examples.DemosByStill.elements._CreditOverlay",
       "InputValues": [
         {
           "Id": "30825b6b-8fbd-4cbf-a56c-ec62a4e8948d"/*Titles*/,
@@ -462,7 +462,7 @@
     {
       "Id": "48df8b97-809e-4a2f-a717-f749da18408b"/*_WFE_MainPart2_*/,
       "SymbolId": "8373fee8-b212-4118-8803-dd53b7c02bca",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody._WFE_MainPart2_",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody._WFE_MainPart2_",
       "InputValues": [],
       "Outputs": []
     },
@@ -492,7 +492,7 @@
     {
       "Id": "519c8c86-91b7-49c8-aa48-e13babe13493"/*_DoubleArrowLinePoint*/,
       "SymbolId": "4aaa90f5-b9ea-4654-957d-dace5850c776",
-      "SymbolName": "pixtur.DemosByStill.elements._DoubleArrowLinePoint",
+      "SymbolName": "Examples.DemosByStill.elements._DoubleArrowLinePoint",
       "InputValues": [
         {
           "Id": "7acdfd60-0e3f-4866-ac37-bfd8efb34e5f"/*LineWidth*/,
@@ -674,7 +674,7 @@
     {
       "Id": "7132a5f4-1ee7-4c39-902f-8847d40c144d"/*_WFE_MainPart1*/,
       "SymbolId": "5f5b787e-dc9b-4d0e-a826-13ce6fd38afd",
-      "SymbolName": "pixtur.DemosByStill.scenes._WFE_MainPart1",
+      "SymbolName": "Examples.DemosByStill.scenes._WFE_MainPart1",
       "InputValues": [],
       "Outputs": []
     },
@@ -771,7 +771,7 @@
     {
       "Id": "80955cae-53a5-4af4-96b4-cd1e9935ebd8"/*_ParamBlendingOverlay*/,
       "SymbolId": "9df0e38e-ccf1-405a-ab18-6586e652cdf1",
-      "SymbolName": "pixtur.DemosByStill.elements._ParamBlendingOverlay",
+      "SymbolName": "Examples.DemosByStill.elements._ParamBlendingOverlay",
       "InputValues": [
         {
           "Id": "2b3dc8be-2ead-40fa-8dab-0f85bb470815"/*PreventPlaybackControl*/,
@@ -809,7 +809,7 @@
         {
           "Id": "ef2a461d-c66d-44d8-8b0e-e48a57ec991f"/*FilePath*/,
           "Type": "System.String",
-          "Value": "pixtur.DemosByStill:worksforeverybody/svg/still-logo.svg"
+          "Value": "Examples.DemosByStill:worksforeverybody/svg/still-logo.svg"
         }
       ],
       "Outputs": []
@@ -817,14 +817,14 @@
     {
       "Id": "941b4672-1770-4f67-a039-fd8fc3a8a385"/*_WFE_MainPart2_backup1*/,
       "SymbolId": "d3e1ff33-8e76-4348-ac4a-cd537dfeb33f",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody._WFE_MainPart2_backup1",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody._WFE_MainPart2_backup1",
       "InputValues": [],
       "Outputs": []
     },
     {
       "Id": "96c10fd3-8149-4545-a937-b1e349ab1f9f"/*_WFEGameUi*/,
       "SymbolId": "3f7f8975-a7bb-47e6-96f7-061deb418e18",
-      "SymbolName": "pixtur.DemosByStill.worksforeverybody._WFEGameUi",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody._WFEGameUi",
       "InputValues": [
         {
           "Id": "84d0d959-0a87-4f8b-9470-d9117e2b365f"/*SaveScore*/,
@@ -912,7 +912,7 @@
     {
       "Id": "acd07c60-a765-4c36-b068-18c76109381d"/*TVIntroSceneSetup*/,
       "SymbolId": "1cdedb32-f23b-4649-b4d3-9e158ef9be40",
-      "SymbolName": "pixtur.DemosByStill.scenes.TVIntroSceneSetup",
+      "SymbolName": "Examples.DemosByStill.scenes.TVIntroSceneSetup",
       "InputValues": [
         {
           "Id": "3fb860f8-2c9b-4c5f-b589-2d08a13764ad"/*ImageBrightess*/,
@@ -955,7 +955,7 @@
     {
       "Id": "b64ae2fe-8c4f-4ed2-8709-18fe2073e087"/*_WFE_IntroPart*/,
       "SymbolId": "224aa808-3aaf-4385-be16-0b723c33ab39",
-      "SymbolName": "pixtur.DemosByStill.scenes._WFE_IntroPart",
+      "SymbolName": "Examples.DemosByStill.scenes._WFE_IntroPart",
       "InputValues": [],
       "Outputs": []
     },
@@ -1038,7 +1038,7 @@
     {
       "Id": "c5b4f7c8-5f71-450f-8cac-e61bb991db9a"/*_WfeFinalPart*/,
       "SymbolId": "1026538b-f021-43f0-b6bd-dda89c57de94",
-      "SymbolName": "pixtur.DemosByStill.scenes._WfeFinalPart",
+      "SymbolName": "Examples.DemosByStill.scenes._WfeFinalPart",
       "InputValues": [],
       "Outputs": []
     },
@@ -1185,7 +1185,7 @@
     {
       "Id": "f6741975-2f1b-4bc2-83fe-3f07930f2b51"/*_DoubleArrowLinePoint*/,
       "SymbolId": "4aaa90f5-b9ea-4654-957d-dace5850c776",
-      "SymbolName": "pixtur.DemosByStill.elements._DoubleArrowLinePoint",
+      "SymbolName": "Examples.DemosByStill.elements._DoubleArrowLinePoint",
       "InputValues": [
         {
           "Id": "7acdfd60-0e3f-4866-ac37-bfd8efb34e5f"/*LineWidth*/,
