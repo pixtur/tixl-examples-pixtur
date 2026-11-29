@@ -3542,13 +3542,6 @@
       "Outputs": []
     },
     {
-      "Id": "aff41acf-76a1-495b-8571-c69539e0ba7d",
-      "SymbolId": "31ab98ec-5e79-4667-9a85-2fb168f41fa1",
-      "SymbolName": "Lib.numbers.anim.time.AbletonLinkSync",
-      "InputValues": [],
-      "Outputs": []
-    },
-    {
       "Id": "b0967810-9f72-4999-a93c-fbc89d02bf66"/*_AnimValueOld*/,
       "SymbolId": "c5e39c67-256f-4cb9-a635-b62a0d9c796c",
       "SymbolName": "Lib.numbers.anim._obsolete._AnimValueOld",

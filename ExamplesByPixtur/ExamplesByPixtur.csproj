@@ -4,7 +4,7 @@
     <DisableTransitiveProjectReferences>true</DisableTransitiveProjectReferences>
     <VersionPrefix>1.0.0</VersionPrefix>
     <Title>Examples by pixtur</Title>
-    <Description>Demo scenes, VJ setups and research operators by pixtur.</Description>
+    <Description>Demo scenes, VJ setups and research operators by pixtur. The VJ setups sync to Ableton Link when the AbletonLink extension is installed (Windows).</Description>
     <PackageLicenseExpression>CC-BY-4.0</PackageLicenseExpression>
     <Nullable>enable</Nullable>
     <EditorVersion>4.4.0</EditorVersion>

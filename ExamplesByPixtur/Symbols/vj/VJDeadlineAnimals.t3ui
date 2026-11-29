@@ -1733,14 +1733,6 @@
       }
     },
     {
-      "ChildId": "aff41acf-76a1-495b-8571-c69539e0ba7d",
-      "SymbolName": "Lib.numbers.anim.time.AbletonLinkSync",
-      "Position": {
-        "X": 7503.451,
-        "Y": 6313.573
-      }
-    },
-    {
       "ChildId": "b0967810-9f72-4999-a93c-fbc89d02bf66",
       "SymbolName": "Lib.numbers.anim._obsolete._AnimValueOld",
       "Position": {
