@@ -1599,11 +1599,11 @@
             "TimeClip": {
               "TimeRange": {
                 "Start": 0.0,
-                "End": 191.994
+                "End": 192.0
               },
               "SourceRange": {
                 "Start": 0.0,
-                "End": 383.988
+                "End": 384.0
               },
               "LayerIndex": -2,
               "SourceUnit": "Seconds"

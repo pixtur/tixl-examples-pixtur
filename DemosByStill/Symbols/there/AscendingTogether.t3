@@ -127,12 +127,7 @@
           }
         }
       ],
-      "Outputs": [
-        {
-          "Id": "2d329133-29b9-4f56-b5a6-5ff7d83638fa"/*Transform*/,
-          "IsDisabled": true
-        }
-      ]
+      "Outputs": []
     },
     {
       "Id": "23cf7e62-c421-4424-ad95-7c19bc54d7f5"/*DrawLines*/,
@@ -155,12 +150,7 @@
           "Value": 0.12
         }
       ],
-      "Outputs": [
-        {
-          "Id": "73ebf863-ba71-421c-bee7-312f13c5eff0"/*DrawLines*/,
-          "IsDisabled": true
-        }
-      ]
+      "Outputs": []
     },
     {
       "Id": "290ce936-6ec5-462f-a8e7-680bcd47f34e"/*_BlobOld*/,
@@ -247,12 +237,7 @@
           "Value": 0.091000006
         }
       ],
-      "Outputs": [
-        {
-          "Id": "73ebf863-ba71-421c-bee7-312f13c5eff0"/*DrawLines*/,
-          "IsDisabled": true
-        }
-      ]
+      "Outputs": []
     },
     {
       "Id": "559d3a01-fd4f-4c80-b3f7-f41d711ea1b8"/*Environment*/,
