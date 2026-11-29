@@ -2170,7 +2170,7 @@
         {
           "Id": "ef2a461d-c66d-44d8-8b0e-e48a57ec991f"/*FilePath*/,
           "Type": "System.String",
-          "Value": "pixtur.Wake:projects/2021.revisionSet/svg/wake-logo.svg"
+          "Value": "pixtur.DemosByStill:dulcimer/svg/wake-logo.svg"
         }
       ],
       "Outputs": []
