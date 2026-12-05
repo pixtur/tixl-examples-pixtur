@@ -1,4 +1,4 @@
-namespace Examples.DemosByStill.scenes;
+namespace Examples.DemosByStill.worksforeverybody.scenes;
 
 [Guid("77b8cf1b-2bd7-4bfb-9f22-57d613560186")]
 internal sealed class ZollnerTransition : Instance<ZollnerTransition>

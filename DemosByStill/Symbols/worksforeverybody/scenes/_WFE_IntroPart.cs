@@ -1,4 +1,4 @@
-namespace Examples.DemosByStill.scenes;
+namespace Examples.DemosByStill.worksforeverybody.scenes;
 
 [Guid("224aa808-3aaf-4385-be16-0b723c33ab39")]
 internal sealed class _WFE_IntroPart : Instance<_WFE_IntroPart>

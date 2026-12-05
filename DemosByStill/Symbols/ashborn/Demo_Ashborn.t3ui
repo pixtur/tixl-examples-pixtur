@@ -4801,7 +4801,7 @@
 },
     "Timeline": {
   "ScaleX": 80.0,
-  "ScrollX": -3.0,
+  "ScrollX": -0.8250455,
   "Mode": "DopeView",
   "TimelineHeight": -1,
   "InlineDataClipEditEnabled": false,

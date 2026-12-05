@@ -1,4 +1,4 @@
-namespace Examples.DemosByStill.fx;
+namespace Examples.DemosByStill.worksforeverybody.fx;
 
 [Guid("7b18587a-e75a-47c0-88de-c92ac6442c4c")]
 internal sealed class _ColorCycleMotion2 : Instance<_ColorCycleMotion2>

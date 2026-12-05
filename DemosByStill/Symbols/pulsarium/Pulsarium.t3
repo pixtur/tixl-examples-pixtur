@@ -1664,11 +1664,11 @@
             "TimeClip": {
               "TimeRange": {
                 "Start": 5.353948,
-                "End": 44.348766
+                "End": 44.354763
               },
               "SourceRange": {
                 "Start": 0.0,
-                "End": 77.98964
+                "End": 78.00163
               },
               "LayerIndex": 0,
               "SourceUnit": "Seconds"

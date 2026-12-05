@@ -1,4 +1,4 @@
-namespace Examples.DemosByStill.elements;
+namespace Examples.DemosByStill.worksforeverybody.elements;
 
 [Guid("cea732a4-c4c2-40df-a0ff-f209125e7c99")]
 internal sealed class _CreditOverlay : Instance<_CreditOverlay>

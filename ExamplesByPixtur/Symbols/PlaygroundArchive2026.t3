@@ -873,6 +873,13 @@
       "Outputs": []
     },
     {
+      "Id": "06f90a1c-bc14-492b-84ae-c984e6895d35"/*Time*/,
+      "SymbolId": "b0d75f21-df33-460b-beab-d8c5e1f23e5e",
+      "SymbolName": "Lib.numbers.anim.time.Time",
+      "InputValues": [],
+      "Outputs": []
+    },
+    {
       "Id": "07041100-8325-4f63-b14e-2b130b1b0e19"/*RenderTarget*/,
       "SymbolId": "f9fe78c5-43a6-48ae-8e8c-6cdbbc330dd1",
       "SymbolName": "Lib.image.generate.basic.RenderTarget",
@@ -1229,6 +1236,19 @@
           "Id": "2b616fb0-2966-45a9-a0cc-da960ca509cf"/*EntryPoint*/,
           "Type": "System.String",
           "Value": "psMain"
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "0adf5a11-d306-4ea8-9134-d46f4be369de"/*StringToCurves*/,
+      "SymbolId": "e2b7f4a1-3c69-4d58-8a1e-9f6c0d2b5e37",
+      "SymbolName": "Lib.geometry.generate.StringToCurves",
+      "InputValues": [
+        {
+          "Id": "d078479e-5722-4e1d-b425-3643b5294226"/*Size*/,
+          "Type": "System.Single",
+          "Value": 760.0
         }
       ],
       "Outputs": []
@@ -2091,6 +2111,13 @@
       "Outputs": []
     },
     {
+      "Id": "11a30b21-0268-40dd-82f8-0c1971cd4a4b"/*SampleFloatFromDataClip*/,
+      "SymbolId": "c0d57acb-29cc-489b-89b0-f016968f2f4c",
+      "SymbolName": "Lib.io.data.SampleFloatFromDataClip",
+      "InputValues": [],
+      "Outputs": []
+    },
+    {
       "Id": "11acd39c-cfe1-4d8f-881c-9e7dbacacec9"/*CombineSDF*/,
       "SymbolId": "82270977-07b5-4d86-8544-5aebc638d46c",
       "SymbolName": "Lib.field.combine.CombineSDF",
@@ -2265,6 +2292,24 @@
       "SymbolId": "1446e61e-7f68-4655-99c8-5be390f64851",
       "SymbolName": "Lib.numbers.bool.combine.Any",
       "InputValues": [],
+      "Outputs": []
+    },
+    {
+      "Id": "12d58cff-f5ed-44ff-a4bf-2b18f10b62db"/*DrawMeshChunks*/,
+      "SymbolId": "0e313329-74fb-4f2a-b1c2-136e1ecf9b3e",
+      "SymbolName": "Lib.mesh.draw.DrawMeshChunks",
+      "InputValues": [
+        {
+          "Id": "43527e99-7da1-459a-b51d-0addeeb6786a"/*Color*/,
+          "Type": "System.Numerics.Vector4",
+          "Value": {
+            "X": 1.0,
+            "Y": 0.9913352,
+            "Z": 0.98632795,
+            "W": 1.0
+          }
+        }
+      ],
       "Outputs": []
     },
     {
@@ -4081,6 +4126,13 @@
           }
         }
       ],
+      "Outputs": []
+    },
+    {
+      "Id": "22185e0d-3f28-4bee-aa6b-02c9077e7170"/*OscInput*/,
+      "SymbolId": "3a1d7ea0-5445-4df0-b08a-6596e53f815a",
+      "SymbolName": "Lib.io.osc.OscInput",
+      "InputValues": [],
       "Outputs": []
     },
     {
@@ -6080,9 +6132,14 @@
       "SymbolName": "Lib.render.shading.SetFog",
       "InputValues": [
         {
-          "Id": "7a331539-33ea-48b9-8930-daf93dd33d7c"/*Distance*/,
-          "Type": "System.Single",
-          "Value": 13.0
+          "Id": "ef8c86ee-16c0-446e-9ce0-c6342adbf32a"/*Color*/,
+          "Type": "System.Numerics.Vector4",
+          "Value": {
+            "X": 1.0,
+            "Y": 0.0,
+            "Z": 0.40174103,
+            "W": 1.0
+          }
         }
       ],
       "Outputs": []
@@ -8090,6 +8147,13 @@
       "Outputs": []
     },
     {
+      "Id": "3ec00446-8d95-4421-832d-8db8a559c87d"/*PointTrail*/,
+      "SymbolId": "945014cf-ba0b-40b3-85f9-f7deed70fa8d",
+      "SymbolName": "Lib.point.generate.PointTrail",
+      "InputValues": [],
+      "Outputs": []
+    },
+    {
       "Id": "3edce2a2-c71d-4aa0-881a-4397af63a2ea"/*RadialPoints*/,
       "SymbolId": "3352d3a1-ab04-4d0a-bb43-da69095b73fd",
       "SymbolName": "Lib.point.generate.RadialPoints",
@@ -9008,6 +9072,19 @@
       "Outputs": []
     },
     {
+      "Id": "465c4547-776a-431d-9417-69c7b27df686"/*SetFog*/,
+      "SymbolId": "74cbfce0-f8b8-46a1-b5d6-38477d4eec99",
+      "SymbolName": "Lib.render.shading.SetFog",
+      "InputValues": [
+        {
+          "Id": "7a331539-33ea-48b9-8930-daf93dd33d7c"/*Distance*/,
+          "Type": "System.Single",
+          "Value": 4.0
+        }
+      ],
+      "Outputs": []
+    },
+    {
       "Id": "4669063c-34ae-4b94-9917-233728704231"/*Grain*/,
       "SymbolId": "b5102fba-f05b-43fc-aa1d-613fe1d68ad2",
       "SymbolName": "Lib.image.generate.noise.Grain",
@@ -9509,6 +9586,13 @@
           }
         }
       ],
+      "Outputs": []
+    },
+    {
+      "Id": "4b289df6-1f2a-4332-8a86-ab36581accc1"/*PerlinNoise3*/,
+      "SymbolId": "50aab941-0a29-474a-affd-13a74ea0c780",
+      "SymbolName": "Lib.numbers.vec3.PerlinNoise3",
+      "InputValues": [],
       "Outputs": []
     },
     {
@@ -11055,6 +11139,13 @@
           "Value": 0.31
         }
       ],
+      "Outputs": []
+    },
+    {
+      "Id": "586522a6-584b-4f06-a493-1e64e527b1e6"/*TurbulenceForce*/,
+      "SymbolId": "3f8376f2-b89a-4ab4-b6dc-a3e8bf88c0a5",
+      "SymbolName": "Lib.particle.force.TurbulenceForce",
+      "InputValues": [],
       "Outputs": []
     },
     {
@@ -13262,6 +13353,13 @@
       "Id": "6d70cbee-a8e1-44d6-954b-419f7e57403e"/*Time*/,
       "SymbolId": "b0d75f21-df33-460b-beab-d8c5e1f23e5e",
       "SymbolName": "Lib.numbers.anim.time.Time",
+      "InputValues": [],
+      "Outputs": []
+    },
+    {
+      "Id": "6d72aa95-3eda-4c08-b5b8-27e5d2c00a68"/*DrawMeshChunks*/,
+      "SymbolId": "0e313329-74fb-4f2a-b1c2-136e1ecf9b3e",
+      "SymbolName": "Lib.mesh.draw.DrawMeshChunks",
       "InputValues": [],
       "Outputs": []
     },
@@ -17257,6 +17355,13 @@
       "Outputs": []
     },
     {
+      "Id": "91dc6d91-ba8b-4fe6-a415-41694c988983"/*ExtrudeCurves*/,
+      "SymbolId": "b6e3f8d1-4a27-4c95-9d0e-7f2c5a1b8e63",
+      "SymbolName": "Lib.geometry.modify.ExtrudeCurves",
+      "InputValues": [],
+      "Outputs": []
+    },
+    {
       "Id": "9223e78b-fc33-4125-8137-d0c81596b0e4"/*DustParticles*/,
       "SymbolId": "d14233a2-8240-47d3-bb92-0854f6d3b218",
       "SymbolName": "Lib.render.basic.DustParticles",
@@ -18304,6 +18409,13 @@
       "Outputs": []
     },
     {
+      "Id": "9b9aa6fe-83ea-4aac-8bde-9418c38b112a"/*DirectionalForce*/,
+      "SymbolId": "0f1bf849-949e-4462-a7af-ecb2ff3cd109",
+      "SymbolName": "Lib.particle.force.DirectionalForce",
+      "InputValues": [],
+      "Outputs": []
+    },
+    {
       "Id": "9ba6f8ad-7ad3-4767-82d1-b0ad78650cf6"/*DepthOfField*/,
       "SymbolId": "53d3eebd-4ead-4965-b26d-10a8bbd48182",
       "SymbolName": "Lib.render.postfx.DepthOfField",
@@ -18868,14 +18980,9 @@
       "SymbolName": "Lib.render.shading.SetMaterial",
       "InputValues": [
         {
-          "Id": "108ff533-f205-4989-b894-acf48e3cc1db"/*Metal*/,
-          "Type": "System.Single",
-          "Value": 0.14
-        },
-        {
           "Id": "e14dcc43-7c18-4ed7-ad39-dfeab10e3d33"/*Roughness*/,
           "Type": "System.Single",
-          "Value": 0.31
+          "Value": 0.46
         }
       ],
       "Outputs": []
@@ -20786,6 +20893,13 @@
       "Outputs": []
     },
     {
+      "Id": "b3bd326c-3e41-436e-b13e-02b8a6aa3a7e"/*Vector3*/,
+      "SymbolId": "94a5de3b-ee6a-43d3-8d21-7b8fe94b042b",
+      "SymbolName": "Types.Values.Vector3",
+      "InputValues": [],
+      "Outputs": []
+    },
+    {
       "Id": "b3d7e2b8-ba2e-42af-8602-f3b7a7d72131"/*Time*/,
       "SymbolId": "b0d75f21-df33-460b-beab-d8c5e1f23e5e",
       "SymbolName": "Lib.numbers.anim.time.Time",
@@ -21438,6 +21552,29 @@
           "Id": "bde89b93-224c-4a3f-85ab-d85b0401c02a"/*DistanceFunction*/,
           "Type": "System.String",
           "Value": "p-= Offset;\n// Based on https://www.shadertoy.com/view/cdG3Wd \n// by @XorDev (with support from FabriceNeyret2 & coyote)\nfloat dist = 0.0;\n//int i=0;\nfloat scale = 100;\nfor (int i=0; i<7;i++)\n{\n    scale *= C; // C: 0.4\n    // Rotate octave 2 radians\n    float angle = A; // A: 2.0\n    float c = cos(angle);\n    float s = sin(angle);\n    float2x2 rot = float2x2(c, -s, s, c);\n    p.xz = mul(p.xz, rot);\n\n    p = abs(mod(p, scale * A) - scale);\n    p = scale * B - p; // B: 0.8\n\n    float3 cubes = min(p, p.xxx);\n    cubes = min(cubes, p.zzz);\n\n    dist = max(dist, cubes.y);\n}\nreturn dist;"
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "b80122e8-fbb4-4b0c-b9a5-6795dbb1f594"/*Sketch*/,
+      "SymbolId": "8e6ed99c-a3e0-42c0-9f81-a89b1e340757",
+      "SymbolName": "Lib.image.generate.misc.Sketch",
+      "InputValues": [
+        {
+          "Id": "2ded8235-157d-486b-a997-87d09d18f998"/*Filename*/,
+          "Type": "System.String",
+          "Value": "pixtur.Playground:sketches/5tYseGl.json"
+        },
+        {
+          "Id": "31f3942e-bac5-407f-ad44-6d09920754d9"/*StrokeColor*/,
+          "Type": "System.Numerics.Vector4",
+          "Value": {
+            "X": 0.0,
+            "Y": 0.5450294,
+            "Z": 1.0,
+            "W": 1.0
+          }
         }
       ],
       "Outputs": []
@@ -22410,6 +22547,13 @@
       "Outputs": []
     },
     {
+      "Id": "c0f3f00d-4c15-40e5-a457-18e53e98a159"/*Point*/,
+      "SymbolId": "9989f539-f86c-4508-83d7-3fc0e559f502",
+      "SymbolName": "Types.Values.Point",
+      "InputValues": [],
+      "Outputs": []
+    },
+    {
       "Id": "c121e978-aab8-4d50-8a3c-b084b1c03dd6"/*RoundedRect*/,
       "SymbolId": "bf7fcd04-0cf6-4518-86cc-48f74483d98d",
       "SymbolName": "Lib.image.generate.basic.RoundedRect",
@@ -22611,6 +22755,60 @@
       "SymbolId": "95817796-c125-4a9c-8996-ee8b6f089156",
       "SymbolName": "Lib.numbers.color.PickColorFromList",
       "InputValues": [],
+      "Outputs": []
+    },
+    {
+      "Id": "c2954d4c-8c92-4fbf-9c6e-7b5dbaf926c8"/*MapPointAttributes*/,
+      "SymbolId": "191e5057-4da4-447e-b7cf-e9e0ed8c5dd8",
+      "SymbolName": "Lib.point.modify.MapPointAttributes",
+      "InputValues": [
+        {
+          "Id": "3c94faca-61dd-4af6-883b-9eba1ed80b06"/*StrengthFactor*/,
+          "Type": "System.Int32",
+          "Value": 1
+        },
+        {
+          "Id": "7634c477-6891-4fac-8f8a-3e580cb02277"/*InputMode*/,
+          "Type": "System.Int32",
+          "Value": 1
+        },
+        {
+          "Id": "7c944690-d5b2-4894-a178-97593ecd797a"/*Gradient*/,
+          "Type": "T3.Core.DataTypes.Gradient",
+          "Value": {
+            "Gradient": {
+              "Interpolation": "Linear",
+              "Steps": [
+                {
+                  "Id": "8efe50cf-2852-4329-992d-d940c68ca752",
+                  "NormalizedPosition": 0.0,
+                  "Color": {
+                    "R": 1.0,
+                    "G": 0.013249755,
+                    "B": 0.0,
+                    "A": 1.0
+                  }
+                },
+                {
+                  "Id": "6c34c188-4eae-473d-b04f-cc8ea2cce4b1",
+                  "NormalizedPosition": 1.0,
+                  "Color": {
+                    "R": 1.0,
+                    "G": 0.34001327,
+                    "B": 0.0,
+                    "A": 1.0
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "Id": "840aa616-6983-4840-a58b-d5396a91c2f9"/*Mapping*/,
+          "Type": "System.Int32",
+          "Value": 1
+        }
+      ],
       "Outputs": []
     },
     {
@@ -22889,6 +23087,38 @@
         }
       ],
       "Outputs": []
+    },
+    {
+      "Id": "c5adc9dd-5e73-42bd-9ecd-8bea2d276731"/*MidiClip*/,
+      "SymbolId": "b4766419-8bca-4fa0-a398-e6af90ef8971",
+      "SymbolName": "Lib.io.midi.MidiClip",
+      "InputValues": [
+        {
+          "Id": "10c6978a-5910-4949-8382-95834dd1b4d1"/*FilePath*/,
+          "Type": "System.String",
+          "Value": "pixtur.Archive:demos/proj-fc2/soundtrack/midi.mid"
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "a668ec72-17a6-443d-9a85-04d9c37ec9d3"/*MidiClip*/,
+          "OutputData": {
+            "Type": "T3.Core.Animation.TimeClip",
+            "TimeClip": {
+              "TimeRange": {
+                "Start": 0.0,
+                "End": 32.072407
+              },
+              "SourceRange": {
+                "Start": 0.0,
+                "End": 32.072407
+              },
+              "LayerIndex": 0,
+              "SourceUnit": "Bars"
+            }
+          }
+        }
+      ]
     },
     {
       "Id": "c5bcf316-3041-4572-ba6a-a2e83b2cfc25"/*AddVec3*/,
@@ -23489,6 +23719,23 @@
           "Id": "e0f4333d-8bee-4f9e-bb29-9f76bd72e61f"/*Amplitude*/,
           "Type": "System.Single",
           "Value": 360.0
+        }
+      ],
+      "Outputs": []
+    },
+    {
+      "Id": "c9414d0d-e71f-4af2-8f25-b093e5ce0d68"/*TransformGeometry*/,
+      "SymbolId": "634da8e3-0772-4f5a-816b-35b492e50938",
+      "SymbolName": "Lib.geometry.transform.TransformGeometry",
+      "InputValues": [
+        {
+          "Id": "b478cdd9-14c5-486b-be7b-4c70bd8f667c"/*Rotation*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 180.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
         }
       ],
       "Outputs": []
@@ -24325,6 +24572,28 @@
       "SymbolId": "acdd78b1-4e66-4fd0-a36b-5318670fefd4",
       "SymbolName": "Lib.string.transform.ChangeCase",
       "InputValues": [],
+      "Outputs": []
+    },
+    {
+      "Id": "d1821ca4-eb95-40fc-8a68-7bc05aa10603"/*TransformPoints*/,
+      "SymbolId": "7f6c64fe-ca2e-445e-a9b4-c70291ce354e",
+      "SymbolName": "Lib.point.transform.TransformPoints",
+      "InputValues": [
+        {
+          "Id": "1ab4671f-7977-4e7e-bb06-f828ae32e3af"/*Space*/,
+          "Type": "System.Int32",
+          "Value": 0
+        },
+        {
+          "Id": "454d0150-dac4-41b2-83f8-d1ecc3ef76d4"/*Rotation*/,
+          "Type": "System.Numerics.Vector3",
+          "Value": {
+            "X": 0.0,
+            "Y": 180.0,
+            "Z": -180.0
+          }
+        }
+      ],
       "Outputs": []
     },
     {
@@ -25817,6 +26086,44 @@
       "Outputs": []
     },
     {
+      "Id": "de6a0dc4-dbf5-4450-acd2-1b11c64dd361"/*ParticleSystem*/,
+      "SymbolId": "e44ae9b6-cd56-4224-8a5d-118eda4cd3f4",
+      "SymbolName": "Lib.particle.ParticleSystem",
+      "InputValues": [
+        {
+          "Id": "1eb32e4c-6785-4649-b0bf-7c70cddee619"/*MaxParticleCount*/,
+          "Type": "System.Int32",
+          "Value": 10000
+        },
+        {
+          "Id": "21c666bb-a28f-498c-a834-a2ba4aca78a7"/*EmitMode*/,
+          "Type": "System.Int32",
+          "Value": 0
+        },
+        {
+          "Id": "4b0ccec5-b72e-4834-80d4-77225f30d2a9"/*OrientTowardsVelocity*/,
+          "Type": "System.Single",
+          "Value": 0.05
+        },
+        {
+          "Id": "4c555ac3-3d62-47a7-9d1a-49e4d5808635"/*SetF2To*/,
+          "Type": "System.Int32",
+          "Value": 0
+        },
+        {
+          "Id": "4ca2f43a-ed90-4388-ae6f-2687e85db5a6"/*LifeTime*/,
+          "Type": "System.Single",
+          "Value": 5.0
+        },
+        {
+          "Id": "a7350ba8-08be-4afc-92f1-d223ee9bcbeb"/*SetF1To*/,
+          "Type": "System.Int32",
+          "Value": 1
+        }
+      ],
+      "Outputs": []
+    },
+    {
       "Id": "ded45d89-fd95-4433-8d21-2a12e486ee50"/*OrbitCamera*/,
       "SymbolId": "6415ed0e-3692-45e2-8e70-fe0cf4d29ebc",
       "SymbolName": "Lib.render.camera.OrbitCamera",
@@ -27180,6 +27487,13 @@
       "Outputs": []
     },
     {
+      "Id": "ead22961-222b-4424-9709-ab13153873d1"/*GeometryToMeshChunks*/,
+      "SymbolId": "c7e3a9f1-5d28-4b64-8a0f-2e9c6b1d7f35",
+      "SymbolName": "Lib.geometry.convert.GeometryToMeshChunks",
+      "InputValues": [],
+      "Outputs": []
+    },
+    {
       "Id": "eae76bc4-3bbe-44bc-99eb-ec5c3c45df95"/*CombineSDF*/,
       "SymbolId": "82270977-07b5-4d86-8544-5aebc638d46c",
       "SymbolName": "Lib.field.combine.CombineSDF",
@@ -27684,6 +27998,13 @@
           "Value": -0.09
         }
       ],
+      "Outputs": []
+    },
+    {
+      "Id": "efebdef2-8c90-4efd-b358-7b2dba6e4b34"/*RenderTarget*/,
+      "SymbolId": "f9fe78c5-43a6-48ae-8e8c-6cdbbc330dd1",
+      "SymbolName": "Lib.image.generate.basic.RenderTarget",
+      "InputValues": [],
       "Outputs": []
     },
     {
@@ -30282,6 +30603,12 @@
       "TargetSlotId": "12651b8c-42af-4de6-b37d-6383f0da22cc"
     },
     {
+      "SourceParentOrChildId": "c5adc9dd-5e73-42bd-9ecd-8bea2d276731",
+      "SourceSlotId": "a668ec72-17a6-443d-9a85-04d9c37ec9d3",
+      "TargetParentOrChildId": "11a30b21-0268-40dd-82f8-0c1971cd4a4b",
+      "TargetSlotId": "b69fbaf8-57f7-4b37-b23f-50e1aa0cd4d5"
+    },
+    {
       "SourceParentOrChildId": "115266c5-5bf0-427f-b224-f599497687c4",
       "SourceSlotId": "9153c53c-0b19-4ce4-b086-e448d78ef032",
       "TargetParentOrChildId": "11acd39c-cfe1-4d8f-881c-9e7dbacacec9",
@@ -30352,6 +30679,18 @@
       "SourceSlotId": "5538411f-e6e5-4dff-9cf4-a6410be49a8c",
       "TargetParentOrChildId": "12c9ddeb-dfd4-421a-905a-15b3113b11a3",
       "TargetSlotId": "374ad549-676b-4bd0-ae6a-421892b92bdb"
+    },
+    {
+      "SourceParentOrChildId": "c2954d4c-8c92-4fbf-9c6e-7b5dbaf926c8",
+      "SourceSlotId": "39c62e1e-7c63-4a88-9923-3f7f5fffbfbf",
+      "TargetParentOrChildId": "12d58cff-f5ed-44ff-a4bf-2b18f10b62db",
+      "TargetSlotId": "40e840c7-b707-4f63-8ae8-bd7498d34f54"
+    },
+    {
+      "SourceParentOrChildId": "ead22961-222b-4424-9709-ab13153873d1",
+      "SourceSlotId": "3a8f1c5e-b2d7-4e90-9c46-d1f5a7e3b082",
+      "TargetParentOrChildId": "12d58cff-f5ed-44ff-a4bf-2b18f10b62db",
+      "TargetSlotId": "821e86ce-9118-429d-94d8-d30f5df9e455"
     },
     {
       "SourceParentOrChildId": "6d01e7ca-d7db-4c55-83a5-3f0916a882f8",
@@ -32154,6 +32493,12 @@
       "TargetSlotId": "4525c76c-cdcf-47f3-aa96-335cfc5b5c1b"
     },
     {
+      "SourceParentOrChildId": "c0f3f00d-4c15-40e5-a457-18e53e98a159",
+      "SourceSlotId": "5915d7e2-054d-4917-86bd-25ad1beb1754",
+      "TargetParentOrChildId": "3ec00446-8d95-4421-832d-8db8a559c87d",
+      "TargetSlotId": "f22a4834-6333-4ed5-b07d-237692c61dc6"
+    },
+    {
       "SourceParentOrChildId": "0607f6eb-95cb-4676-8e2c-08b2aea1dd66",
       "SourceSlotId": "5ce9c625-f890-4620-9747-c98eab4b9447",
       "TargetParentOrChildId": "3edce2a2-c71d-4aa0-881a-4397af63a2ea",
@@ -32404,6 +32749,12 @@
       "SourceSlotId": "d4009672-7c93-4962-81d7-656cbe70de2e",
       "TargetParentOrChildId": "4654032e-f7d8-4902-bde9-496133189b20",
       "TargetSlotId": "408ae7c7-9aa8-4537-8c55-b5689f8f9b56"
+    },
+    {
+      "SourceParentOrChildId": "12d58cff-f5ed-44ff-a4bf-2b18f10b62db",
+      "SourceSlotId": "aec2ae24-3b64-48ae-a61c-49291829f284",
+      "TargetParentOrChildId": "465c4547-776a-431d-9417-69c7b27df686",
+      "TargetSlotId": "afadb109-37b2-49aa-8c32-627cc35fd574"
     },
     {
       "SourceParentOrChildId": "12007f02-b26b-4943-a129-24ea4b5e131f",
@@ -33216,6 +33567,12 @@
       "TargetSlotId": "6cd7b3ca-323c-4a69-989b-1b10009b8a90"
     },
     {
+      "SourceParentOrChildId": "06f90a1c-bc14-492b-84ae-c984e6895d35",
+      "SourceSlotId": "fd3049aa-4c22-405b-b9b4-0a2474d0e377",
+      "TargetParentOrChildId": "586522a6-584b-4f06-a493-1e64e527b1e6",
+      "TargetSlotId": "419b5ec5-8f6d-4c2d-a633-37d125cfcf07"
+    },
+    {
       "SourceParentOrChildId": "0c99cbd7-804b-45db-948e-8aa455d730ab",
       "SourceSlotId": "05c886f7-2c2c-4fe8-8b66-d6967dc43367",
       "TargetParentOrChildId": "58a4b40f-598a-4d75-9944-5201cdf331c8",
@@ -33916,6 +34273,12 @@
       "SourceSlotId": "97a91f72-1e40-412c-911e-70b142e16925",
       "TargetParentOrChildId": "6d44bcb0-96d9-4e2a-9d30-698fe93714d1",
       "TargetSlotId": "bfd95809-61d2-49eb-85d4-ff9e36b2d158"
+    },
+    {
+      "SourceParentOrChildId": "ead22961-222b-4424-9709-ab13153873d1",
+      "SourceSlotId": "3a8f1c5e-b2d7-4e90-9c46-d1f5a7e3b082",
+      "TargetParentOrChildId": "6d72aa95-3eda-4c08-b5b8-27e5d2c00a68",
+      "TargetSlotId": "821e86ce-9118-429d-94d8-d30f5df9e455"
     },
     {
       "SourceParentOrChildId": "3a08fca1-e5f9-41f0-8943-2b2fed49c1c1",
@@ -35370,6 +35733,12 @@
       "TargetSlotId": "9cb908ad-0800-4b88-b256-c6cc2b84ab6c"
     },
     {
+      "SourceParentOrChildId": "0adf5a11-d306-4ea8-9134-d46f4be369de",
+      "SourceSlotId": "5d3f9b27-a8c1-4e60-b2d4-7e9f1c6a3b85",
+      "TargetParentOrChildId": "91dc6d91-ba8b-4fe6-a415-41694c988983",
+      "TargetSlotId": "4a7e2c9f-6d15-4b83-a0e6-9c3f8b1d5e27"
+    },
+    {
       "SourceParentOrChildId": "6b48c5db-fa28-4198-949a-3d07dea8a9d7",
       "SourceSlotId": "ae4addf0-08cf-4b25-9515-4fef9359d183",
       "TargetParentOrChildId": "922c08e5-b0c4-4572-8c4d-c1513537e8d5",
@@ -36744,6 +37113,12 @@
       "TargetSlotId": "a952d91a-a86b-4370-acd9-e17b19025966"
     },
     {
+      "SourceParentOrChildId": "11a30b21-0268-40dd-82f8-0c1971cd4a4b",
+      "SourceSlotId": "f29fc9be-8689-4894-a3e1-6b60fdbdae55",
+      "TargetParentOrChildId": "b3bd326c-3e41-436e-b13e-02b8a6aa3a7e",
+      "TargetSlotId": "084d5d0d-8fd4-431d-bf6c-8f082cce1d3f"
+    },
+    {
       "SourceParentOrChildId": "5e259a99-5411-4666-bd8c-653d7dccc223",
       "SourceSlotId": "de78d5d8-b232-44f6-ab18-cc765f81eb38",
       "TargetParentOrChildId": "b40c6140-e8c9-4ab1-b0a6-ae2bbfa4546b",
@@ -37176,6 +37551,12 @@
       "TargetSlotId": "253b9ae4-fac5-4641-bf0c-d8614606a840"
     },
     {
+      "SourceParentOrChildId": "b3bd326c-3e41-436e-b13e-02b8a6aa3a7e",
+      "SourceSlotId": "aedaead8-ccf0-43f0-9188-a79af8d45250",
+      "TargetParentOrChildId": "c0f3f00d-4c15-40e5-a457-18e53e98a159",
+      "TargetSlotId": "a0a453db-d8f1-415a-9a98-3c88a25b15e7"
+    },
+    {
       "SourceParentOrChildId": "f55522ca-71d6-40b8-9b1d-eb51d2f18cd8",
       "SourceSlotId": "d7605a96-adc6-4a2b-9ba4-33adef3b7f4c",
       "TargetParentOrChildId": "c15bb267-3e14-4062-ae95-6c220b47e72d",
@@ -37222,6 +37603,12 @@
       "SourceSlotId": "2e172f90-3995-4b16-af33-9957be07323b",
       "TargetParentOrChildId": "c2768c53-832b-470a-90a8-02c31ab5b0be",
       "TargetSlotId": "ed09c102-d3e9-4d8d-9f37-654f96e26c38"
+    },
+    {
+      "SourceParentOrChildId": "de6a0dc4-dbf5-4450-acd2-1b11c64dd361",
+      "SourceSlotId": "51b9c6bd-b7cc-48a4-979b-3febcac914c2",
+      "TargetParentOrChildId": "c2954d4c-8c92-4fbf-9c6e-7b5dbaf926c8",
+      "TargetSlotId": "d504c3f9-290f-4a73-bf9d-f9266ea955f6"
     },
     {
       "SourceParentOrChildId": "db1be2cc-e8eb-4b12-863b-2233cce7f5e1",
@@ -37542,6 +37929,12 @@
       "TargetSlotId": "40bc83fb-a3a4-4bfd-b131-8ecf2908b1a3"
     },
     {
+      "SourceParentOrChildId": "91dc6d91-ba8b-4fe6-a415-41694c988983",
+      "SourceSlotId": "1c9a5e7d-3b62-4f08-a4d1-8e6b0c2f7a95",
+      "TargetParentOrChildId": "c9414d0d-e71f-4af2-8f25-b093e5ce0d68",
+      "TargetSlotId": "90343fe1-bee7-4ec5-a29d-c44b68a3a37c"
+    },
+    {
       "SourceParentOrChildId": "f2138f5a-cc1e-4a51-9894-2a2dd7317095",
       "SourceSlotId": "51b9c6bd-b7cc-48a4-979b-3febcac914c2",
       "TargetParentOrChildId": "c95f927f-15be-4c07-8cf3-aeac0e7c0809",
@@ -37846,6 +38239,12 @@
       "SourceSlotId": "dd9d8718-addc-49b1-bd33-aac22b366f94",
       "TargetParentOrChildId": "d13b2aa7-27f3-4c06-83ff-84f4edd265ed",
       "TargetSlotId": "041c98b6-4450-46d7-9dae-c9030c88b9e6"
+    },
+    {
+      "SourceParentOrChildId": "ead22961-222b-4424-9709-ab13153873d1",
+      "SourceSlotId": "9d4c7f2a-6e18-4b53-a7c0-f3e8b5d1a294",
+      "TargetParentOrChildId": "d1821ca4-eb95-40fc-8a68-7bc05aa10603",
+      "TargetSlotId": "565ff364-c3d9-4c60-a9a0-79fdd36d3477"
     },
     {
       "SourceParentOrChildId": "45021fc6-6365-4bb3-a93a-6962f0e56378",
@@ -38230,6 +38629,24 @@
       "SourceSlotId": "1030db1a-e5d0-4eac-9f3d-cc1e8d3867c7",
       "TargetParentOrChildId": "de5ad961-529d-4d63-879a-160ffde76770",
       "TargetSlotId": "c2c9afc7-3474-40c3-be82-b9f48c92a2c5"
+    },
+    {
+      "SourceParentOrChildId": "d1821ca4-eb95-40fc-8a68-7bc05aa10603",
+      "SourceSlotId": "ba17981e-ef9f-46f1-a653-6d50affa8838",
+      "TargetParentOrChildId": "de6a0dc4-dbf5-4450-acd2-1b11c64dd361",
+      "TargetSlotId": "ba08e719-a1d1-4ac6-9c8c-076478a65a81"
+    },
+    {
+      "SourceParentOrChildId": "9b9aa6fe-83ea-4aac-8bde-9418c38b112a",
+      "SourceSlotId": "3039b9df-2f48-47b7-98cf-2ca088c590a9",
+      "TargetParentOrChildId": "de6a0dc4-dbf5-4450-acd2-1b11c64dd361",
+      "TargetSlotId": "c41d9633-1397-4602-a5f8-7808c3d63108"
+    },
+    {
+      "SourceParentOrChildId": "586522a6-584b-4f06-a493-1e64e527b1e6",
+      "SourceSlotId": "e5bbe22e-e3f6-4f1f-9db0-fc7632c10639",
+      "TargetParentOrChildId": "de6a0dc4-dbf5-4450-acd2-1b11c64dd361",
+      "TargetSlotId": "c41d9633-1397-4602-a5f8-7808c3d63108"
     },
     {
       "SourceParentOrChildId": "65479f7d-f05c-463e-a5a3-4dc3e7848644",
@@ -38670,6 +39087,12 @@
       "TargetSlotId": "b5d25dfd-5d9f-4b5b-b3f5-36b93b13cba3"
     },
     {
+      "SourceParentOrChildId": "c9414d0d-e71f-4af2-8f25-b093e5ce0d68",
+      "SourceSlotId": "895d2fd4-c40f-4200-89af-395253275b0a",
+      "TargetParentOrChildId": "ead22961-222b-4424-9709-ab13153873d1",
+      "TargetSlotId": "7f2c9e4b-d631-4a85-b9e7-0c5d8a3f1b62"
+    },
+    {
       "SourceParentOrChildId": "2f9af630-1e2e-417f-a709-80fb9804a7a1",
       "SourceSlotId": "bf2ac5fa-f77c-4f7c-bffb-b2a97cf57971",
       "TargetParentOrChildId": "eae76bc4-3bbe-44bc-99eb-ec5c3c45df95",
@@ -38866,6 +39289,12 @@
       "SourceSlotId": "e178ef02-c9ac-48cd-a8cb-df3aec5941bb",
       "TargetParentOrChildId": "ef802b59-f502-445d-bff3-0fee1deac8b9",
       "TargetSlotId": "2a585a23-b60c-4c8b-8cfa-9ab2a8b04c7a"
+    },
+    {
+      "SourceParentOrChildId": "465c4547-776a-431d-9417-69c7b27df686",
+      "SourceSlotId": "7c2134d1-45c6-4dc7-b591-a4a5113f5747",
+      "TargetParentOrChildId": "efebdef2-8c90-4efd-b358-7b2dba6e4b34",
+      "TargetSlotId": "4da253b7-4953-439a-b03f-1d515a78bddf"
     },
     {
       "SourceParentOrChildId": "e9e07e9f-9395-4c51-9c30-697562e6d0f4",

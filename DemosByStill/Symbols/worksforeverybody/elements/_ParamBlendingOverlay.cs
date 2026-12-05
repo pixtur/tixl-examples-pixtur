@@ -1,4 +1,4 @@
-namespace Examples.DemosByStill.elements;
+namespace Examples.DemosByStill.worksforeverybody.elements;
 
 [Guid("9df0e38e-ccf1-405a-ab18-6586e652cdf1")]
 internal sealed class _ParamBlendingOverlay : Instance<_ParamBlendingOverlay>

@@ -1,6 +1,6 @@
 using System.Net.Http.Headers;
 
-namespace Examples.DemosByStill.elements;
+namespace Examples.DemosByStill.worksforeverybody.elements;
 
 [Guid("5cc6cc51-75ab-474d-b0b8-aaa03ea77326")]
 internal sealed class _WFEGetSupabasee : Instance<_WFEGetSupabasee>

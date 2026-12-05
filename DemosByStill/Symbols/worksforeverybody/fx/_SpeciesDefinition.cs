@@ -1,7 +1,7 @@
 using T3.Core.Utils;
-using BreedList = T3.Core.DataTypes.StructuredList<Examples.DemosByStill.fx._SpeciesDefinition.Breed>;
+using BreedList = T3.Core.DataTypes.StructuredList<Examples.DemosByStill.worksforeverybody.fx._SpeciesDefinition.Breed>;
 
-namespace Examples.DemosByStill.fx;
+namespace Examples.DemosByStill.worksforeverybody.fx;
 
 [Guid("924b8cc0-5b4b-41d0-a71b-b26465683910")]
 public class _SpeciesDefinition : Instance<_SpeciesDefinition>

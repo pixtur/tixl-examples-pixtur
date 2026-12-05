@@ -1,4 +1,4 @@
-namespace Examples.DemosByStill.research;
+namespace Examples.DemosByStill.there.research;
 
 [Guid("0998c5a8-8771-4161-801d-e14507c2e89c")]
 internal sealed class PartialPhysarum2 : Instance<PartialPhysarum2>

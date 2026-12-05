@@ -127,7 +127,7 @@
     {
       "Id": "16081426-6cf4-466a-96e4-77a80528b874"/*SaveParameterSet*/,
       "SymbolId": "3246cf5a-3c9b-4765-89d1-68852a3dd7a1",
-      "SymbolName": "Examples.DemosByStill.fx.SaveParameterSet",
+      "SymbolName": "Examples.DemosByStill.worksforeverybody.fx.SaveParameterSet",
       "InputValues": [
         {
           "Id": "4aa59a00-b56e-4634-ad96-a72eac3eb859"/*SceneIndex*/,

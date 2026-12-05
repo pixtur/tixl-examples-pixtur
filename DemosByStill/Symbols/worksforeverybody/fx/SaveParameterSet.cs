@@ -3,7 +3,7 @@ using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
 using T3.Core.Utils;
 
-namespace Examples.DemosByStill.fx;
+namespace Examples.DemosByStill.worksforeverybody.fx;
 
 [Guid("3246cf5a-3c9b-4765-89d1-68852a3dd7a1")]
 internal sealed class SaveParameterSet : Instance<SaveParameterSet>

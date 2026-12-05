@@ -1,4 +1,4 @@
-namespace Examples.DemosByStill.scenes;
+namespace Examples.DemosByStill.worksforeverybody.scenes;
 
 [Guid("1cdedb32-f23b-4649-b4d3-9e158ef9be40")]
 internal sealed class TVIntroSceneSetup : Instance<TVIntroSceneSetup>

@@ -1,4 +1,4 @@
-namespace Examples.DemosByStill.elements;
+namespace Examples.DemosByStill.worksforeverybody.elements;
 
 [Guid("4aaa90f5-b9ea-4654-957d-dace5850c776")]
 internal sealed class _DoubleArrowLinePoint : Instance<_DoubleArrowLinePoint>
